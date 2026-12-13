@@ -1,0 +1,6653 @@
+
+00:00:00,000 --> 00:00:02,720
+ 
+e fala galera nos vídeo de hoje eu vou
+
+00:00:02,720 --> 00:00:02,730
+e fala galera nos vídeo de hoje eu vou
+ 
+
+00:00:02,730 --> 00:00:04,970
+e fala galera nos vídeo de hoje eu vou
+te mostrar como que você pode usar
+
+00:00:04,970 --> 00:00:04,980
+te mostrar como que você pode usar
+ 
+
+00:00:04,980 --> 00:00:07,610
+te mostrar como que você pode usar
+inteligência artificial no Mercado de
+
+00:00:07,610 --> 00:00:07,620
+inteligência artificial no Mercado de
+ 
+
+00:00:07,620 --> 00:00:10,129
+inteligência artificial no Mercado de
+Ações ou seja como que a gente vai fazer
+
+00:00:10,129 --> 00:00:10,139
+Ações ou seja como que a gente vai fazer
+ 
+
+00:00:10,139 --> 00:00:12,830
+Ações ou seja como que a gente vai fazer
+para usar a inteligência artificial para
+
+00:00:12,830 --> 00:00:12,840
+para usar a inteligência artificial para
+ 
+
+00:00:12,840 --> 00:00:15,049
+para usar a inteligência artificial para
+montar uma carteira de ação para gente
+
+00:00:15,049 --> 00:00:15,059
+montar uma carteira de ação para gente
+ 
+
+00:00:15,059 --> 00:00:17,450
+montar uma carteira de ação para gente
+uma carteira inteligente né Mas será que
+
+00:00:17,450 --> 00:00:17,460
+uma carteira inteligente né Mas será que
+ 
+
+00:00:17,460 --> 00:00:19,790
+uma carteira inteligente né Mas será que
+essa carteira é rentável como é que a
+
+00:00:19,790 --> 00:00:19,800
+essa carteira é rentável como é que a
+ 
+
+00:00:19,800 --> 00:00:21,470
+essa carteira é rentável como é que a
+gente vai fazer o passo a passo para
+
+00:00:21,470 --> 00:00:21,480
+gente vai fazer o passo a passo para
+ 
+
+00:00:21,480 --> 00:00:23,810
+gente vai fazer o passo a passo para
+construir isso e esse vídeo ele vai
+
+00:00:23,810 --> 00:00:23,820
+construir isso e esse vídeo ele vai
+ 
+
+00:00:23,820 --> 00:00:26,269
+construir isso e esse vídeo ele vai
+iniciar uma série de vídeos onde eu vou
+
+00:00:26,269 --> 00:00:26,279
+iniciar uma série de vídeos onde eu vou
+ 
+
+00:00:26,279 --> 00:00:28,670
+iniciar uma série de vídeos onde eu vou
+passar passo a passo linha linha de
+
+00:00:28,670 --> 00:00:28,680
+passar passo a passo linha linha de
+ 
+
+00:00:28,680 --> 00:00:32,450
+passar passo a passo linha linha de
+código com vocês de todos as etapas que
+
+00:00:32,450 --> 00:00:32,460
+código com vocês de todos as etapas que
+ 
+
+00:00:32,460 --> 00:00:34,549
+código com vocês de todos as etapas que
+eu vou fazer para construir esse projeto
+
+00:00:34,549 --> 00:00:34,559
+eu vou fazer para construir esse projeto
+ 
+
+00:00:34,559 --> 00:00:36,350
+eu vou fazer para construir esse projeto
+um projeto de inteligência artificial
+
+00:00:36,350 --> 00:00:36,360
+um projeto de inteligência artificial
+ 
+
+00:00:36,360 --> 00:00:39,530
+um projeto de inteligência artificial
+para construir uma carteira de ações bom
+
+00:00:39,530 --> 00:00:39,540
+para construir uma carteira de ações bom
+ 
+
+00:00:39,540 --> 00:00:41,479
+para construir uma carteira de ações bom
+antes da gente começar a primeiro de
+
+00:00:41,479 --> 00:00:41,489
+antes da gente começar a primeiro de
+ 
+
+00:00:41,489 --> 00:00:42,889
+antes da gente começar a primeiro de
+tudo é claro que eu não sou nenhuma
+
+00:00:42,889 --> 00:00:42,899
+tudo é claro que eu não sou nenhuma
+ 
+
+00:00:42,899 --> 00:00:44,869
+tudo é claro que eu não sou nenhuma
+Expert de ações nem nada do tipo meu
+
+00:00:44,869 --> 00:00:44,879
+Expert de ações nem nada do tipo meu
+ 
+
+00:00:44,879 --> 00:00:46,310
+Expert de ações nem nada do tipo meu
+objetivo aqui ensinar inteligência
+
+00:00:46,310 --> 00:00:46,320
+objetivo aqui ensinar inteligência
+ 
+
+00:00:46,320 --> 00:00:48,470
+objetivo aqui ensinar inteligência
+artificial para vocês ensinar ciência de
+
+00:00:48,470 --> 00:00:48,480
+artificial para vocês ensinar ciência de
+ 
+
+00:00:48,480 --> 00:00:50,690
+artificial para vocês ensinar ciência de
+dados para vocês e a gente aplicar isso
+
+00:00:50,690 --> 00:00:50,700
+dados para vocês e a gente aplicar isso
+ 
+
+00:00:50,700 --> 00:00:52,970
+dados para vocês e a gente aplicar isso
+aqui nesse modelo de carteira de ação
+
+00:00:52,970 --> 00:00:52,980
+aqui nesse modelo de carteira de ação
+ 
+
+00:00:52,980 --> 00:00:55,340
+aqui nesse modelo de carteira de ação
+Beleza então não use isso daqui para
+
+00:00:55,340 --> 00:00:55,350
+Beleza então não use isso daqui para
+ 
+
+00:00:55,350 --> 00:00:56,569
+Beleza então não use isso daqui para
+você fazer um investimento em nada o
+
+00:00:56,569 --> 00:00:56,579
+você fazer um investimento em nada o
+ 
+
+00:00:56,579 --> 00:00:58,430
+você fazer um investimento em nada o
+tipo uma recomendação se você fizer isso
+
+00:00:58,430 --> 00:00:58,440
+tipo uma recomendação se você fizer isso
+ 
+
+00:00:58,440 --> 00:01:00,000
+tipo uma recomendação se você fizer isso
+daqui se ferrar com o Toninho
+
+00:01:00,000 --> 00:01:00,010
+daqui se ferrar com o Toninho
+ 
+
+00:01:00,010 --> 00:01:02,639
+daqui se ferrar com o Toninho
+tá beleza meu objetivo aqui é que ensina
+
+00:01:02,639 --> 00:01:02,649
+tá beleza meu objetivo aqui é que ensina
+ 
+
+00:01:02,649 --> 00:01:04,770
+tá beleza meu objetivo aqui é que ensina
+ciência de dados Então vamos lá bom
+
+00:01:04,770 --> 00:01:04,780
+ciência de dados Então vamos lá bom
+ 
+
+00:01:04,780 --> 00:01:06,960
+ciência de dados Então vamos lá bom
+primeiro de tudo como que está aqui vai
+
+00:01:06,960 --> 00:01:06,970
+primeiro de tudo como que está aqui vai
+ 
+
+00:01:06,970 --> 00:01:09,570
+primeiro de tudo como que está aqui vai
+funcionar esse em várias e várias formas
+
+00:01:09,570 --> 00:01:09,580
+funcionar esse em várias e várias formas
+ 
+
+00:01:09,580 --> 00:01:11,280
+funcionar esse em várias e várias formas
+de você usar Inteligência Artificial
+
+00:01:11,280 --> 00:01:11,290
+de você usar Inteligência Artificial
+ 
+
+00:01:11,290 --> 00:01:13,469
+de você usar Inteligência Artificial
+dentro da bolsa de valores você pode
+
+00:01:13,469 --> 00:01:13,479
+dentro da bolsa de valores você pode
+ 
+
+00:01:13,479 --> 00:01:15,480
+dentro da bolsa de valores você pode
+usar inteligência especial para avaliar
+
+00:01:15,480 --> 00:01:15,490
+usar inteligência especial para avaliar
+ 
+
+00:01:15,490 --> 00:01:17,609
+usar inteligência especial para avaliar
+a variação das ações e escolha Quando
+
+00:01:17,609 --> 00:01:17,619
+a variação das ações e escolha Quando
+ 
+
+00:01:17,619 --> 00:01:19,289
+a variação das ações e escolha Quando
+você compra quando você vende se você
+
+00:01:19,289 --> 00:01:19,299
+você compra quando você vende se você
+ 
+
+00:01:19,299 --> 00:01:22,350
+você compra quando você vende se você
+compra se você vende e assim vai o que a
+
+00:01:22,350 --> 00:01:22,360
+compra se você vende e assim vai o que a
+ 
+
+00:01:22,360 --> 00:01:24,570
+compra se você vende e assim vai o que a
+gente vai fazer aqui é o caso diferente
+
+00:01:24,570 --> 00:01:24,580
+gente vai fazer aqui é o caso diferente
+ 
+
+00:01:24,580 --> 00:01:26,870
+gente vai fazer aqui é o caso diferente
+a gente vai fazer aqui uma análise
+
+00:01:26,870 --> 00:01:26,880
+a gente vai fazer aqui uma análise
+ 
+
+00:01:26,880 --> 00:01:29,010
+a gente vai fazer aqui uma análise
+fundamentalista e eu fiquei estão de
+
+00:01:29,010 --> 00:01:29,020
+fundamentalista e eu fiquei estão de
+ 
+
+00:01:29,020 --> 00:01:30,749
+fundamentalista e eu fiquei estão de
+colocar na descrição do vídeo e também
+
+00:01:30,749 --> 00:01:30,759
+colocar na descrição do vídeo e também
+ 
+
+00:01:30,759 --> 00:01:32,730
+colocar na descrição do vídeo e também
+você vai ver ao longo de todo esse
+
+00:01:32,730 --> 00:01:32,740
+você vai ver ao longo de todo esse
+ 
+
+00:01:32,740 --> 00:01:34,740
+você vai ver ao longo de todo esse
+projeto nos arquivos de código que a
+
+00:01:34,740 --> 00:01:34,750
+projeto nos arquivos de código que a
+ 
+
+00:01:34,750 --> 00:01:37,139
+projeto nos arquivos de código que a
+gente vai usar o link de um projeto
+
+00:01:37,139 --> 00:01:37,149
+gente vai usar o link de um projeto
+ 
+
+00:01:37,149 --> 00:01:38,760
+gente vai usar o link de um projeto
+referência que foi da onde eu tirei essa
+
+00:01:38,760 --> 00:01:38,770
+referência que foi da onde eu tirei essa
+ 
+
+00:01:38,770 --> 00:01:40,770
+referência que foi da onde eu tirei essa
+ideia que basicamente a gente vai fazer
+
+00:01:40,770 --> 00:01:40,780
+ideia que basicamente a gente vai fazer
+ 
+
+00:01:40,780 --> 00:01:42,960
+ideia que basicamente a gente vai fazer
+uma análise fundamentalista alá meio
+
+00:01:42,960 --> 00:01:42,970
+uma análise fundamentalista alá meio
+ 
+
+00:01:42,970 --> 00:01:45,600
+uma análise fundamentalista alá meio
+estilo o ônibus e ir aí mas qual é a
+
+00:01:45,600 --> 00:01:45,610
+estilo o ônibus e ir aí mas qual é a
+ 
+
+00:01:45,610 --> 00:01:48,029
+estilo o ônibus e ir aí mas qual é a
+lógica a lógica basicamente o seguinte a
+
+00:01:48,029 --> 00:01:48,039
+lógica a lógica basicamente o seguinte a
+ 
+
+00:01:48,039 --> 00:01:49,770
+lógica a lógica basicamente o seguinte a
+gente vai pegar uma lista de várias e
+
+00:01:49,770 --> 00:01:49,780
+gente vai pegar uma lista de várias e
+ 
+
+00:01:49,780 --> 00:01:52,410
+gente vai pegar uma lista de várias e
+várias empresas vai pegar os fundamentos
+
+00:01:52,410 --> 00:01:52,420
+várias empresas vai pegar os fundamentos
+ 
+
+00:01:52,420 --> 00:01:53,910
+várias empresas vai pegar os fundamentos
+dessas empresas Quais são os fundamentos
+
+00:01:53,910 --> 00:01:53,920
+dessas empresas Quais são os fundamentos
+ 
+
+00:01:53,920 --> 00:01:55,710
+dessas empresas Quais são os fundamentos
+dessas empresas quanto que a empresa
+
+00:01:55,710 --> 00:01:55,720
+dessas empresas quanto que a empresa
+ 
+
+00:01:55,720 --> 00:01:57,990
+dessas empresas quanto que a empresa
+faturou quanto que pretende ativo quanto
+
+00:01:57,990 --> 00:01:58,000
+faturou quanto que pretende ativo quanto
+ 
+
+00:01:58,000 --> 00:02:00,010
+faturou quanto que pretende ativo quanto
+que a empresa tempo passivo quanto
+
+00:02:00,010 --> 00:02:00,020
+que a empresa tempo passivo quanto
+ 
+
+00:02:00,020 --> 00:02:01,929
+que a empresa tempo passivo quanto
+e por exemplo no lucro da empresa ou é
+
+00:02:01,929 --> 00:02:01,939
+e por exemplo no lucro da empresa ou é
+ 
+
+00:02:01,939 --> 00:02:03,819
+e por exemplo no lucro da empresa ou é
+bicho da empresa os custos da empresa e
+
+00:02:03,819 --> 00:02:03,829
+bicho da empresa os custos da empresa e
+ 
+
+00:02:03,829 --> 00:02:05,830
+bicho da empresa os custos da empresa e
+babá a gente vai pegar todos os
+
+00:02:05,830 --> 00:02:05,840
+babá a gente vai pegar todos os
+ 
+
+00:02:05,840 --> 00:02:07,450
+babá a gente vai pegar todos os
+fundamentos que a gente vai disponíveis
+
+00:02:07,450 --> 00:02:07,460
+fundamentos que a gente vai disponíveis
+ 
+
+00:02:07,460 --> 00:02:10,449
+fundamentos que a gente vai disponíveis
+de várias e várias empresas vai passar
+
+00:02:10,449 --> 00:02:10,459
+de várias e várias empresas vai passar
+ 
+
+00:02:10,459 --> 00:02:13,059
+de várias e várias empresas vai passar
+esses fundamentos essas informações para
+
+00:02:13,059 --> 00:02:13,069
+esses fundamentos essas informações para
+ 
+
+00:02:13,069 --> 00:02:14,680
+esses fundamentos essas informações para
+nossa Inteligência Artificial e a
+
+00:02:14,680 --> 00:02:14,690
+nossa Inteligência Artificial e a
+ 
+
+00:02:14,690 --> 00:02:16,660
+nossa Inteligência Artificial e a
+inteligência artificial com base na
+
+00:02:16,660 --> 00:02:16,670
+inteligência artificial com base na
+ 
+
+00:02:16,670 --> 00:02:18,729
+inteligência artificial com base na
+análise dos fundamentos das empresas vai
+
+00:02:18,729 --> 00:02:18,739
+análise dos fundamentos das empresas vai
+ 
+
+00:02:18,739 --> 00:02:20,559
+análise dos fundamentos das empresas vai
+tomar uma decisão de essa empresa você
+
+00:02:20,559 --> 00:02:20,569
+tomar uma decisão de essa empresa você
+ 
+
+00:02:20,569 --> 00:02:22,360
+tomar uma decisão de essa empresa você
+deveria comprar e essa empresa você não
+
+00:02:22,360 --> 00:02:22,370
+deveria comprar e essa empresa você não
+ 
+
+00:02:22,370 --> 00:02:24,580
+deveria comprar e essa empresa você não
+deveria comprar então repara seguinte
+
+00:02:24,580 --> 00:02:24,590
+deveria comprar então repara seguinte
+ 
+
+00:02:24,590 --> 00:02:26,589
+deveria comprar então repara seguinte
+aqui eu já tô imitando bem o que a gente
+
+00:02:26,589 --> 00:02:26,599
+aqui eu já tô imitando bem o que a gente
+ 
+
+00:02:26,599 --> 00:02:28,150
+aqui eu já tô imitando bem o que a gente
+vai fazer a gente vai ficar inteligência
+
+00:02:28,150 --> 00:02:28,160
+vai fazer a gente vai ficar inteligência
+ 
+
+00:02:28,160 --> 00:02:31,180
+vai fazer a gente vai ficar inteligência
+artificial para fazer análise de empresa
+
+00:02:31,180 --> 00:02:31,190
+artificial para fazer análise de empresa
+ 
+
+00:02:31,190 --> 00:02:33,069
+artificial para fazer análise de empresa
+vai escolher qual empresa a gente deve
+
+00:02:33,069 --> 00:02:33,079
+vai escolher qual empresa a gente deve
+ 
+
+00:02:33,079 --> 00:02:35,500
+vai escolher qual empresa a gente deve
+ou não deve comprar se você reparar eu
+
+00:02:35,500 --> 00:02:35,510
+ou não deve comprar se você reparar eu
+ 
+
+00:02:35,510 --> 00:02:36,970
+ou não deve comprar se você reparar eu
+não tô escolhendo se eu vou entrar
+
+00:02:36,970 --> 00:02:36,980
+não tô escolhendo se eu vou entrar
+ 
+
+00:02:36,980 --> 00:02:39,520
+não tô escolhendo se eu vou entrar
+vendido em alguma empresa eu não tô
+
+00:02:39,520 --> 00:02:39,530
+vendido em alguma empresa eu não tô
+ 
+
+00:02:39,530 --> 00:02:42,670
+vendido em alguma empresa eu não tô
+escolhendo o momento de compra o momento
+
+00:02:42,670 --> 00:02:42,680
+escolhendo o momento de compra o momento
+ 
+
+00:02:42,680 --> 00:02:46,240
+escolhendo o momento de compra o momento
+de venda ideal mas para maximizar ou não
+
+00:02:46,240 --> 00:02:46,250
+de venda ideal mas para maximizar ou não
+ 
+
+00:02:46,250 --> 00:02:48,580
+de venda ideal mas para maximizar ou não
+nada disso o meu objetivo é que nossa
+
+00:02:48,580 --> 00:02:48,590
+nada disso o meu objetivo é que nossa
+ 
+
+00:02:48,590 --> 00:02:50,289
+nada disso o meu objetivo é que nossa
+Inteligência Artificial consiga analisar
+
+00:02:50,289 --> 00:02:50,299
+Inteligência Artificial consiga analisar
+ 
+
+00:02:50,299 --> 00:02:52,960
+Inteligência Artificial consiga analisar
+as empresas e baseada na análise das
+
+00:02:52,960 --> 00:02:52,970
+as empresas e baseada na análise das
+ 
+
+00:02:52,970 --> 00:02:54,610
+as empresas e baseada na análise das
+empresas decidir qual empresa a gente
+
+00:02:54,610 --> 00:02:54,620
+empresas decidir qual empresa a gente
+ 
+
+00:02:54,620 --> 00:02:57,130
+empresas decidir qual empresa a gente
+tem que comprar beleza basicamente isso
+
+00:02:57,130 --> 00:02:57,140
+tem que comprar beleza basicamente isso
+ 
+
+00:02:57,140 --> 00:02:58,509
+tem que comprar beleza basicamente isso
+só que isso vai acontecer dentro de um
+
+00:02:58,509 --> 00:02:58,519
+só que isso vai acontecer dentro de um
+ 
+
+00:02:58,519 --> 00:03:00,020
+só que isso vai acontecer dentro de um
+período de tempo então essa
+
+00:03:00,020 --> 00:03:00,030
+período de tempo então essa
+ 
+
+00:03:00,030 --> 00:03:02,630
+período de tempo então essa
+a sessão vai ser trimestre por trimestre
+
+00:03:02,630 --> 00:03:02,640
+a sessão vai ser trimestre por trimestre
+ 
+
+00:03:02,640 --> 00:03:04,160
+a sessão vai ser trimestre por trimestre
+e vai por exemplo no primeiro trimestre
+
+00:03:04,160 --> 00:03:04,170
+e vai por exemplo no primeiro trimestre
+ 
+
+00:03:04,170 --> 00:03:06,620
+e vai por exemplo no primeiro trimestre
+2021 analisar todas as empresas que a
+
+00:03:06,620 --> 00:03:06,630
+2021 analisar todas as empresas que a
+ 
+
+00:03:06,630 --> 00:03:09,050
+2021 analisar todas as empresas que a
+gente vai ter durante aquele trimestre a
+
+00:03:09,050 --> 00:03:09,060
+gente vai ter durante aquele trimestre a
+ 
+
+00:03:09,060 --> 00:03:10,130
+gente vai ter durante aquele trimestre a
+nossa Inteligência Artificial vai
+
+00:03:10,130 --> 00:03:10,140
+nossa Inteligência Artificial vai
+ 
+
+00:03:10,140 --> 00:03:11,510
+nossa Inteligência Artificial vai
+escolher Quais são as empresas gente
+
+00:03:11,510 --> 00:03:11,520
+escolher Quais são as empresas gente
+ 
+
+00:03:11,520 --> 00:03:13,400
+escolher Quais são as empresas gente
+compra essas empresas no final da
+
+00:03:13,400 --> 00:03:13,410
+compra essas empresas no final da
+ 
+
+00:03:13,410 --> 00:03:15,440
+compra essas empresas no final da
+estremece a gente ver se deu certo se
+
+00:03:15,440 --> 00:03:15,450
+estremece a gente ver se deu certo se
+ 
+
+00:03:15,450 --> 00:03:17,360
+estremece a gente ver se deu certo se
+não deu certo e até passando um spoiler
+
+00:03:17,360 --> 00:03:17,370
+não deu certo e até passando um spoiler
+ 
+
+00:03:17,370 --> 00:03:18,860
+não deu certo e até passando um spoiler
+para você do resultado que eu consegui
+
+00:03:18,860 --> 00:03:18,870
+para você do resultado que eu consegui
+ 
+
+00:03:18,870 --> 00:03:21,170
+para você do resultado que eu consegui
+encontrar aqui no analisando o primeiro
+
+00:03:21,170 --> 00:03:21,180
+encontrar aqui no analisando o primeiro
+ 
+
+00:03:21,180 --> 00:03:22,850
+encontrar aqui no analisando o primeiro
+trimestre de 2007 e um a nossa
+
+00:03:22,850 --> 00:03:22,860
+trimestre de 2007 e um a nossa
+ 
+
+00:03:22,860 --> 00:03:24,410
+trimestre de 2007 e um a nossa
+Inteligência Artificial consigo superar
+
+00:03:24,410 --> 00:03:24,420
+Inteligência Artificial consigo superar
+ 
+
+00:03:24,420 --> 00:03:27,559
+Inteligência Artificial consigo superar
+em 10 porcento nosso em sua vez é claro
+
+00:03:27,559 --> 00:03:27,569
+em 10 porcento nosso em sua vez é claro
+ 
+
+00:03:27,569 --> 00:03:29,780
+em 10 porcento nosso em sua vez é claro
+que esse daqui não é recomendação lógico
+
+00:03:29,780 --> 00:03:29,790
+que esse daqui não é recomendação lógico
+ 
+
+00:03:29,790 --> 00:03:31,430
+que esse daqui não é recomendação lógico
+já falei e também é claro que isso aqui
+
+00:03:31,430 --> 00:03:31,440
+já falei e também é claro que isso aqui
+ 
+
+00:03:31,440 --> 00:03:34,670
+já falei e também é claro que isso aqui
+não há resultado definitivo porque Cap 1
+
+00:03:34,670 --> 00:03:34,680
+não há resultado definitivo porque Cap 1
+ 
+
+00:03:34,680 --> 00:03:36,620
+não há resultado definitivo porque Cap 1
+trimestre a espaço muito curto de tempo
+
+00:03:36,620 --> 00:03:36,630
+trimestre a espaço muito curto de tempo
+ 
+
+00:03:36,630 --> 00:03:38,660
+trimestre a espaço muito curto de tempo
+pode ser que se deu muito certo mais
+
+00:03:38,660 --> 00:03:38,670
+pode ser que se deu muito certo mais
+ 
+
+00:03:38,670 --> 00:03:40,460
+pode ser que se deu muito certo mais
+para frente e pode ser que isso não deu
+
+00:03:40,460 --> 00:03:40,470
+para frente e pode ser que isso não deu
+ 
+
+00:03:40,470 --> 00:03:41,930
+para frente e pode ser que isso não deu
+Tão certo assim mais para frente a gente
+
+00:03:41,930 --> 00:03:41,940
+Tão certo assim mais para frente a gente
+ 
+
+00:03:41,940 --> 00:03:44,900
+Tão certo assim mais para frente a gente
+pegasse um ano 2 anos 3 anos 5 anos 10
+
+00:03:44,900 --> 00:03:44,910
+pegasse um ano 2 anos 3 anos 5 anos 10
+ 
+
+00:03:44,910 --> 00:03:46,850
+pegasse um ano 2 anos 3 anos 5 anos 10
+anos mas eu também vou explicar porque a
+
+00:03:46,850 --> 00:03:46,860
+anos mas eu também vou explicar porque a
+ 
+
+00:03:46,860 --> 00:03:48,470
+anos mas eu também vou explicar porque a
+gente não tá usando o histórico de teste
+
+00:03:48,470 --> 00:03:48,480
+gente não tá usando o histórico de teste
+ 
+
+00:03:48,480 --> 00:03:50,660
+gente não tá usando o histórico de teste
+maior dentro do nosso projeto Então bora
+
+00:03:50,660 --> 00:03:50,670
+maior dentro do nosso projeto Então bora
+ 
+
+00:03:50,670 --> 00:03:53,180
+maior dentro do nosso projeto Então bora
+começar basicamente todos os projetos
+
+00:03:53,180 --> 00:03:53,190
+começar basicamente todos os projetos
+ 
+
+00:03:53,190 --> 00:03:54,710
+começar basicamente todos os projetos
+ele vai ser dividido em quatro aulas
+
+00:03:54,710 --> 00:03:54,720
+ele vai ser dividido em quatro aulas
+ 
+
+00:03:54,720 --> 00:03:56,330
+ele vai ser dividido em quatro aulas
+essa aqui é a primeira aula em que eu
+
+00:03:56,330 --> 00:03:56,340
+essa aqui é a primeira aula em que eu
+ 
+
+00:03:56,340 --> 00:03:57,680
+essa aqui é a primeira aula em que eu
+vou te explicar tudo que eu fiz ao longo
+
+00:03:57,680 --> 00:03:57,690
+vou te explicar tudo que eu fiz ao longo
+ 
+
+00:03:57,690 --> 00:04:00,000
+vou te explicar tudo que eu fiz ao longo
+desse projeto o passo a passo e Jesus
+
+00:04:00,000 --> 00:04:00,010
+desse projeto o passo a passo e Jesus
+ 
+
+00:04:00,010 --> 00:04:01,710
+desse projeto o passo a passo e Jesus
+eu vou trocar já meio que deu um spoiler
+
+00:04:01,710 --> 00:04:01,720
+eu vou trocar já meio que deu um spoiler
+ 
+
+00:04:01,720 --> 00:04:04,649
+eu vou trocar já meio que deu um spoiler
+para vocês depois eu vou pegar na aula
+
+00:04:04,649 --> 00:04:04,659
+para vocês depois eu vou pegar na aula
+ 
+
+00:04:04,659 --> 00:04:06,839
+para vocês depois eu vou pegar na aula
+que vem na segunda aula desse projeto eu
+
+00:04:06,839 --> 00:04:06,849
+que vem na segunda aula desse projeto eu
+ 
+
+00:04:06,849 --> 00:04:08,309
+que vem na segunda aula desse projeto eu
+vou pegar todas as informações da
+
+00:04:08,309 --> 00:04:08,319
+vou pegar todas as informações da
+ 
+
+00:04:08,319 --> 00:04:10,399
+vou pegar todas as informações da
+empresa e criar uma base de dados
+
+00:04:10,399 --> 00:04:10,409
+empresa e criar uma base de dados
+ 
+
+00:04:10,409 --> 00:04:13,110
+empresa e criar uma base de dados
+organizada para a gente conseguir aí sim
+
+00:04:13,110 --> 00:04:13,120
+organizada para a gente conseguir aí sim
+ 
+
+00:04:13,120 --> 00:04:15,630
+organizada para a gente conseguir aí sim
+fazer análise das empresas beleza na
+
+00:04:15,630 --> 00:04:15,640
+fazer análise das empresas beleza na
+ 
+
+00:04:15,640 --> 00:04:17,009
+fazer análise das empresas beleza na
+terceira aula a gente vai fazer uma
+
+00:04:17,009 --> 00:04:17,019
+terceira aula a gente vai fazer uma
+ 
+
+00:04:17,019 --> 00:04:18,840
+terceira aula a gente vai fazer uma
+análise exploratória dos nossos dados
+
+00:04:18,840 --> 00:04:18,850
+análise exploratória dos nossos dados
+ 
+
+00:04:18,850 --> 00:04:20,370
+análise exploratória dos nossos dados
+que é uma etapa muito importante em
+
+00:04:20,370 --> 00:04:20,380
+que é uma etapa muito importante em
+ 
+
+00:04:20,380 --> 00:04:22,100
+que é uma etapa muito importante em
+qualquer projeto de ciências de dados
+
+00:04:22,100 --> 00:04:22,110
+qualquer projeto de ciências de dados
+ 
+
+00:04:22,110 --> 00:04:24,420
+qualquer projeto de ciências de dados
+corrigir algum tipo de problema que a
+
+00:04:24,420 --> 00:04:24,430
+corrigir algum tipo de problema que a
+ 
+
+00:04:24,430 --> 00:04:26,550
+corrigir algum tipo de problema que a
+gente encontra ali dentro e preparar
+
+00:04:26,550 --> 00:04:26,560
+gente encontra ali dentro e preparar
+ 
+
+00:04:26,560 --> 00:04:28,290
+gente encontra ali dentro e preparar
+para a nossa Inteligência Artificial a
+
+00:04:28,290 --> 00:04:28,300
+para a nossa Inteligência Artificial a
+ 
+
+00:04:28,300 --> 00:04:29,640
+para a nossa Inteligência Artificial a
+gente vai preparar todo o nosso ambiente
+
+00:04:29,640 --> 00:04:29,650
+gente vai preparar todo o nosso ambiente
+ 
+
+00:04:29,650 --> 00:04:31,529
+gente vai preparar todo o nosso ambiente
+para poder usar Inteligência Artificial
+
+00:04:31,529 --> 00:04:31,539
+para poder usar Inteligência Artificial
+ 
+
+00:04:31,539 --> 00:04:33,270
+para poder usar Inteligência Artificial
+E aí na última aula a gente simplesmente
+
+00:04:33,270 --> 00:04:33,280
+E aí na última aula a gente simplesmente
+ 
+
+00:04:33,280 --> 00:04:34,980
+E aí na última aula a gente simplesmente
+treina o modelo de Inteligência
+
+00:04:34,980 --> 00:04:34,990
+treina o modelo de Inteligência
+ 
+
+00:04:34,990 --> 00:04:36,779
+treina o modelo de Inteligência
+Artificial escolhe qual é o melhor
+
+00:04:36,779 --> 00:04:36,789
+Artificial escolhe qual é o melhor
+ 
+
+00:04:36,789 --> 00:04:39,150
+Artificial escolhe qual é o melhor
+modelo E aí faz uma previsão e análise
+
+00:04:39,150 --> 00:04:39,160
+modelo E aí faz uma previsão e análise
+ 
+
+00:04:39,160 --> 00:04:41,550
+modelo E aí faz uma previsão e análise
+dos resultados para ver se essa carteira
+
+00:04:41,550 --> 00:04:41,560
+dos resultados para ver se essa carteira
+ 
+
+00:04:41,560 --> 00:04:43,379
+dos resultados para ver se essa carteira
+que o nosso modelo esteja artificial tá
+
+00:04:43,379 --> 00:04:43,389
+que o nosso modelo esteja artificial tá
+ 
+
+00:04:43,389 --> 00:04:46,200
+que o nosso modelo esteja artificial tá
+indo bem ou tá indo do mal beleza mas
+
+00:04:46,200 --> 00:04:46,210
+indo bem ou tá indo do mal beleza mas
+ 
+
+00:04:46,210 --> 00:04:47,460
+indo bem ou tá indo do mal beleza mas
+que a gente vai ser a nossa lógica essas
+
+00:04:47,460 --> 00:04:47,470
+que a gente vai ser a nossa lógica essas
+ 
+
+00:04:47,470 --> 00:04:49,620
+que a gente vai ser a nossa lógica essas
+quatro etapas para você acompanhar essas
+
+00:04:49,620 --> 00:04:49,630
+quatro etapas para você acompanhar essas
+ 
+
+00:04:49,630 --> 00:04:51,120
+quatro etapas para você acompanhar essas
+quatro etapas eu vou deixar aqui na
+
+00:04:51,120 --> 00:04:51,130
+quatro etapas eu vou deixar aqui na
+ 
+
+00:04:51,130 --> 00:04:53,460
+quatro etapas eu vou deixar aqui na
+descrição o link para você se cadastrar
+
+00:04:53,460 --> 00:04:53,470
+descrição o link para você se cadastrar
+ 
+
+00:04:53,470 --> 00:04:55,529
+descrição o link para você se cadastrar
+para ser avisado de todos os vídeos
+
+00:04:55,529 --> 00:04:55,539
+para ser avisado de todos os vídeos
+ 
+
+00:04:55,539 --> 00:04:57,450
+para ser avisado de todos os vídeos
+quando a gente liberar esses vídeos
+
+00:04:57,450 --> 00:04:57,460
+quando a gente liberar esses vídeos
+ 
+
+00:04:57,460 --> 00:05:00,010
+quando a gente liberar esses vídeos
+desse projeto Beleza então vai lá no
+
+00:05:00,010 --> 00:05:00,020
+desse projeto Beleza então vai lá no
+ 
+
+00:05:00,020 --> 00:05:02,260
+desse projeto Beleza então vai lá no
+eu sou tem esse link tem líquido projeto
+
+00:05:02,260 --> 00:05:02,270
+eu sou tem esse link tem líquido projeto
+ 
+
+00:05:02,270 --> 00:05:04,029
+eu sou tem esse link tem líquido projeto
+de referência tem vários materiais aqui
+
+00:05:04,029 --> 00:05:04,039
+de referência tem vários materiais aqui
+ 
+
+00:05:04,039 --> 00:05:06,279
+de referência tem vários materiais aqui
+disponível para você beleza então vai no
+
+00:05:06,279 --> 00:05:06,289
+disponível para você beleza então vai no
+ 
+
+00:05:06,289 --> 00:05:08,140
+disponível para você beleza então vai no
+link da descrição pega lá e já garanti
+
+00:05:08,140 --> 00:05:08,150
+link da descrição pega lá e já garanti
+ 
+
+00:05:08,150 --> 00:05:09,339
+link da descrição pega lá e já garanti
+que você vai conseguir acompanhar tudo
+
+00:05:09,339 --> 00:05:09,349
+que você vai conseguir acompanhar tudo
+ 
+
+00:05:09,349 --> 00:05:12,189
+que você vai conseguir acompanhar tudo
+numa boa show de bom vamo então começar
+
+00:05:12,189 --> 00:05:12,199
+numa boa show de bom vamo então começar
+ 
+
+00:05:12,199 --> 00:05:14,980
+numa boa show de bom vamo então começar
+a aula um passo a passo do nosso projeto
+
+00:05:14,980 --> 00:05:14,990
+a aula um passo a passo do nosso projeto
+ 
+
+00:05:14,990 --> 00:05:16,510
+a aula um passo a passo do nosso projeto
+Vamos pensar aqui pra gente fazer esse
+
+00:05:16,510 --> 00:05:16,520
+Vamos pensar aqui pra gente fazer esse
+ 
+
+00:05:16,520 --> 00:05:17,770
+Vamos pensar aqui pra gente fazer esse
+projeto mas que a mente que a gente vai
+
+00:05:17,770 --> 00:05:17,780
+projeto mas que a mente que a gente vai
+ 
+
+00:05:17,780 --> 00:05:19,330
+projeto mas que a mente que a gente vai
+precisar fazer de forma resumida é isso
+
+00:05:19,330 --> 00:05:19,340
+precisar fazer de forma resumida é isso
+ 
+
+00:05:19,340 --> 00:05:20,770
+precisar fazer de forma resumida é isso
+aqui que eu falei pra vocês a gente vai
+
+00:05:20,770 --> 00:05:20,780
+aqui que eu falei pra vocês a gente vai
+ 
+
+00:05:20,780 --> 00:05:22,659
+aqui que eu falei pra vocês a gente vai
+pegar uma lista de empresas vai pegar as
+
+00:05:22,659 --> 00:05:22,669
+pegar uma lista de empresas vai pegar as
+ 
+
+00:05:22,669 --> 00:05:24,399
+pegar uma lista de empresas vai pegar as
+informações essas empresas passar para
+
+00:05:24,399 --> 00:05:24,409
+informações essas empresas passar para
+ 
+
+00:05:24,409 --> 00:05:25,779
+informações essas empresas passar para
+você Inteligência Artificial e ela que
+
+00:05:25,779 --> 00:05:25,789
+você Inteligência Artificial e ela que
+ 
+
+00:05:25,789 --> 00:05:27,700
+você Inteligência Artificial e ela que
+vai escolher Quais empresas a gente vai
+
+00:05:27,700 --> 00:05:27,710
+vai escolher Quais empresas a gente vai
+ 
+
+00:05:27,710 --> 00:05:29,200
+vai escolher Quais empresas a gente vai
+comprar agora vamos entender isso de
+
+00:05:29,200 --> 00:05:29,210
+comprar agora vamos entender isso de
+ 
+
+00:05:29,210 --> 00:05:31,420
+comprar agora vamos entender isso de
+forma mais detalhada o primeiro passo
+
+00:05:31,420 --> 00:05:31,430
+forma mais detalhada o primeiro passo
+ 
+
+00:05:31,430 --> 00:05:32,860
+forma mais detalhada o primeiro passo
+que a gente vai fazer é escolher Quais
+
+00:05:32,860 --> 00:05:32,870
+que a gente vai fazer é escolher Quais
+ 
+
+00:05:32,870 --> 00:05:33,999
+que a gente vai fazer é escolher Quais
+são as empresas que a gente vai analisar
+
+00:05:33,999 --> 00:05:34,009
+são as empresas que a gente vai analisar
+ 
+
+00:05:34,009 --> 00:05:35,830
+são as empresas que a gente vai analisar
+a gente vai analisar todas as empresas
+
+00:05:35,830 --> 00:05:35,840
+a gente vai analisar todas as empresas
+ 
+
+00:05:35,840 --> 00:05:37,270
+a gente vai analisar todas as empresas
+que estão disponíveis por exemplo na
+
+00:05:37,270 --> 00:05:37,280
+que estão disponíveis por exemplo na
+ 
+
+00:05:37,280 --> 00:05:39,399
+que estão disponíveis por exemplo na
+Bolsa de Valores trás analisar a bolsa
+
+00:05:39,399 --> 00:05:39,409
+Bolsa de Valores trás analisar a bolsa
+ 
+
+00:05:39,409 --> 00:05:41,469
+Bolsa de Valores trás analisar a bolsa
+do Brasil a bolsa dos Estados Unidos no
+
+00:05:41,469 --> 00:05:41,479
+do Brasil a bolsa dos Estados Unidos no
+ 
+
+00:05:41,479 --> 00:05:44,350
+do Brasil a bolsa dos Estados Unidos no
+fim aqui no caso eu peguei as empresas
+
+00:05:44,350 --> 00:05:44,360
+fim aqui no caso eu peguei as empresas
+ 
+
+00:05:44,360 --> 00:05:46,870
+fim aqui no caso eu peguei as empresas
+do índice Bovespa Beleza então no caso
+
+00:05:46,870 --> 00:05:46,880
+do índice Bovespa Beleza então no caso
+ 
+
+00:05:46,880 --> 00:05:49,899
+do índice Bovespa Beleza então no caso
+eu peguei uma lista com 77 empresas 77
+
+00:05:49,899 --> 00:05:49,909
+eu peguei uma lista com 77 empresas 77
+ 
+
+00:05:49,909 --> 00:05:52,570
+eu peguei uma lista com 77 empresas 77
+códigos de ação que representam uma
+
+00:05:52,570 --> 00:05:52,580
+códigos de ação que representam uma
+ 
+
+00:05:52,580 --> 00:05:54,670
+códigos de ação que representam uma
+empresa mas realmente essa lógica e aí
+
+00:05:54,670 --> 00:05:54,680
+empresa mas realmente essa lógica e aí
+ 
+
+00:05:54,680 --> 00:05:56,830
+empresa mas realmente essa lógica e aí
+depois eu entrei nesse site daqui do
+
+00:05:56,830 --> 00:05:56,840
+depois eu entrei nesse site daqui do
+ 
+
+00:05:56,840 --> 00:05:59,499
+depois eu entrei nesse site daqui do
+fundamentos e eu peguei as informações
+
+00:05:59,499 --> 00:05:59,509
+fundamentos e eu peguei as informações
+ 
+
+00:05:59,509 --> 00:06:00,020
+fundamentos e eu peguei as informações
+dessa sempre
+
+00:06:00,020 --> 00:06:00,030
+dessa sempre
+ 
+
+00:06:00,030 --> 00:06:02,720
+dessa sempre
+o balanço e demonstrativo de resultado
+
+00:06:02,720 --> 00:06:02,730
+o balanço e demonstrativo de resultado
+ 
+
+00:06:02,730 --> 00:06:04,880
+o balanço e demonstrativo de resultado
+trimestre por trimestre de cada uma
+
+00:06:04,880 --> 00:06:04,890
+trimestre por trimestre de cada uma
+ 
+
+00:06:04,890 --> 00:06:07,190
+trimestre por trimestre de cada uma
+dessas empresas se você quiser pegar
+
+00:06:07,190 --> 00:06:07,200
+dessas empresas se você quiser pegar
+ 
+
+00:06:07,200 --> 00:06:08,930
+dessas empresas se você quiser pegar
+esses balanços disponíveis eu vou deixar
+
+00:06:08,930 --> 00:06:08,940
+esses balanços disponíveis eu vou deixar
+ 
+
+00:06:08,940 --> 00:06:10,460
+esses balanços disponíveis eu vou deixar
+no link da descrição também nos
+
+00:06:10,460 --> 00:06:10,470
+no link da descrição também nos
+ 
+
+00:06:10,470 --> 00:06:12,950
+no link da descrição também nos
+materiais da aula então pega lá você vai
+
+00:06:12,950 --> 00:06:12,960
+materiais da aula então pega lá você vai
+ 
+
+00:06:12,960 --> 00:06:14,330
+materiais da aula então pega lá você vai
+poder fazer o download do arquivo de
+
+00:06:14,330 --> 00:06:14,340
+poder fazer o download do arquivo de
+ 
+
+00:06:14,340 --> 00:06:16,220
+poder fazer o download do arquivo de
+todos os balanços de uma vez mas se não
+
+00:06:16,220 --> 00:06:16,230
+todos os balanços de uma vez mas se não
+ 
+
+00:06:16,230 --> 00:06:18,230
+todos os balanços de uma vez mas se não
+é só você entrar no site do fundamento
+
+00:06:18,230 --> 00:06:18,240
+é só você entrar no site do fundamento
+ 
+
+00:06:18,240 --> 00:06:19,400
+é só você entrar no site do fundamento
+até porque se você tiver vendo esse
+
+00:06:19,400 --> 00:06:19,410
+até porque se você tiver vendo esse
+ 
+
+00:06:19,410 --> 00:06:21,200
+até porque se você tiver vendo esse
+vídeo daqui a um ano que ele foi lançado
+
+00:06:21,200 --> 00:06:21,210
+vídeo daqui a um ano que ele foi lançado
+ 
+
+00:06:21,210 --> 00:06:23,540
+vídeo daqui a um ano que ele foi lançado
+Pode ser que já tenha pode ser nome com
+
+00:06:23,540 --> 00:06:23,550
+Pode ser que já tenha pode ser nome com
+ 
+
+00:06:23,550 --> 00:06:26,510
+Pode ser que já tenha pode ser nome com
+certeza vão ter muito mais trimestres né
+
+00:06:26,510 --> 00:06:26,520
+certeza vão ter muito mais trimestres né
+ 
+
+00:06:26,520 --> 00:06:27,680
+certeza vão ter muito mais trimestres né
+eu seja muito mais informações
+
+00:06:27,680 --> 00:06:27,690
+eu seja muito mais informações
+ 
+
+00:06:27,690 --> 00:06:29,870
+eu seja muito mais informações
+disponíveis dentro do site fundamentos
+
+00:06:29,870 --> 00:06:29,880
+disponíveis dentro do site fundamentos
+ 
+
+00:06:29,880 --> 00:06:31,130
+disponíveis dentro do site fundamentos
+vai lá no site tenis e pega as
+
+00:06:31,130 --> 00:06:31,140
+vai lá no site tenis e pega as
+ 
+
+00:06:31,140 --> 00:06:33,530
+vai lá no site tenis e pega as
+informações de lá é gratuito pelo menos
+
+00:06:33,530 --> 00:06:33,540
+informações de lá é gratuito pelo menos
+ 
+
+00:06:33,540 --> 00:06:36,740
+informações de lá é gratuito pelo menos
+até o momento onde eu peguei beleza e aí
+
+00:06:36,740 --> 00:06:36,750
+até o momento onde eu peguei beleza e aí
+ 
+
+00:06:36,750 --> 00:06:38,660
+até o momento onde eu peguei beleza e aí
+basicamente mensagem eu peguei duas
+
+00:06:38,660 --> 00:06:38,670
+basicamente mensagem eu peguei duas
+ 
+
+00:06:38,670 --> 00:06:40,730
+basicamente mensagem eu peguei duas
+coisas para cada emprego o balanço
+
+00:06:40,730 --> 00:06:40,740
+coisas para cada emprego o balanço
+ 
+
+00:06:40,740 --> 00:06:42,440
+coisas para cada emprego o balanço
+patrimonial e demonstrativo de
+
+00:06:42,440 --> 00:06:42,450
+patrimonial e demonstrativo de
+ 
+
+00:06:42,450 --> 00:06:44,180
+patrimonial e demonstrativo de
+resultados se você não sabe o que que
+
+00:06:44,180 --> 00:06:44,190
+resultados se você não sabe o que que
+ 
+
+00:06:44,190 --> 00:06:46,220
+resultados se você não sabe o que que
+são essas duas coisas não tem problema
+
+00:06:46,220 --> 00:06:46,230
+são essas duas coisas não tem problema
+ 
+
+00:06:46,230 --> 00:06:49,190
+são essas duas coisas não tem problema
+basicamente são informações financeiras
+
+00:06:49,190 --> 00:06:49,200
+basicamente são informações financeiras
+ 
+
+00:06:49,200 --> 00:06:50,420
+basicamente são informações financeiras
+das empresas quanto de dinheiro a
+
+00:06:50,420 --> 00:06:50,430
+das empresas quanto de dinheiro a
+ 
+
+00:06:50,430 --> 00:06:52,700
+das empresas quanto de dinheiro a
+empresa tem ponto empresa tava batendo
+
+00:06:52,700 --> 00:06:52,710
+empresa tem ponto empresa tava batendo
+ 
+
+00:06:52,710 --> 00:06:54,080
+empresa tem ponto empresa tava batendo
+de venda quanto que ela tá tendo de
+
+00:06:54,080 --> 00:06:54,090
+de venda quanto que ela tá tendo de
+ 
+
+00:06:54,090 --> 00:06:55,970
+de venda quanto que ela tá tendo de
+custo quando ela tá tendo de lucro enfim
+
+00:06:55,970 --> 00:06:55,980
+custo quando ela tá tendo de lucro enfim
+ 
+
+00:06:55,980 --> 00:06:57,980
+custo quando ela tá tendo de lucro enfim
+são as informações que a gente vai
+
+00:06:57,980 --> 00:06:57,990
+são as informações que a gente vai
+ 
+
+00:06:57,990 --> 00:06:59,999
+são as informações que a gente vai
+precisar dessas empresas para o nosso
+
+00:06:59,999 --> 00:07:00,009
+precisar dessas empresas para o nosso
+ 
+
+00:07:00,009 --> 00:07:01,829
+precisar dessas empresas para o nosso
+a inteligência artificial conseguir
+
+00:07:01,829 --> 00:07:01,839
+a inteligência artificial conseguir
+ 
+
+00:07:01,839 --> 00:07:03,719
+a inteligência artificial conseguir
+saber se aquela empresa tá no momento
+
+00:07:03,719 --> 00:07:03,729
+saber se aquela empresa tá no momento
+ 
+
+00:07:03,729 --> 00:07:05,999
+saber se aquela empresa tá no momento
+bom para a gente comprar ou não beleza
+
+00:07:05,999 --> 00:07:06,009
+bom para a gente comprar ou não beleza
+ 
+
+00:07:06,009 --> 00:07:08,820
+bom para a gente comprar ou não beleza
+essa loja e aí depois de pegar o balanço
+
+00:07:08,820 --> 00:07:08,830
+essa loja e aí depois de pegar o balanço
+ 
+
+00:07:08,830 --> 00:07:10,049
+essa loja e aí depois de pegar o balanço
+demonstrativo resultado de cada uma
+
+00:07:10,049 --> 00:07:10,059
+demonstrativo resultado de cada uma
+ 
+
+00:07:10,059 --> 00:07:11,700
+demonstrativo resultado de cada uma
+dessas empresas eu fui pegar as cotações
+
+00:07:11,700 --> 00:07:11,710
+dessas empresas eu fui pegar as cotações
+ 
+
+00:07:11,710 --> 00:07:14,100
+dessas empresas eu fui pegar as cotações
+dessas empresas por quê porque nosso
+
+00:07:14,100 --> 00:07:14,110
+dessas empresas por quê porque nosso
+ 
+
+00:07:14,110 --> 00:07:16,170
+dessas empresas por quê porque nosso
+objetivo é saber se a gente consegue
+
+00:07:16,170 --> 00:07:16,180
+objetivo é saber se a gente consegue
+ 
+
+00:07:16,180 --> 00:07:17,909
+objetivo é saber se a gente consegue
+construir uma carteira de investimento
+
+00:07:17,909 --> 00:07:17,919
+construir uma carteira de investimento
+ 
+
+00:07:17,919 --> 00:07:21,269
+construir uma carteira de investimento
+que valorize né então eu já tive aqui de
+
+00:07:21,269 --> 00:07:21,279
+que valorize né então eu já tive aqui de
+ 
+
+00:07:21,279 --> 00:07:23,670
+que valorize né então eu já tive aqui de
+trimestre trimestre a carteira que nossa
+
+00:07:23,670 --> 00:07:23,680
+trimestre trimestre a carteira que nossa
+ 
+
+00:07:23,680 --> 00:07:26,700
+trimestre trimestre a carteira que nossa
+Inteligência Artificial construir elas
+
+00:07:26,700 --> 00:07:26,710
+Inteligência Artificial construir elas
+ 
+
+00:07:26,710 --> 00:07:28,889
+Inteligência Artificial construir elas
+seja valorizada a caráter México e vai
+
+00:07:28,889 --> 00:07:28,899
+seja valorizada a caráter México e vai
+ 
+
+00:07:28,899 --> 00:07:30,809
+seja valorizada a caráter México e vai
+passando então agora seguinte primeiro a
+
+00:07:30,809 --> 00:07:30,819
+passando então agora seguinte primeiro a
+ 
+
+00:07:30,819 --> 00:07:32,909
+passando então agora seguinte primeiro a
+nossa tomada de decisão aqui tá sendo a
+
+00:07:32,909 --> 00:07:32,919
+nossa tomada de decisão aqui tá sendo a
+ 
+
+00:07:32,919 --> 00:07:35,129
+nossa tomada de decisão aqui tá sendo a
+tomar injeção trimestral Ou seja no
+
+00:07:35,129 --> 00:07:35,139
+tomar injeção trimestral Ou seja no
+ 
+
+00:07:35,139 --> 00:07:36,450
+tomar injeção trimestral Ou seja no
+início trimestre a escolha Quais
+
+00:07:36,450 --> 00:07:36,460
+início trimestre a escolha Quais
+ 
+
+00:07:36,460 --> 00:07:37,799
+início trimestre a escolha Quais
+empresas eu voltei na minha carteira
+
+00:07:37,799 --> 00:07:37,809
+empresas eu voltei na minha carteira
+ 
+
+00:07:37,809 --> 00:07:40,079
+empresas eu voltei na minha carteira
+durante aquele trimestre inteiro então
+
+00:07:40,079 --> 00:07:40,089
+durante aquele trimestre inteiro então
+ 
+
+00:07:40,089 --> 00:07:42,629
+durante aquele trimestre inteiro então
+ao longo do ano você tem quatro tomada
+
+00:07:42,629 --> 00:07:42,639
+ao longo do ano você tem quatro tomada
+ 
+
+00:07:42,639 --> 00:07:44,279
+ao longo do ano você tem quatro tomada
+de decisão primeiro trimestre 2º
+
+00:07:44,279 --> 00:07:44,289
+de decisão primeiro trimestre 2º
+ 
+
+00:07:44,289 --> 00:07:46,110
+de decisão primeiro trimestre 2º
+trimestre 3º trimestre 4º Trimestre
+
+00:07:46,110 --> 00:07:46,120
+trimestre 3º trimestre 4º Trimestre
+ 
+
+00:07:46,120 --> 00:07:48,600
+trimestre 3º trimestre 4º Trimestre
+Beleza então bastante isso e a cada
+
+00:07:48,600 --> 00:07:48,610
+Beleza então bastante isso e a cada
+ 
+
+00:07:48,610 --> 00:07:49,799
+Beleza então bastante isso e a cada
+trimestre Você tem uma carteira
+
+00:07:49,799 --> 00:07:49,809
+trimestre Você tem uma carteira
+ 
+
+00:07:49,809 --> 00:07:51,839
+trimestre Você tem uma carteira
+completamente nova Pode ser que tem
+
+00:07:51,839 --> 00:07:51,849
+completamente nova Pode ser que tem
+ 
+
+00:07:51,849 --> 00:07:53,279
+completamente nova Pode ser que tem
+alguma coisa assim da carteira antiga
+
+00:07:53,279 --> 00:07:53,289
+alguma coisa assim da carteira antiga
+ 
+
+00:07:53,289 --> 00:07:55,649
+alguma coisa assim da carteira antiga
+Mas pode ser que ela seja 100% diferente
+
+00:07:55,649 --> 00:07:55,659
+Mas pode ser que ela seja 100% diferente
+ 
+
+00:07:55,659 --> 00:07:57,570
+Mas pode ser que ela seja 100% diferente
+O importante você entender o seguinte a
+
+00:07:57,570 --> 00:07:57,580
+O importante você entender o seguinte a
+ 
+
+00:07:57,580 --> 00:07:59,219
+O importante você entender o seguinte a
+cada trimestre a nossa Inteligência
+
+00:07:59,219 --> 00:07:59,229
+cada trimestre a nossa Inteligência
+ 
+
+00:07:59,229 --> 00:08:00,010
+cada trimestre a nossa Inteligência
+Artificial vai Tom
+
+00:08:00,010 --> 00:08:00,020
+Artificial vai Tom
+ 
+
+00:08:00,020 --> 00:08:02,680
+Artificial vai Tom
+a decisão de quais ações ela tem que ter
+
+00:08:02,680 --> 00:08:02,690
+a decisão de quais ações ela tem que ter
+ 
+
+00:08:02,690 --> 00:08:05,580
+a decisão de quais ações ela tem que ter
+na carteira E aí repara o seguinte
+
+00:08:05,580 --> 00:08:05,590
+na carteira E aí repara o seguinte
+ 
+
+00:08:05,590 --> 00:08:07,980
+na carteira E aí repara o seguinte
+a prova dela tomar essa decisão antes de
+
+00:08:07,980 --> 00:08:07,990
+a prova dela tomar essa decisão antes de
+ 
+
+00:08:07,990 --> 00:08:09,450
+a prova dela tomar essa decisão antes de
+duas informações ela precisa das
+
+00:08:09,450 --> 00:08:09,460
+duas informações ela precisa das
+ 
+
+00:08:09,460 --> 00:08:11,460
+duas informações ela precisa das
+informações das empresas e Alexandre a
+
+00:08:11,460 --> 00:08:11,470
+informações das empresas e Alexandre a
+ 
+
+00:08:11,470 --> 00:08:13,740
+informações das empresas e Alexandre a
+cotação das empresas porque porque Qual
+
+00:08:13,740 --> 00:08:13,750
+cotação das empresas porque porque Qual
+ 
+
+00:08:13,750 --> 00:08:15,480
+cotação das empresas porque porque Qual
+é o objetivo desse aqui comigo nosso
+
+00:08:15,480 --> 00:08:15,490
+é o objetivo desse aqui comigo nosso
+ 
+
+00:08:15,490 --> 00:08:17,280
+é o objetivo desse aqui comigo nosso
+objetivo é que inteligente oficial pense
+
+00:08:17,280 --> 00:08:17,290
+objetivo é que inteligente oficial pense
+ 
+
+00:08:17,290 --> 00:08:19,830
+objetivo é que inteligente oficial pense
+mais ou menos como a gente e como que a
+
+00:08:19,830 --> 00:08:19,840
+mais ou menos como a gente e como que a
+ 
+
+00:08:19,840 --> 00:08:21,900
+mais ou menos como a gente e como que a
+gente pensa a gente vão dizer que a
+
+00:08:21,900 --> 00:08:21,910
+gente pensa a gente vão dizer que a
+ 
+
+00:08:21,910 --> 00:08:23,130
+gente pensa a gente vão dizer que a
+gente vai analisar uma empresa de forma
+
+00:08:23,130 --> 00:08:23,140
+gente vai analisar uma empresa de forma
+ 
+
+00:08:23,140 --> 00:08:25,590
+gente vai analisar uma empresa de forma
+que bem bem bem simplificada falei não
+
+00:08:25,590 --> 00:08:25,600
+que bem bem bem simplificada falei não
+ 
+
+00:08:25,600 --> 00:08:28,170
+que bem bem bem simplificada falei não
+sou nenhum Expert de Finanças mas
+
+00:08:28,170 --> 00:08:28,180
+sou nenhum Expert de Finanças mas
+ 
+
+00:08:28,180 --> 00:08:29,940
+sou nenhum Expert de Finanças mas
+essencialmente que a gente faria é a
+
+00:08:29,940 --> 00:08:29,950
+essencialmente que a gente faria é a
+ 
+
+00:08:29,950 --> 00:08:31,710
+essencialmente que a gente faria é a
+gente olha os fundamentos da empresa a
+
+00:08:31,710 --> 00:08:31,720
+gente olha os fundamentos da empresa a
+ 
+
+00:08:31,720 --> 00:08:33,720
+gente olha os fundamentos da empresa a
+gente olha os números da empresa E
+
+00:08:33,720 --> 00:08:33,730
+gente olha os números da empresa E
+ 
+
+00:08:33,730 --> 00:08:35,820
+gente olha os números da empresa E
+analisando a progressão dos números da
+
+00:08:35,820 --> 00:08:35,830
+analisando a progressão dos números da
+ 
+
+00:08:35,830 --> 00:08:38,130
+analisando a progressão dos números da
+empresa de trimestre para trimestre como
+
+00:08:38,130 --> 00:08:38,140
+empresa de trimestre para trimestre como
+ 
+
+00:08:38,140 --> 00:08:40,260
+empresa de trimestre para trimestre como
+que a cotação da empresa tá andando de
+
+00:08:40,260 --> 00:08:40,270
+que a cotação da empresa tá andando de
+ 
+
+00:08:40,270 --> 00:08:42,570
+que a cotação da empresa tá andando de
+trimestre para ter mestre a gente sabe
+
+00:08:42,570 --> 00:08:42,580
+trimestre para ter mestre a gente sabe
+ 
+
+00:08:42,580 --> 00:08:44,100
+trimestre para ter mestre a gente sabe
+se a decisão de investimento que a gente
+
+00:08:44,100 --> 00:08:44,110
+se a decisão de investimento que a gente
+ 
+
+00:08:44,110 --> 00:08:45,840
+se a decisão de investimento que a gente
+Tomou Em algum momento foi boa ou foi
+
+00:08:45,840 --> 00:08:45,850
+Tomou Em algum momento foi boa ou foi
+ 
+
+00:08:45,850 --> 00:08:47,910
+Tomou Em algum momento foi boa ou foi
+ruim tá por exemplo Digamos que lá em
+
+00:08:47,910 --> 00:08:47,920
+ruim tá por exemplo Digamos que lá em
+ 
+
+00:08:47,920 --> 00:08:49,890
+ruim tá por exemplo Digamos que lá em
+janeiro de 2019 no primeiro trimestre
+
+00:08:49,890 --> 00:08:49,900
+janeiro de 2019 no primeiro trimestre
+ 
+
+00:08:49,900 --> 00:08:52,760
+janeiro de 2019 no primeiro trimestre
+2019 e resolvi comprar ações da AMBEV
+
+00:08:52,760 --> 00:08:52,770
+2019 e resolvi comprar ações da AMBEV
+ 
+
+00:08:52,770 --> 00:08:55,230
+2019 e resolvi comprar ações da AMBEV
+comprei ações da AMBEV lá eu vou olhar
+
+00:08:55,230 --> 00:08:55,240
+comprei ações da AMBEV lá eu vou olhar
+ 
+
+00:08:55,240 --> 00:08:57,240
+comprei ações da AMBEV lá eu vou olhar
+hoje em dia e vou ver quanto que tá
+
+00:08:57,240 --> 00:08:57,250
+hoje em dia e vou ver quanto que tá
+ 
+
+00:08:57,250 --> 00:08:59,400
+hoje em dia e vou ver quanto que tá
+custando a São lamberto por quê Porque
+
+00:08:59,400 --> 00:08:59,410
+custando a São lamberto por quê Porque
+ 
+
+00:08:59,410 --> 00:09:00,990
+custando a São lamberto por quê Porque
+se ação da AMBEV que eu comprei lá no
+
+00:09:00,990 --> 00:09:01,000
+se ação da AMBEV que eu comprei lá no
+ 
+
+00:09:01,000 --> 00:09:04,200
+se ação da AMBEV que eu comprei lá no
+início de 2019 tiver valorizado até a
+
+00:09:04,200 --> 00:09:04,210
+início de 2019 tiver valorizado até a
+ 
+
+00:09:04,210 --> 00:09:05,590
+início de 2019 tiver valorizado até a
+data atual significa que eu
+
+00:09:05,590 --> 00:09:05,600
+data atual significa que eu
+ 
+
+00:09:05,600 --> 00:09:07,870
+data atual significa que eu
+a sua decisão de investimento se não
+
+00:09:07,870 --> 00:09:07,880
+a sua decisão de investimento se não
+ 
+
+00:09:07,880 --> 00:09:09,490
+a sua decisão de investimento se não
+tiver caído significa eu tomei uma
+
+00:09:09,490 --> 00:09:09,500
+tiver caído significa eu tomei uma
+ 
+
+00:09:09,500 --> 00:09:11,680
+tiver caído significa eu tomei uma
+decisão de investimento ruim beleza pelo
+
+00:09:11,680 --> 00:09:11,690
+decisão de investimento ruim beleza pelo
+ 
+
+00:09:11,690 --> 00:09:13,059
+decisão de investimento ruim beleza pelo
+menos essa vai ser a loja que a gente
+
+00:09:13,059 --> 00:09:13,069
+menos essa vai ser a loja que a gente
+ 
+
+00:09:13,069 --> 00:09:15,220
+menos essa vai ser a loja que a gente
+vai usar aqui dentro do nosso projeto
+
+00:09:15,220 --> 00:09:15,230
+vai usar aqui dentro do nosso projeto
+ 
+
+00:09:15,230 --> 00:09:17,650
+vai usar aqui dentro do nosso projeto
+Beleza então para isso eu preciso também
+
+00:09:17,650 --> 00:09:17,660
+Beleza então para isso eu preciso também
+ 
+
+00:09:17,660 --> 00:09:19,660
+Beleza então para isso eu preciso também
+das cotações das ações só que quando
+
+00:09:19,660 --> 00:09:19,670
+das cotações das ações só que quando
+ 
+
+00:09:19,670 --> 00:09:21,189
+das cotações das ações só que quando
+você vai pegar a cotação das ações
+
+00:09:21,189 --> 00:09:21,199
+você vai pegar a cotação das ações
+ 
+
+00:09:21,199 --> 00:09:22,360
+você vai pegar a cotação das ações
+Quando você pegar os fundamentos da
+
+00:09:22,360 --> 00:09:22,370
+Quando você pegar os fundamentos da
+ 
+
+00:09:22,370 --> 00:09:24,970
+Quando você pegar os fundamentos da
+empresa aquele problema da vida real
+
+00:09:24,970 --> 00:09:24,980
+empresa aquele problema da vida real
+ 
+
+00:09:24,980 --> 00:09:26,920
+empresa aquele problema da vida real
+Qual o problema da vida real nem todas
+
+00:09:26,920 --> 00:09:26,930
+Qual o problema da vida real nem todas
+ 
+
+00:09:26,930 --> 00:09:29,499
+Qual o problema da vida real nem todas
+as 77 empresas disponíveis aqui vão tá
+
+00:09:29,499 --> 00:09:29,509
+as 77 empresas disponíveis aqui vão tá
+ 
+
+00:09:29,509 --> 00:09:31,449
+as 77 empresas disponíveis aqui vão tá
+disponíveis tudo perfeitinho tudo
+
+00:09:31,449 --> 00:09:31,459
+disponíveis tudo perfeitinho tudo
+ 
+
+00:09:31,459 --> 00:09:32,829
+disponíveis tudo perfeitinho tudo
+bonitinho pra você pegar as cotações
+
+00:09:32,829 --> 00:09:32,839
+bonitinho pra você pegar as cotações
+ 
+
+00:09:32,839 --> 00:09:34,900
+bonitinho pra você pegar as cotações
+fundamentos e assim vai como o nosso
+
+00:09:34,900 --> 00:09:34,910
+fundamentos e assim vai como o nosso
+ 
+
+00:09:34,910 --> 00:09:37,120
+fundamentos e assim vai como o nosso
+caso Pulgas empresas não tinham essas
+
+00:09:37,120 --> 00:09:37,130
+caso Pulgas empresas não tinham essas
+ 
+
+00:09:37,130 --> 00:09:39,970
+caso Pulgas empresas não tinham essas
+duas informações já bonitinhas redondas
+
+00:09:39,970 --> 00:09:39,980
+duas informações já bonitinhas redondas
+ 
+
+00:09:39,980 --> 00:09:42,009
+duas informações já bonitinhas redondas
+tudo gabarito para gente então a gente
+
+00:09:42,009 --> 00:09:42,019
+tudo gabarito para gente então a gente
+ 
+
+00:09:42,019 --> 00:09:44,050
+tudo gabarito para gente então a gente
+diminuiu a quantidade de empresas que a
+
+00:09:44,050 --> 00:09:44,060
+diminuiu a quantidade de empresas que a
+ 
+
+00:09:44,060 --> 00:09:45,819
+diminuiu a quantidade de empresas que a
+gente vai analisar eu saí de 77 empresas
+
+00:09:45,819 --> 00:09:45,829
+gente vai analisar eu saí de 77 empresas
+ 
+
+00:09:45,829 --> 00:09:48,939
+gente vai analisar eu saí de 77 empresas
+para 65 empresas estão nesse momento eu
+
+00:09:48,939 --> 00:09:48,949
+para 65 empresas estão nesse momento eu
+ 
+
+00:09:48,949 --> 00:09:51,759
+para 65 empresas estão nesse momento eu
+tenho uma base da de 65 empresas a
+
+00:09:51,759 --> 00:09:51,769
+tenho uma base da de 65 empresas a
+ 
+
+00:09:51,769 --> 00:09:54,610
+tenho uma base da de 65 empresas a
+cotação dessas empresas desde o início
+
+00:09:54,610 --> 00:09:54,620
+cotação dessas empresas desde o início
+ 
+
+00:09:54,620 --> 00:09:56,920
+cotação dessas empresas desde o início
+de 2013 que foi o primeiro trimestre que
+
+00:09:56,920 --> 00:09:56,930
+de 2013 que foi o primeiro trimestre que
+ 
+
+00:09:56,930 --> 00:09:59,620
+de 2013 que foi o primeiro trimestre que
+a gente pegou 1º Semestre 2013 até o
+
+00:09:59,620 --> 00:09:59,630
+a gente pegou 1º Semestre 2013 até o
+ 
+
+00:09:59,630 --> 00:10:03,280
+a gente pegou 1º Semestre 2013 até o
+final de 2020 que foi a última cotação a
+
+00:10:03,280 --> 00:10:03,290
+final de 2020 que foi a última cotação a
+ 
+
+00:10:03,290 --> 00:10:05,230
+final de 2020 que foi a última cotação a
+última os últimos fundamentos aqui da
+
+00:10:05,230 --> 00:10:05,240
+última os últimos fundamentos aqui da
+ 
+
+00:10:05,240 --> 00:10:05,570
+última os últimos fundamentos aqui da
+empresa
+
+00:10:05,570 --> 00:10:05,580
+empresa
+ 
+
+00:10:05,580 --> 00:10:07,400
+empresa
+se eu pegar então as minhas colocações
+
+00:10:07,400 --> 00:10:07,410
+se eu pegar então as minhas colocações
+ 
+
+00:10:07,410 --> 00:10:09,380
+se eu pegar então as minhas colocações
+também vou pegar no mesmo intervalo de
+
+00:10:09,380 --> 00:10:09,390
+também vou pegar no mesmo intervalo de
+ 
+
+00:10:09,390 --> 00:10:12,230
+também vou pegar no mesmo intervalo de
+tempo início de 2013 até o final de 2020
+
+00:10:12,230 --> 00:10:12,240
+tempo início de 2013 até o final de 2020
+ 
+
+00:10:12,240 --> 00:10:14,780
+tempo início de 2013 até o final de 2020
+beleza e aí depois a gente vai definir a
+
+00:10:14,780 --> 00:10:14,790
+beleza e aí depois a gente vai definir a
+ 
+
+00:10:14,790 --> 00:10:17,630
+beleza e aí depois a gente vai definir a
+forma com que a gente vai analisar essas
+
+00:10:17,630 --> 00:10:17,640
+forma com que a gente vai analisar essas
+ 
+
+00:10:17,640 --> 00:10:20,120
+forma com que a gente vai analisar essas
+ações e essa parte aqui eu preciso que
+
+00:10:20,120 --> 00:10:20,130
+ações e essa parte aqui eu preciso que
+ 
+
+00:10:20,130 --> 00:10:21,830
+ações e essa parte aqui eu preciso que
+você preste muita atenção porque eu sei
+
+00:10:21,830 --> 00:10:21,840
+você preste muita atenção porque eu sei
+ 
+
+00:10:21,840 --> 00:10:23,330
+você preste muita atenção porque eu sei
+que você pode ser um pouquinho confuso
+
+00:10:23,330 --> 00:10:23,340
+que você pode ser um pouquinho confuso
+ 
+
+00:10:23,340 --> 00:10:24,620
+que você pode ser um pouquinho confuso
+então basicamente o seguinte vamos
+
+00:10:24,620 --> 00:10:24,630
+então basicamente o seguinte vamos
+ 
+
+00:10:24,630 --> 00:10:25,970
+então basicamente o seguinte vamos
+pensar juntos aqui a gente tem que
+
+00:10:25,970 --> 00:10:25,980
+pensar juntos aqui a gente tem que
+ 
+
+00:10:25,980 --> 00:10:28,670
+pensar juntos aqui a gente tem que
+conseguir criar uma lógica que vai ser a
+
+00:10:28,670 --> 00:10:28,680
+conseguir criar uma lógica que vai ser a
+ 
+
+00:10:28,680 --> 00:10:30,170
+conseguir criar uma lógica que vai ser a
+lógica que a nossa Inteligência
+
+00:10:30,170 --> 00:10:30,180
+lógica que a nossa Inteligência
+ 
+
+00:10:30,180 --> 00:10:32,210
+lógica que a nossa Inteligência
+Artificial vai analisar para decidir se
+
+00:10:32,210 --> 00:10:32,220
+Artificial vai analisar para decidir se
+ 
+
+00:10:32,220 --> 00:10:34,280
+Artificial vai analisar para decidir se
+ela tem que tomar eleição depois ela
+
+00:10:34,280 --> 00:10:34,290
+ela tem que tomar eleição depois ela
+ 
+
+00:10:34,290 --> 00:10:36,220
+ela tem que tomar eleição depois ela
+comprovação se ela não compra uma ação
+
+00:10:36,220 --> 00:10:36,230
+comprovação se ela não compra uma ação
+ 
+
+00:10:36,230 --> 00:10:38,780
+comprovação se ela não compra uma ação
+Então a primeira coisa que fazer em que
+
+00:10:38,780 --> 00:10:38,790
+Então a primeira coisa que fazer em que
+ 
+
+00:10:38,790 --> 00:10:40,940
+Então a primeira coisa que fazer em que
+criar o gabarito Ou seja é você criar um
+
+00:10:40,940 --> 00:10:40,950
+criar o gabarito Ou seja é você criar um
+ 
+
+00:10:40,950 --> 00:10:43,250
+criar o gabarito Ou seja é você criar um
+histórico para a inteligência artificial
+
+00:10:43,250 --> 00:10:43,260
+histórico para a inteligência artificial
+ 
+
+00:10:43,260 --> 00:10:46,370
+histórico para a inteligência artificial
+de informações dizendo prega o seguinte
+
+00:10:46,370 --> 00:10:46,380
+de informações dizendo prega o seguinte
+ 
+
+00:10:46,380 --> 00:10:49,640
+de informações dizendo prega o seguinte
+Olha tá vendo esse caso daqui esse caso
+
+00:10:49,640 --> 00:10:49,650
+Olha tá vendo esse caso daqui esse caso
+ 
+
+00:10:49,650 --> 00:10:51,710
+Olha tá vendo esse caso daqui esse caso
+era para você ter comprado ação tá vendo
+
+00:10:51,710 --> 00:10:51,720
+era para você ter comprado ação tá vendo
+ 
+
+00:10:51,720 --> 00:10:53,480
+era para você ter comprado ação tá vendo
+esse outro caso daqui esse outro caso
+
+00:10:53,480 --> 00:10:53,490
+esse outro caso daqui esse outro caso
+ 
+
+00:10:53,490 --> 00:10:55,180
+esse outro caso daqui esse outro caso
+não era para você ter comprado a são
+
+00:10:55,180 --> 00:10:55,190
+não era para você ter comprado a são
+ 
+
+00:10:55,190 --> 00:10:56,840
+não era para você ter comprado a são
+basicamente isso que a gente se
+
+00:10:56,840 --> 00:10:56,850
+basicamente isso que a gente se
+ 
+
+00:10:56,850 --> 00:10:58,760
+basicamente isso que a gente se
+construir porque até agora o que a gente
+
+00:10:58,760 --> 00:10:58,770
+construir porque até agora o que a gente
+ 
+
+00:10:58,770 --> 00:11:00,800
+construir porque até agora o que a gente
+tem até agora a gente tem várias linhas
+
+00:11:00,800 --> 00:11:00,810
+tem até agora a gente tem várias linhas
+ 
+
+00:11:00,810 --> 00:11:02,750
+tem até agora a gente tem várias linhas
+né Vamos colocar sim em cada linha 1
+
+00:11:02,750 --> 00:11:02,760
+né Vamos colocar sim em cada linha 1
+ 
+
+00:11:02,760 --> 00:11:05,060
+né Vamos colocar sim em cada linha 1
+trimestre de uma empresa com todas as
+
+00:11:05,060 --> 00:11:05,070
+trimestre de uma empresa com todas as
+ 
+
+00:11:05,070 --> 00:11:05,580
+trimestre de uma empresa com todas as
+informações
+
+00:11:05,580 --> 00:11:05,590
+informações
+ 
+
+00:11:05,590 --> 00:11:07,800
+informações
+o ponto com a fatura naquele trimestre
+
+00:11:07,800 --> 00:11:07,810
+o ponto com a fatura naquele trimestre
+ 
+
+00:11:07,810 --> 00:11:09,780
+o ponto com a fatura naquele trimestre
+quanto que ela tinha de ativos naquele
+
+00:11:09,780 --> 00:11:09,790
+quanto que ela tinha de ativos naquele
+ 
+
+00:11:09,790 --> 00:11:11,070
+quanto que ela tinha de ativos naquele
+trimestre quando que ela tinha de
+
+00:11:11,070 --> 00:11:11,080
+trimestre quando que ela tinha de
+ 
+
+00:11:11,080 --> 00:11:12,810
+trimestre quando que ela tinha de
+passivo Qual foi o lucro dela Quais
+
+00:11:12,810 --> 00:11:12,820
+passivo Qual foi o lucro dela Quais
+ 
+
+00:11:12,820 --> 00:11:14,610
+passivo Qual foi o lucro dela Quais
+foram os custos dela tudo bem daquele
+
+00:11:14,610 --> 00:11:14,620
+foram os custos dela tudo bem daquele
+ 
+
+00:11:14,620 --> 00:11:17,580
+foram os custos dela tudo bem daquele
+que mestre o olhando aquele trimestre a
+
+00:11:17,580 --> 00:11:17,590
+que mestre o olhando aquele trimestre a
+ 
+
+00:11:17,590 --> 00:11:18,810
+que mestre o olhando aquele trimestre a
+gente tem que conseguir colocar a
+
+00:11:18,810 --> 00:11:18,820
+gente tem que conseguir colocar a
+ 
+
+00:11:18,820 --> 00:11:21,240
+gente tem que conseguir colocar a
+resposta daquele trimestre Ou seja eu
+
+00:11:21,240 --> 00:11:21,250
+resposta daquele trimestre Ou seja eu
+ 
+
+00:11:21,250 --> 00:11:22,470
+resposta daquele trimestre Ou seja eu
+preciso dizer para Inteligência
+
+00:11:22,470 --> 00:11:22,480
+preciso dizer para Inteligência
+ 
+
+00:11:22,480 --> 00:11:24,720
+preciso dizer para Inteligência
+Artificial olha ele tá vendo esse
+
+00:11:24,720 --> 00:11:24,730
+Artificial olha ele tá vendo esse
+ 
+
+00:11:24,730 --> 00:11:26,130
+Artificial olha ele tá vendo esse
+trimestre aqui essas informações deste
+
+00:11:26,130 --> 00:11:26,140
+trimestre aqui essas informações deste
+ 
+
+00:11:26,140 --> 00:11:28,320
+trimestre aqui essas informações deste
+mestre Você tinha que ter comprado ação
+
+00:11:28,320 --> 00:11:28,330
+mestre Você tinha que ter comprado ação
+ 
+
+00:11:28,330 --> 00:11:30,240
+mestre Você tinha que ter comprado ação
+aqui nesse momento e aí tá vendo as
+
+00:11:30,240 --> 00:11:30,250
+aqui nesse momento e aí tá vendo as
+ 
+
+00:11:30,250 --> 00:11:31,980
+aqui nesse momento e aí tá vendo as
+informações desse outro trimestre nessa
+
+00:11:31,980 --> 00:11:31,990
+informações desse outro trimestre nessa
+ 
+
+00:11:31,990 --> 00:11:33,560
+informações desse outro trimestre nessa
+daqui você não tinha que ter comprado
+
+00:11:33,560 --> 00:11:33,570
+daqui você não tinha que ter comprado
+ 
+
+00:11:33,570 --> 00:11:35,850
+daqui você não tinha que ter comprado
+Então a gente vai tirar esse gabarito só
+
+00:11:35,850 --> 00:11:35,860
+Então a gente vai tirar esse gabarito só
+ 
+
+00:11:35,860 --> 00:11:36,990
+Então a gente vai tirar esse gabarito só
+como que a gente vai criar esse gabarito
+
+00:11:36,990 --> 00:11:37,000
+como que a gente vai criar esse gabarito
+ 
+
+00:11:37,000 --> 00:11:38,880
+como que a gente vai criar esse gabarito
+a loja ou construir sua loja que eu
+
+00:11:38,880 --> 00:11:38,890
+a loja ou construir sua loja que eu
+ 
+
+00:11:38,890 --> 00:11:40,650
+a loja ou construir sua loja que eu
+peguei lá do nosso projeto de referência
+
+00:11:40,650 --> 00:11:40,660
+peguei lá do nosso projeto de referência
+ 
+
+00:11:40,660 --> 00:11:41,580
+peguei lá do nosso projeto de referência
+que eu deixei aqui no link da descrição
+
+00:11:41,580 --> 00:11:41,590
+que eu deixei aqui no link da descrição
+ 
+
+00:11:41,590 --> 00:11:45,060
+que eu deixei aqui no link da descrição
+que é o que olha o cenário aqui de três
+
+00:11:45,060 --> 00:11:45,070
+que é o que olha o cenário aqui de três
+ 
+
+00:11:45,070 --> 00:11:47,430
+que é o que olha o cenário aqui de três
+trimestres tá vendo basicamente é o
+
+00:11:47,430 --> 00:11:47,440
+trimestres tá vendo basicamente é o
+ 
+
+00:11:47,440 --> 00:11:50,390
+trimestres tá vendo basicamente é o
+seguinte Digamos que eu queira construir
+
+00:11:50,390 --> 00:11:50,400
+seguinte Digamos que eu queira construir
+ 
+
+00:11:50,400 --> 00:11:52,710
+seguinte Digamos que eu queira construir
+as informações que vão estar no meu
+
+00:11:52,710 --> 00:11:52,720
+as informações que vão estar no meu
+ 
+
+00:11:52,720 --> 00:11:54,930
+as informações que vão estar no meu
+segundo trimestre 2020 não tem aqui ó as
+
+00:11:54,930 --> 00:11:54,940
+segundo trimestre 2020 não tem aqui ó as
+ 
+
+00:11:54,940 --> 00:11:56,760
+segundo trimestre 2020 não tem aqui ó as
+informações do primeiro trimestre 2020
+
+00:11:56,760 --> 00:11:56,770
+informações do primeiro trimestre 2020
+ 
+
+00:11:56,770 --> 00:11:59,190
+informações do primeiro trimestre 2020
+as informações do segundo trimestre 2020
+
+00:11:59,190 --> 00:11:59,200
+as informações do segundo trimestre 2020
+ 
+
+00:11:59,200 --> 00:12:01,660
+as informações do segundo trimestre 2020
+e as informações do 3º trimestre 2018
+
+00:12:01,660 --> 00:12:01,670
+e as informações do 3º trimestre 2018
+ 
+
+00:12:01,670 --> 00:12:03,910
+e as informações do 3º trimestre 2018
+e as informações que eu vou escrever
+
+00:12:03,910 --> 00:12:03,920
+e as informações que eu vou escrever
+ 
+
+00:12:03,920 --> 00:12:05,940
+e as informações que eu vou escrever
+aqui no segundo trimestre de 2011 20
+
+00:12:05,940 --> 00:12:05,950
+aqui no segundo trimestre de 2011 20
+ 
+
+00:12:05,950 --> 00:12:08,380
+aqui no segundo trimestre de 2011 20
+essas informações elas vão ser sempre
+
+00:12:08,380 --> 00:12:08,390
+essas informações elas vão ser sempre
+ 
+
+00:12:08,390 --> 00:12:11,200
+essas informações elas vão ser sempre
+variação percentual por quê Porque em
+
+00:12:11,200 --> 00:12:11,210
+variação percentual por quê Porque em
+ 
+
+00:12:11,210 --> 00:12:12,700
+variação percentual por quê Porque em
+uma empresa eu vou ter um faturamento de
+
+00:12:12,700 --> 00:12:12,710
+uma empresa eu vou ter um faturamento de
+ 
+
+00:12:12,710 --> 00:12:15,010
+uma empresa eu vou ter um faturamento de
+15 milhões numa outra empresa vou ter um
+
+00:12:15,010 --> 00:12:15,020
+15 milhões numa outra empresa vou ter um
+ 
+
+00:12:15,020 --> 00:12:18,280
+15 milhões numa outra empresa vou ter um
+faturamento de 1 milhão se você passa os
+
+00:12:18,280 --> 00:12:18,290
+faturamento de 1 milhão se você passa os
+ 
+
+00:12:18,290 --> 00:12:19,840
+faturamento de 1 milhão se você passa os
+números dessa maneira para Inteligência
+
+00:12:19,840 --> 00:12:19,850
+números dessa maneira para Inteligência
+ 
+
+00:12:19,850 --> 00:12:21,790
+números dessa maneira para Inteligência
+Artificial ele vai considerar que o 15
+
+00:12:21,790 --> 00:12:21,800
+Artificial ele vai considerar que o 15
+ 
+
+00:12:21,800 --> 00:12:23,430
+Artificial ele vai considerar que o 15
+bilhões é muito melhor do que um bilhão
+
+00:12:23,430 --> 00:12:23,440
+bilhões é muito melhor do que um bilhão
+ 
+
+00:12:23,440 --> 00:12:26,050
+bilhões é muito melhor do que um bilhão
+só que é para o seguinte para você
+
+00:12:26,050 --> 00:12:26,060
+só que é para o seguinte para você
+ 
+
+00:12:26,060 --> 00:12:27,370
+só que é para o seguinte para você
+decidir se você tem que comprar ou se
+
+00:12:27,370 --> 00:12:27,380
+decidir se você tem que comprar ou se
+ 
+
+00:12:27,380 --> 00:12:29,440
+decidir se você tem que comprar ou se
+você não tem que comprar uma ação você
+
+00:12:29,440 --> 00:12:29,450
+você não tem que comprar uma ação você
+ 
+
+00:12:29,450 --> 00:12:31,570
+você não tem que comprar uma ação você
+tá na lizando a ação com o preço daquela
+
+00:12:31,570 --> 00:12:31,580
+tá na lizando a ação com o preço daquela
+ 
+
+00:12:31,580 --> 00:12:33,220
+tá na lizando a ação com o preço daquela
+própria ação quem quer dizer com isso
+
+00:12:33,220 --> 00:12:33,230
+própria ação quem quer dizer com isso
+ 
+
+00:12:33,230 --> 00:12:35,350
+própria ação quem quer dizer com isso
+que 15 milhões para uma empresa é uma
+
+00:12:35,350 --> 00:12:35,360
+que 15 milhões para uma empresa é uma
+ 
+
+00:12:35,360 --> 00:12:37,270
+que 15 milhões para uma empresa é uma
+coisa e um bilhão para outra empresa é
+
+00:12:37,270 --> 00:12:37,280
+coisa e um bilhão para outra empresa é
+ 
+
+00:12:37,280 --> 00:12:38,980
+coisa e um bilhão para outra empresa é
+completamente diferente pode ser que por
+
+00:12:38,980 --> 00:12:38,990
+completamente diferente pode ser que por
+ 
+
+00:12:38,990 --> 00:12:40,870
+completamente diferente pode ser que por
+uma empresa muito pequenininha um bilhão
+
+00:12:40,870 --> 00:12:40,880
+uma empresa muito pequenininha um bilhão
+ 
+
+00:12:40,880 --> 00:12:42,610
+uma empresa muito pequenininha um bilhão
+de faturamento seja um negócio Surreal
+
+00:12:42,610 --> 00:12:42,620
+de faturamento seja um negócio Surreal
+ 
+
+00:12:42,620 --> 00:12:44,200
+de faturamento seja um negócio Surreal
+de bom enquanto para uma empresa
+
+00:12:44,200 --> 00:12:44,210
+de bom enquanto para uma empresa
+ 
+
+00:12:44,210 --> 00:12:46,270
+de bom enquanto para uma empresa
+gigantesca 15 milhões de faturamento o
+
+00:12:46,270 --> 00:12:46,280
+gigantesca 15 milhões de faturamento o
+ 
+
+00:12:46,280 --> 00:12:48,130
+gigantesca 15 milhões de faturamento o
+negócio é muito ruim então a gente
+
+00:12:48,130 --> 00:12:48,140
+negócio é muito ruim então a gente
+ 
+
+00:12:48,140 --> 00:12:50,890
+negócio é muito ruim então a gente
+precisa conseguir padronizar isso que a
+
+00:12:50,890 --> 00:12:50,900
+precisa conseguir padronizar isso que a
+ 
+
+00:12:50,900 --> 00:12:52,570
+precisa conseguir padronizar isso que a
+forma que encontrei de padronizar isso
+
+00:12:52,570 --> 00:12:52,580
+forma que encontrei de padronizar isso
+ 
+
+00:12:52,580 --> 00:12:56,080
+forma que encontrei de padronizar isso
+foi gente analisar o crescimento ou
+
+00:12:56,080 --> 00:12:56,090
+foi gente analisar o crescimento ou
+ 
+
+00:12:56,090 --> 00:12:58,960
+foi gente analisar o crescimento ou
+decrescimento dessas informações então
+
+00:12:58,960 --> 00:12:58,970
+decrescimento dessas informações então
+ 
+
+00:12:58,970 --> 00:13:01,030
+decrescimento dessas informações então
+por exemplo as informações do segundo
+
+00:13:01,030 --> 00:13:01,040
+por exemplo as informações do segundo
+ 
+
+00:13:01,040 --> 00:13:01,670
+por exemplo as informações do segundo
+trimestre de
+
+00:13:01,670 --> 00:13:01,680
+trimestre de
+ 
+
+00:13:01,680 --> 00:13:04,250
+trimestre de
+e os fundamentos lembrando sempre que eu
+
+00:13:04,250 --> 00:13:04,260
+e os fundamentos lembrando sempre que eu
+ 
+
+00:13:04,260 --> 00:13:05,930
+e os fundamentos lembrando sempre que eu
+tiver falando fundamentos tô falando a
+
+00:13:05,930 --> 00:13:05,940
+tiver falando fundamentos tô falando a
+ 
+
+00:13:05,940 --> 00:13:09,290
+tiver falando fundamentos tô falando a
+faturamento ativo passivo as informações
+
+00:13:09,290 --> 00:13:09,300
+faturamento ativo passivo as informações
+ 
+
+00:13:09,300 --> 00:13:11,120
+faturamento ativo passivo as informações
+disponíveis da empresa Então os
+
+00:13:11,120 --> 00:13:11,130
+disponíveis da empresa Então os
+ 
+
+00:13:11,130 --> 00:13:12,650
+disponíveis da empresa Então os
+fundamentos que eu vou escrever no
+
+00:13:12,650 --> 00:13:12,660
+fundamentos que eu vou escrever no
+ 
+
+00:13:12,660 --> 00:13:15,320
+fundamentos que eu vou escrever no
+segundo trimestre 2020 vão ser Qual a
+
+00:13:15,320 --> 00:13:15,330
+segundo trimestre 2020 vão ser Qual a
+ 
+
+00:13:15,330 --> 00:13:17,150
+segundo trimestre 2020 vão ser Qual a
+informação vão ser no segundo semestre
+
+00:13:17,150 --> 00:13:17,160
+informação vão ser no segundo semestre
+ 
+
+00:13:17,160 --> 00:13:19,519
+informação vão ser no segundo semestre
+2020 quanto que aqueles fundamentos
+
+00:13:19,519 --> 00:13:19,529
+2020 quanto que aqueles fundamentos
+ 
+
+00:13:19,529 --> 00:13:20,960
+2020 quanto que aqueles fundamentos
+cresceram em relação ao trimestre
+
+00:13:20,960 --> 00:13:20,970
+cresceram em relação ao trimestre
+ 
+
+00:13:20,970 --> 00:13:23,300
+cresceram em relação ao trimestre
+anterior então a informação que votei no
+
+00:13:23,300 --> 00:13:23,310
+anterior então a informação que votei no
+ 
+
+00:13:23,310 --> 00:13:24,769
+anterior então a informação que votei no
+segundo trimestre os meninos vai ser por
+
+00:13:24,769 --> 00:13:24,779
+segundo trimestre os meninos vai ser por
+ 
+
+00:13:24,779 --> 00:13:26,480
+segundo trimestre os meninos vai ser por
+exemplo cinco cinquenta por cento o que
+
+00:13:26,480 --> 00:13:26,490
+exemplo cinco cinquenta por cento o que
+ 
+
+00:13:26,490 --> 00:13:29,030
+exemplo cinco cinquenta por cento o que
+significa isso significa que no segundo
+
+00:13:29,030 --> 00:13:29,040
+significa isso significa que no segundo
+ 
+
+00:13:29,040 --> 00:13:31,610
+significa isso significa que no segundo
+trimestre 2020 o faturamento da empresa
+
+00:13:31,610 --> 00:13:31,620
+trimestre 2020 o faturamento da empresa
+ 
+
+00:13:31,620 --> 00:13:34,400
+trimestre 2020 o faturamento da empresa
+por exemplo cresceu cinquenta por cento
+
+00:13:34,400 --> 00:13:34,410
+por exemplo cresceu cinquenta por cento
+ 
+
+00:13:34,410 --> 00:13:36,380
+por exemplo cresceu cinquenta por cento
+em relação ao trimestre anterior então
+
+00:13:36,380 --> 00:13:36,390
+em relação ao trimestre anterior então
+ 
+
+00:13:36,390 --> 00:13:37,940
+em relação ao trimestre anterior então
+nos fundamentos gente vai olhar sempre
+
+00:13:37,940 --> 00:13:37,950
+nos fundamentos gente vai olhar sempre
+ 
+
+00:13:37,950 --> 00:13:39,920
+nos fundamentos gente vai olhar sempre
+trimestre anterior então a informação
+
+00:13:39,920 --> 00:13:39,930
+trimestre anterior então a informação
+ 
+
+00:13:39,930 --> 00:13:41,570
+trimestre anterior então a informação
+que eu vou escrever no segundo semestre
+
+00:13:41,570 --> 00:13:41,580
+que eu vou escrever no segundo semestre
+ 
+
+00:13:41,580 --> 00:13:44,960
+que eu vou escrever no segundo semestre
+2020 é quanto que o segundo tivesse 2020
+
+00:13:44,960 --> 00:13:44,970
+2020 é quanto que o segundo tivesse 2020
+ 
+
+00:13:44,970 --> 00:13:47,780
+2020 é quanto que o segundo tivesse 2020
+foi maior ou menor do que o primeiro
+
+00:13:47,780 --> 00:13:47,790
+foi maior ou menor do que o primeiro
+ 
+
+00:13:47,790 --> 00:13:50,000
+foi maior ou menor do que o primeiro
+trimestre 2020 Beleza é assim que eu for
+
+00:13:50,000 --> 00:13:50,010
+trimestre 2020 Beleza é assim que eu for
+ 
+
+00:13:50,010 --> 00:13:52,490
+trimestre 2020 Beleza é assim que eu for
+aos fundamentos e quanto a cotação é o
+
+00:13:52,490 --> 00:13:52,500
+aos fundamentos e quanto a cotação é o
+ 
+
+00:13:52,500 --> 00:13:54,350
+aos fundamentos e quanto a cotação é o
+contrário a cotação a gente olhar o
+
+00:13:54,350 --> 00:13:54,360
+contrário a cotação a gente olhar o
+ 
+
+00:13:54,360 --> 00:13:55,970
+contrário a cotação a gente olhar o
+trimestre seguinte Porque pensa comigo
+
+00:13:55,970 --> 00:13:55,980
+trimestre seguinte Porque pensa comigo
+ 
+
+00:13:55,980 --> 00:13:58,790
+trimestre seguinte Porque pensa comigo
+acho que tá aqui ó Digamos que nos
+
+00:13:58,790 --> 00:13:58,800
+acho que tá aqui ó Digamos que nos
+ 
+
+00:13:58,800 --> 00:14:00,350
+acho que tá aqui ó Digamos que nos
+fundamentos eu tive no primeiro
+
+00:14:00,350 --> 00:14:00,360
+fundamentos eu tive no primeiro
+ 
+
+00:14:00,360 --> 00:14:01,650
+fundamentos eu tive no primeiro
+trimestre 2010
+
+00:14:01,650 --> 00:14:01,660
+trimestre 2010
+ 
+
+00:14:01,660 --> 00:14:04,710
+trimestre 2010
+e no segundo trimestre 2015 rádio
+
+00:14:04,710 --> 00:14:04,720
+e no segundo trimestre 2015 rádio
+ 
+
+00:14:04,720 --> 00:14:07,290
+e no segundo trimestre 2015 rádio
+receita no terceiro trimestre 2020 r$ 30
+
+00:14:07,290 --> 00:14:07,300
+receita no terceiro trimestre 2020 r$ 30
+ 
+
+00:14:07,300 --> 00:14:09,330
+receita no terceiro trimestre 2020 r$ 30
+receita isso aqui a cotação Digamos que
+
+00:14:09,330 --> 00:14:09,340
+receita isso aqui a cotação Digamos que
+ 
+
+00:14:09,340 --> 00:14:11,310
+receita isso aqui a cotação Digamos que
+no primeiro trimestre de 20 estava r$ 5
+
+00:14:11,310 --> 00:14:11,320
+no primeiro trimestre de 20 estava r$ 5
+ 
+
+00:14:11,320 --> 00:14:13,530
+no primeiro trimestre de 20 estava r$ 5
+do segundo semestre tá r$ 10 e no
+
+00:14:13,530 --> 00:14:13,540
+do segundo semestre tá r$ 10 e no
+ 
+
+00:14:13,540 --> 00:14:15,330
+do segundo semestre tá r$ 10 e no
+terceiro internet 9 doc do lado direito
+
+00:14:15,330 --> 00:14:15,340
+terceiro internet 9 doc do lado direito
+ 
+
+00:14:15,340 --> 00:14:16,740
+terceiro internet 9 doc do lado direito
+a gente tem a contração e aqui do lado
+
+00:14:16,740 --> 00:14:16,750
+a gente tem a contração e aqui do lado
+ 
+
+00:14:16,750 --> 00:14:18,690
+a gente tem a contração e aqui do lado
+esquerdo a gente tem os fundamentos E aí
+
+00:14:18,690 --> 00:14:18,700
+esquerdo a gente tem os fundamentos E aí
+ 
+
+00:14:18,700 --> 00:14:21,150
+esquerdo a gente tem os fundamentos E aí
+pensa comigo o segundo travesti 2020 eu
+
+00:14:21,150 --> 00:14:21,160
+pensa comigo o segundo travesti 2020 eu
+ 
+
+00:14:21,160 --> 00:14:23,340
+pensa comigo o segundo travesti 2020 eu
+descobri que a minha receita saiu de
+
+00:14:23,340 --> 00:14:23,350
+descobri que a minha receita saiu de
+ 
+
+00:14:23,350 --> 00:14:25,710
+descobri que a minha receita saiu de
+10reais para 15 reais e aí você tem que
+
+00:14:25,710 --> 00:14:25,720
+10reais para 15 reais e aí você tem que
+ 
+
+00:14:25,720 --> 00:14:27,420
+10reais para 15 reais e aí você tem que
+tomar decisão Poxa eu compro ou não
+
+00:14:27,420 --> 00:14:27,430
+tomar decisão Poxa eu compro ou não
+ 
+
+00:14:27,430 --> 00:14:31,260
+tomar decisão Poxa eu compro ou não
+compro essa ação não sei quem vai dizer
+
+00:14:31,260 --> 00:14:31,270
+compro essa ação não sei quem vai dizer
+ 
+
+00:14:31,270 --> 00:14:33,000
+compro essa ação não sei quem vai dizer
+se você deveria ou não deveria comprar
+
+00:14:33,000 --> 00:14:33,010
+se você deveria ou não deveria comprar
+ 
+
+00:14:33,010 --> 00:14:36,720
+se você deveria ou não deveria comprar
+essa ação avaliação que o preço da ação
+
+00:14:36,720 --> 00:14:36,730
+essa ação avaliação que o preço da ação
+ 
+
+00:14:36,730 --> 00:14:39,260
+essa ação avaliação que o preço da ação
+vai ter que a cotação da ação vai ter
+
+00:14:39,260 --> 00:14:39,270
+vai ter que a cotação da ação vai ter
+ 
+
+00:14:39,270 --> 00:14:41,640
+vai ter que a cotação da ação vai ter
+desse trimestre por trás seguinte por
+
+00:14:41,640 --> 00:14:41,650
+desse trimestre por trás seguinte por
+ 
+
+00:14:41,650 --> 00:14:43,230
+desse trimestre por trás seguinte por
+quê Porque se você nesse segundo
+
+00:14:43,230 --> 00:14:43,240
+quê Porque se você nesse segundo
+ 
+
+00:14:43,240 --> 00:14:44,940
+quê Porque se você nesse segundo
+trimestre viu esse crescimento de
+
+00:14:44,940 --> 00:14:44,950
+trimestre viu esse crescimento de
+ 
+
+00:14:44,950 --> 00:14:47,610
+trimestre viu esse crescimento de
+receita e falou Olha tem que comprar
+
+00:14:47,610 --> 00:14:47,620
+receita e falou Olha tem que comprar
+ 
+
+00:14:47,620 --> 00:14:49,320
+receita e falou Olha tem que comprar
+essa sol como você vai saber essa
+
+00:14:49,320 --> 00:14:49,330
+essa sol como você vai saber essa
+ 
+
+00:14:49,330 --> 00:14:51,120
+essa sol como você vai saber essa
+decisão de tempo e comprar essa ação foi
+
+00:14:51,120 --> 00:14:51,130
+decisão de tempo e comprar essa ação foi
+ 
+
+00:14:51,130 --> 00:14:53,130
+decisão de tempo e comprar essa ação foi
+certo foi errada você vai olhar a
+
+00:14:53,130 --> 00:14:53,140
+certo foi errada você vai olhar a
+ 
+
+00:14:53,140 --> 00:14:55,260
+certo foi errada você vai olhar a
+cotação que as ação dele no trimestre
+
+00:14:55,260 --> 00:14:55,270
+cotação que as ação dele no trimestre
+ 
+
+00:14:55,270 --> 00:14:57,150
+cotação que as ação dele no trimestre
+seguinte porque se você tomou a decisão
+
+00:14:57,150 --> 00:14:57,160
+seguinte porque se você tomou a decisão
+ 
+
+00:14:57,160 --> 00:15:00,000
+seguinte porque se você tomou a decisão
+de comprar são aqui nesse momento e por
+
+00:15:00,000 --> 00:15:00,010
+de comprar são aqui nesse momento e por
+ 
+
+00:15:00,010 --> 00:15:01,660
+de comprar são aqui nesse momento e por
+trimestre seguinte o preço da ação
+
+00:15:01,660 --> 00:15:01,670
+trimestre seguinte o preço da ação
+ 
+
+00:15:01,670 --> 00:15:04,840
+trimestre seguinte o preço da ação
+O que significa que foi bom se você
+
+00:15:04,840 --> 00:15:04,850
+O que significa que foi bom se você
+ 
+
+00:15:04,850 --> 00:15:06,340
+O que significa que foi bom se você
+tomou a decisão de comprar são aqui
+
+00:15:06,340 --> 00:15:06,350
+tomou a decisão de comprar são aqui
+ 
+
+00:15:06,350 --> 00:15:07,990
+tomou a decisão de comprar são aqui
+neste trimestre o preço da ação caiu
+
+00:15:07,990 --> 00:15:08,000
+neste trimestre o preço da ação caiu
+ 
+
+00:15:08,000 --> 00:15:10,360
+neste trimestre o preço da ação caiu
+significa que foi ruim e eu preciso ter
+
+00:15:10,360 --> 00:15:10,370
+significa que foi ruim e eu preciso ter
+ 
+
+00:15:10,370 --> 00:15:11,950
+significa que foi ruim e eu preciso ter
+na mesma linha pensa que você que são
+
+00:15:11,950 --> 00:15:11,960
+na mesma linha pensa que você que são
+ 
+
+00:15:11,960 --> 00:15:14,080
+na mesma linha pensa que você que são
+três linhas diferentes eu preciso ter na
+
+00:15:14,080 --> 00:15:14,090
+três linhas diferentes eu preciso ter na
+ 
+
+00:15:14,090 --> 00:15:17,170
+três linhas diferentes eu preciso ter na
+mesma linha a informação de qual foi a
+
+00:15:17,170 --> 00:15:17,180
+mesma linha a informação de qual foi a
+ 
+
+00:15:17,180 --> 00:15:19,270
+mesma linha a informação de qual foi a
+variação dos meus fundamentos e isso é
+
+00:15:19,270 --> 00:15:19,280
+variação dos meus fundamentos e isso é
+ 
+
+00:15:19,280 --> 00:15:20,950
+variação dos meus fundamentos e isso é
+que ela Decisão foi uma lição boa mas
+
+00:15:20,950 --> 00:15:20,960
+que ela Decisão foi uma lição boa mas
+ 
+
+00:15:20,960 --> 00:15:23,410
+que ela Decisão foi uma lição boa mas
+são ruim de compra então eu tenho que
+
+00:15:23,410 --> 00:15:23,420
+são ruim de compra então eu tenho que
+ 
+
+00:15:23,420 --> 00:15:25,090
+são ruim de compra então eu tenho que
+olhar o trimestre seguinte concorda
+
+00:15:25,090 --> 00:15:25,100
+olhar o trimestre seguinte concorda
+ 
+
+00:15:25,100 --> 00:15:26,710
+olhar o trimestre seguinte concorda
+comigo eu tenho que ver se essa decisão
+
+00:15:26,710 --> 00:15:26,720
+comigo eu tenho que ver se essa decisão
+ 
+
+00:15:26,720 --> 00:15:28,090
+comigo eu tenho que ver se essa decisão
+de compra que eu tomei no segundo
+
+00:15:28,090 --> 00:15:28,100
+de compra que eu tomei no segundo
+ 
+
+00:15:28,100 --> 00:15:30,580
+de compra que eu tomei no segundo
+trimestre foi boa ou não foi boa para
+
+00:15:30,580 --> 00:15:30,590
+trimestre foi boa ou não foi boa para
+ 
+
+00:15:30,590 --> 00:15:32,830
+trimestre foi boa ou não foi boa para
+saber se ela foi boa não foi boa aqui na
+
+00:15:32,830 --> 00:15:32,840
+saber se ela foi boa não foi boa aqui na
+ 
+
+00:15:32,840 --> 00:15:34,210
+saber se ela foi boa não foi boa aqui na
+cotação eu tenho que preencher ela com
+
+00:15:34,210 --> 00:15:34,220
+cotação eu tenho que preencher ela com
+ 
+
+00:15:34,220 --> 00:15:36,130
+cotação eu tenho que preencher ela com
+que qual foi o percentual de variação
+
+00:15:36,130 --> 00:15:36,140
+que qual foi o percentual de variação
+ 
+
+00:15:36,140 --> 00:15:38,440
+que qual foi o percentual de variação
+entre a cotação do segundo trimestre por
+
+00:15:38,440 --> 00:15:38,450
+entre a cotação do segundo trimestre por
+ 
+
+00:15:38,450 --> 00:15:40,090
+entre a cotação do segundo trimestre por
+trimestre seguinte que o terceiro
+
+00:15:40,090 --> 00:15:40,100
+trimestre seguinte que o terceiro
+ 
+
+00:15:40,100 --> 00:15:42,520
+trimestre seguinte que o terceiro
+trimestre então um resumo da ópera vai
+
+00:15:42,520 --> 00:15:42,530
+trimestre então um resumo da ópera vai
+ 
+
+00:15:42,530 --> 00:15:44,650
+trimestre então um resumo da ópera vai
+ficar sem olha no primeiro trimeste que
+
+00:15:44,650 --> 00:15:44,660
+ficar sem olha no primeiro trimeste que
+ 
+
+00:15:44,660 --> 00:15:47,080
+ficar sem olha no primeiro trimeste que
+a gente vai analisar o nosso fundamento
+
+00:15:47,080 --> 00:15:47,090
+a gente vai analisar o nosso fundamento
+ 
+
+00:15:47,090 --> 00:15:49,330
+a gente vai analisar o nosso fundamento
+a receita r$ 10 a gente vai transformar
+
+00:15:49,330 --> 00:15:49,340
+a receita r$ 10 a gente vai transformar
+ 
+
+00:15:49,340 --> 00:15:51,370
+a receita r$ 10 a gente vai transformar
+ela não percentual Só que nesse caso ela
+
+00:15:51,370 --> 00:15:51,380
+ela não percentual Só que nesse caso ela
+ 
+
+00:15:51,380 --> 00:15:52,840
+ela não percentual Só que nesse caso ela
+vai ser um percentual que não tem nada
+
+00:15:52,840 --> 00:15:52,850
+vai ser um percentual que não tem nada
+ 
+
+00:15:52,850 --> 00:15:53,890
+vai ser um percentual que não tem nada
+aqui por quê Porque não tem internet
+
+00:15:53,890 --> 00:15:53,900
+aqui por quê Porque não tem internet
+ 
+
+00:15:53,900 --> 00:15:56,410
+aqui por quê Porque não tem internet
+anterior para variar no segundo
+
+00:15:56,410 --> 00:15:56,420
+anterior para variar no segundo
+ 
+
+00:15:56,420 --> 00:15:59,410
+anterior para variar no segundo
+trimestre 2020 a minha receita foi de 10
+
+00:15:59,410 --> 00:15:59,420
+trimestre 2020 a minha receita foi de 10
+ 
+
+00:15:59,420 --> 00:16:01,670
+trimestre 2020 a minha receita foi de 10
+para 15 tá vendo ela foi de 10 para 15
+
+00:16:01,670 --> 00:16:01,680
+para 15 tá vendo ela foi de 10 para 15
+ 
+
+00:16:01,680 --> 00:16:04,190
+para 15 tá vendo ela foi de 10 para 15
+o percentual aqui você já informação que
+
+00:16:04,190 --> 00:16:04,200
+o percentual aqui você já informação que
+ 
+
+00:16:04,200 --> 00:16:06,440
+o percentual aqui você já informação que
+eu vou registrar na Receita aqui para o
+
+00:16:06,440 --> 00:16:06,450
+eu vou registrar na Receita aqui para o
+ 
+
+00:16:06,450 --> 00:16:07,910
+eu vou registrar na Receita aqui para o
+segundo semestre vai ser uma informação
+
+00:16:07,910 --> 00:16:07,920
+segundo semestre vai ser uma informação
+ 
+
+00:16:07,920 --> 00:16:10,519
+segundo semestre vai ser uma informação
+de cinquenta por cento Então ela cresceu
+
+00:16:10,519 --> 00:16:10,529
+de cinquenta por cento Então ela cresceu
+ 
+
+00:16:10,529 --> 00:16:12,470
+de cinquenta por cento Então ela cresceu
+de 10 para 15 ela cresceu cinquenta por
+
+00:16:12,470 --> 00:16:12,480
+de 10 para 15 ela cresceu cinquenta por
+ 
+
+00:16:12,480 --> 00:16:14,090
+de 10 para 15 ela cresceu cinquenta por
+cento aí que eu vou registrar aqui então
+
+00:16:14,090 --> 00:16:14,100
+cento aí que eu vou registrar aqui então
+ 
+
+00:16:14,100 --> 00:16:15,980
+cento aí que eu vou registrar aqui então
+é linha do segundo trimestre na coluna
+
+00:16:15,980 --> 00:16:15,990
+é linha do segundo trimestre na coluna
+ 
+
+00:16:15,990 --> 00:16:17,210
+é linha do segundo trimestre na coluna
+de receitas vai tá escrito assim
+
+00:16:17,210 --> 00:16:17,220
+de receitas vai tá escrito assim
+ 
+
+00:16:17,220 --> 00:16:19,130
+de receitas vai tá escrito assim
+cinquenta por cento quando eu olhar e
+
+00:16:19,130 --> 00:16:19,140
+cinquenta por cento quando eu olhar e
+ 
+
+00:16:19,140 --> 00:16:20,510
+cinquenta por cento quando eu olhar e
+cinquenta por cento o que que eu sei que
+
+00:16:20,510 --> 00:16:20,520
+cinquenta por cento o que que eu sei que
+ 
+
+00:16:20,520 --> 00:16:22,940
+cinquenta por cento o que que eu sei que
+tá escrito ali olha a minha receita do
+
+00:16:22,940 --> 00:16:22,950
+tá escrito ali olha a minha receita do
+ 
+
+00:16:22,950 --> 00:16:24,470
+tá escrito ali olha a minha receita do
+semestre passado para este trimestre
+
+00:16:24,470 --> 00:16:24,480
+semestre passado para este trimestre
+ 
+
+00:16:24,480 --> 00:16:26,449
+semestre passado para este trimestre
+cresceu cinquenta por cento é isso que
+
+00:16:26,449 --> 00:16:26,459
+cresceu cinquenta por cento é isso que
+ 
+
+00:16:26,459 --> 00:16:28,610
+cresceu cinquenta por cento é isso que
+tá escrito e a mesma coisa para o
+
+00:16:28,610 --> 00:16:28,620
+tá escrito e a mesma coisa para o
+ 
+
+00:16:28,620 --> 00:16:30,199
+tá escrito e a mesma coisa para o
+seguinte quando ela saiu de 15 para 30
+
+00:16:30,199 --> 00:16:30,209
+seguinte quando ela saiu de 15 para 30
+ 
+
+00:16:30,209 --> 00:16:32,000
+seguinte quando ela saiu de 15 para 30
+Ela dobrou a receita Então ela cresceu
+
+00:16:32,000 --> 00:16:32,010
+Ela dobrou a receita Então ela cresceu
+ 
+
+00:16:32,010 --> 00:16:33,710
+Ela dobrou a receita Então ela cresceu
+sem por cento então quando eu olho esse
+
+00:16:33,710 --> 00:16:33,720
+sem por cento então quando eu olho esse
+ 
+
+00:16:33,720 --> 00:16:35,900
+sem por cento então quando eu olho esse
+100% que que tá escrito aqui tá
+
+00:16:35,900 --> 00:16:35,910
+100% que que tá escrito aqui tá
+ 
+
+00:16:35,910 --> 00:16:38,120
+100% que que tá escrito aqui tá
+escritório do terceiro trimestre 2º
+
+00:16:38,120 --> 00:16:38,130
+escritório do terceiro trimestre 2º
+ 
+
+00:16:38,130 --> 00:16:40,100
+escritório do terceiro trimestre 2º
+trimestre ela cresceu 100% a minha
+
+00:16:40,100 --> 00:16:40,110
+trimestre ela cresceu 100% a minha
+ 
+
+00:16:40,110 --> 00:16:43,699
+trimestre ela cresceu 100% a minha
+receita beleza e aí por lado da cotação
+
+00:16:43,699 --> 00:16:43,709
+receita beleza e aí por lado da cotação
+ 
+
+00:16:43,709 --> 00:16:46,220
+receita beleza e aí por lado da cotação
+no primeiro trimestre 2020 a minha
+
+00:16:46,220 --> 00:16:46,230
+no primeiro trimestre 2020 a minha
+ 
+
+00:16:46,230 --> 00:16:48,800
+no primeiro trimestre 2020 a minha
+cotação a cresceu 100% porque porque no
+
+00:16:48,800 --> 00:16:48,810
+cotação a cresceu 100% porque porque no
+ 
+
+00:16:48,810 --> 00:16:51,500
+cotação a cresceu 100% porque porque no
+primeiro trimestre 2020 era r$ 5 só que
+
+00:16:51,500 --> 00:16:51,510
+primeiro trimestre 2020 era r$ 5 só que
+ 
+
+00:16:51,510 --> 00:16:53,690
+primeiro trimestre 2020 era r$ 5 só que
+por ser um mês seguinte ela já virou r$
+
+00:16:53,690 --> 00:16:53,700
+por ser um mês seguinte ela já virou r$
+ 
+
+00:16:53,700 --> 00:16:56,300
+por ser um mês seguinte ela já virou r$
+10 Então quando você olhar o 100% na
+
+00:16:56,300 --> 00:16:56,310
+10 Então quando você olhar o 100% na
+ 
+
+00:16:56,310 --> 00:16:58,340
+10 Então quando você olhar o 100% na
+coluna de cotação você vai olhar
+
+00:16:58,340 --> 00:16:58,350
+coluna de cotação você vai olhar
+ 
+
+00:16:58,350 --> 00:17:00,949
+coluna de cotação você vai olhar
+seguinte olha essa ação com esses
+
+00:17:00,949 --> 00:17:00,959
+seguinte olha essa ação com esses
+ 
+
+00:17:00,959 --> 00:17:01,650
+seguinte olha essa ação com esses
+fundamentos que
+
+00:17:01,650 --> 00:17:01,660
+fundamentos que
+ 
+
+00:17:01,660 --> 00:17:04,260
+fundamentos que
+e dentro dela se eu tivesse comprado ela
+
+00:17:04,260 --> 00:17:04,270
+e dentro dela se eu tivesse comprado ela
+ 
+
+00:17:04,270 --> 00:17:05,720
+e dentro dela se eu tivesse comprado ela
+aqui agora eu teria ganhe 100 porcento
+
+00:17:05,720 --> 00:17:05,730
+aqui agora eu teria ganhe 100 porcento
+ 
+
+00:17:05,730 --> 00:17:08,280
+aqui agora eu teria ganhe 100 porcento
+mesma coisa agora segundo semestre 2020
+
+00:17:08,280 --> 00:17:08,290
+mesma coisa agora segundo semestre 2020
+ 
+
+00:17:08,290 --> 00:17:10,410
+mesma coisa agora segundo semestre 2020
+Essas são seu olhar se esses fundamentos
+
+00:17:10,410 --> 00:17:10,420
+Essas são seu olhar se esses fundamentos
+ 
+
+00:17:10,420 --> 00:17:12,450
+Essas são seu olhar se esses fundamentos
+aqui e tomar essa decisão Vou comprar
+
+00:17:12,450 --> 00:17:12,460
+aqui e tomar essa decisão Vou comprar
+ 
+
+00:17:12,460 --> 00:17:16,230
+aqui e tomar essa decisão Vou comprar
+essa ação ela teria Rendido -10% porque
+
+00:17:16,230 --> 00:17:16,240
+essa ação ela teria Rendido -10% porque
+ 
+
+00:17:16,240 --> 00:17:18,120
+essa ação ela teria Rendido -10% porque
+ela saiu de 10reais para r$ 9
+
+00:17:18,120 --> 00:17:18,130
+ela saiu de 10reais para r$ 9
+ 
+
+00:17:18,130 --> 00:17:19,770
+ela saiu de 10reais para r$ 9
+basicamente essa loja que só se você
+
+00:17:19,770 --> 00:17:19,780
+basicamente essa loja que só se você
+ 
+
+00:17:19,780 --> 00:17:21,780
+basicamente essa loja que só se você
+reparar na primeira linha da nossa
+
+00:17:21,780 --> 00:17:21,790
+reparar na primeira linha da nossa
+ 
+
+00:17:21,790 --> 00:17:23,640
+reparar na primeira linha da nossa
+tabela a gente vai ter não vai ter
+
+00:17:23,640 --> 00:17:23,650
+tabela a gente vai ter não vai ter
+ 
+
+00:17:23,650 --> 00:17:25,860
+tabela a gente vai ter não vai ter
+nenhum fundamento né porque eu não tenho
+
+00:17:25,860 --> 00:17:25,870
+nenhum fundamento né porque eu não tenho
+ 
+
+00:17:25,870 --> 00:17:27,990
+nenhum fundamento né porque eu não tenho
+histórico de fundamento para analisar e
+
+00:17:27,990 --> 00:17:28,000
+histórico de fundamento para analisar e
+ 
+
+00:17:28,000 --> 00:17:29,580
+histórico de fundamento para analisar e
+na última linha que a gente vai
+
+00:17:29,580 --> 00:17:29,590
+na última linha que a gente vai
+ 
+
+00:17:29,590 --> 00:17:31,110
+na última linha que a gente vai
+analisando a gente não vai ter cotação
+
+00:17:31,110 --> 00:17:31,120
+analisando a gente não vai ter cotação
+ 
+
+00:17:31,120 --> 00:17:32,790
+analisando a gente não vai ter cotação
+porque não tem a cotação futura para nós
+
+00:17:32,790 --> 00:17:32,800
+porque não tem a cotação futura para nós
+ 
+
+00:17:32,800 --> 00:17:35,340
+porque não tem a cotação futura para nós
+a Então a gente vai estudar toda nossa
+
+00:17:35,340 --> 00:17:35,350
+a Então a gente vai estudar toda nossa
+ 
+
+00:17:35,350 --> 00:17:37,830
+a Então a gente vai estudar toda nossa
+base de dados dessa maneira daqui eu só
+
+00:17:37,830 --> 00:17:37,840
+base de dados dessa maneira daqui eu só
+ 
+
+00:17:37,840 --> 00:17:39,210
+base de dados dessa maneira daqui eu só
+te explicar aqui de forma geral para
+
+00:17:39,210 --> 00:17:39,220
+te explicar aqui de forma geral para
+ 
+
+00:17:39,220 --> 00:17:40,590
+te explicar aqui de forma geral para
+você entender o conceito e o porquê que
+
+00:17:40,590 --> 00:17:40,600
+você entender o conceito e o porquê que
+ 
+
+00:17:40,600 --> 00:17:42,510
+você entender o conceito e o porquê que
+eu transformando em percentual E por que
+
+00:17:42,510 --> 00:17:42,520
+eu transformando em percentual E por que
+ 
+
+00:17:42,520 --> 00:17:43,830
+eu transformando em percentual E por que
+que o motor para frente eu tô falando
+
+00:17:43,830 --> 00:17:43,840
+que o motor para frente eu tô falando
+ 
+
+00:17:43,840 --> 00:17:46,110
+que o motor para frente eu tô falando
+para trás nas próximas aulas gente vai
+
+00:17:46,110 --> 00:17:46,120
+para trás nas próximas aulas gente vai
+ 
+
+00:17:46,120 --> 00:17:47,790
+para trás nas próximas aulas gente vai
+transformar esse que tem questão de
+
+00:17:47,790 --> 00:17:47,800
+transformar esse que tem questão de
+ 
+
+00:17:47,800 --> 00:17:49,650
+transformar esse que tem questão de
+código mas você entendeu aqui o porquê
+
+00:17:49,650 --> 00:17:49,660
+código mas você entendeu aqui o porquê
+ 
+
+00:17:49,660 --> 00:17:51,870
+código mas você entendeu aqui o porquê
+que eu tô fazendo isso e o que que vai
+
+00:17:51,870 --> 00:17:51,880
+que eu tô fazendo isso e o que que vai
+ 
+
+00:17:51,880 --> 00:17:53,430
+que eu tô fazendo isso e o que que vai
+ajudar né Realmente a gente fazer isso
+
+00:17:53,430 --> 00:17:53,440
+ajudar né Realmente a gente fazer isso
+ 
+
+00:17:53,440 --> 00:17:54,990
+ajudar né Realmente a gente fazer isso
+tudo aqui quando chegar a hora que eles
+
+00:17:54,990 --> 00:17:55,000
+tudo aqui quando chegar a hora que eles
+ 
+
+00:17:55,000 --> 00:17:56,280
+tudo aqui quando chegar a hora que eles
+comem coisa que você só executar uma
+
+00:17:56,280 --> 00:17:56,290
+comem coisa que você só executar uma
+ 
+
+00:17:56,290 --> 00:17:57,870
+comem coisa que você só executar uma
+linha de código beleza né são aqueles
+
+00:17:57,870 --> 00:17:57,880
+linha de código beleza né são aqueles
+ 
+
+00:17:57,880 --> 00:17:59,790
+linha de código beleza né são aqueles
+tive que você entenda todo passo a passo
+
+00:17:59,790 --> 00:17:59,800
+tive que você entenda todo passo a passo
+ 
+
+00:17:59,800 --> 00:18:01,660
+tive que você entenda todo passo a passo
+é a lógica por trás do que
+
+00:18:01,660 --> 00:18:01,670
+é a lógica por trás do que
+ 
+
+00:18:01,670 --> 00:18:04,180
+é a lógica por trás do que
+e vai construir Então essa aqui é a
+
+00:18:04,180 --> 00:18:04,190
+e vai construir Então essa aqui é a
+ 
+
+00:18:04,190 --> 00:18:05,530
+e vai construir Então essa aqui é a
+lógica dos nossos valores gente vai
+
+00:18:05,530 --> 00:18:05,540
+lógica dos nossos valores gente vai
+ 
+
+00:18:05,540 --> 00:18:07,060
+lógica dos nossos valores gente vai
+pegar todos aqueles números de
+
+00:18:07,060 --> 00:18:07,070
+pegar todos aqueles números de
+ 
+
+00:18:07,070 --> 00:18:08,920
+pegar todos aqueles números de
+faturamento de valor da ação então
+
+00:18:08,920 --> 00:18:08,930
+faturamento de valor da ação então
+ 
+
+00:18:08,930 --> 00:18:10,420
+faturamento de valor da ação então
+transformar tudo em percentual
+
+00:18:10,420 --> 00:18:10,430
+transformar tudo em percentual
+ 
+
+00:18:10,430 --> 00:18:12,520
+transformar tudo em percentual
+percentual de variação os fundamentos
+
+00:18:12,520 --> 00:18:12,530
+percentual de variação os fundamentos
+ 
+
+00:18:12,530 --> 00:18:14,620
+percentual de variação os fundamentos
+São quanto que aquele trimestre cresceu
+
+00:18:14,620 --> 00:18:14,630
+São quanto que aquele trimestre cresceu
+ 
+
+00:18:14,630 --> 00:18:16,390
+São quanto que aquele trimestre cresceu
+em relação ao trimestre anterior e as
+
+00:18:16,390 --> 00:18:16,400
+em relação ao trimestre anterior e as
+ 
+
+00:18:16,400 --> 00:18:18,790
+em relação ao trimestre anterior e as
+cotações São quanto que aquela são
+
+00:18:18,790 --> 00:18:18,800
+cotações São quanto que aquela são
+ 
+
+00:18:18,800 --> 00:18:21,160
+cotações São quanto que aquela são
+rendeu dali daquela tomada de decisão
+
+00:18:21,160 --> 00:18:21,170
+rendeu dali daquela tomada de decisão
+ 
+
+00:18:21,170 --> 00:18:22,510
+rendeu dali daquela tomada de decisão
+daquele trimestre até o trimestre
+
+00:18:22,510 --> 00:18:22,520
+daquele trimestre até o trimestre
+ 
+
+00:18:22,520 --> 00:18:24,520
+daquele trimestre até o trimestre
+seguinte basicamente a sua lógico beleza
+
+00:18:24,520 --> 00:18:24,530
+seguinte basicamente a sua lógico beleza
+ 
+
+00:18:24,530 --> 00:18:26,830
+seguinte basicamente a sua lógico beleza
+bom feito isso a gente vai agora então
+
+00:18:26,830 --> 00:18:26,840
+bom feito isso a gente vai agora então
+ 
+
+00:18:26,840 --> 00:18:29,350
+bom feito isso a gente vai agora então
+criar nossos gabaritos e limparam
+
+00:18:29,350 --> 00:18:29,360
+criar nossos gabaritos e limparam
+ 
+
+00:18:29,360 --> 00:18:31,360
+criar nossos gabaritos e limparam
+nacionalidade em para a cidade simples
+
+00:18:31,360 --> 00:18:31,370
+nacionalidade em para a cidade simples
+ 
+
+00:18:31,370 --> 00:18:33,670
+nacionalidade em para a cidade simples
+Remo e valores vazios indicadores que
+
+00:18:33,670 --> 00:18:33,680
+Remo e valores vazios indicadores que
+ 
+
+00:18:33,680 --> 00:18:35,230
+Remo e valores vazios indicadores que
+tem uma empresa e não tem no Morro da
+
+00:18:35,230 --> 00:18:35,240
+tem uma empresa e não tem no Morro da
+ 
+
+00:18:35,240 --> 00:18:37,090
+tem uma empresa e não tem no Morro da
+empresa indicadores que tem o mesmo nome
+
+00:18:37,090 --> 00:18:37,100
+empresa indicadores que tem o mesmo nome
+ 
+
+00:18:37,100 --> 00:18:38,980
+empresa indicadores que tem o mesmo nome
+colocar diz com nome diferente juntar
+
+00:18:38,980 --> 00:18:38,990
+colocar diz com nome diferente juntar
+ 
+
+00:18:38,990 --> 00:18:40,690
+colocar diz com nome diferente juntar
+várias tabelas diferentes uma tabela só
+
+00:18:40,690 --> 00:18:40,700
+várias tabelas diferentes uma tabela só
+ 
+
+00:18:40,700 --> 00:18:43,120
+várias tabelas diferentes uma tabela só
+com esse tipo tratamentos dados que
+
+00:18:43,120 --> 00:18:43,130
+com esse tipo tratamentos dados que
+ 
+
+00:18:43,130 --> 00:18:45,520
+com esse tipo tratamentos dados que
+criar o nosso gabarito né Pensa comigo
+
+00:18:45,520 --> 00:18:45,530
+criar o nosso gabarito né Pensa comigo
+ 
+
+00:18:45,530 --> 00:18:49,020
+criar o nosso gabarito né Pensa comigo
+pensa comigo vem cá como que eu sei que
+
+00:18:49,020 --> 00:18:49,030
+pensa comigo vem cá como que eu sei que
+ 
+
+00:18:49,030 --> 00:18:52,390
+pensa comigo vem cá como que eu sei que
+-10% foi o rendimento bom e mais 100
+
+00:18:52,390 --> 00:18:52,400
+-10% foi o rendimento bom e mais 100
+ 
+
+00:18:52,400 --> 00:18:54,790
+-10% foi o rendimento bom e mais 100
+porcento foi o rendimento bom aqui você
+
+00:18:54,790 --> 00:18:54,800
+porcento foi o rendimento bom aqui você
+ 
+
+00:18:54,800 --> 00:18:57,640
+porcento foi o rendimento bom aqui você
+vai criar a regra de compra ou nao
+
+00:18:57,640 --> 00:18:57,650
+vai criar a regra de compra ou nao
+ 
+
+00:18:57,650 --> 00:19:00,430
+vai criar a regra de compra ou nao
+compra beleza essa lógica olhando para
+
+00:19:00,430 --> 00:19:00,440
+compra beleza essa lógica olhando para
+ 
+
+00:19:00,440 --> 00:19:01,670
+compra beleza essa lógica olhando para
+cá efetivamente
+
+00:19:01,670 --> 00:19:01,680
+cá efetivamente
+ 
+
+00:19:01,680 --> 00:19:05,600
+cá efetivamente
+e se ação subiu foi bom se ação Caiu foi
+
+00:19:05,600 --> 00:19:05,610
+e se ação subiu foi bom se ação Caiu foi
+ 
+
+00:19:05,610 --> 00:19:09,320
+e se ação subiu foi bom se ação Caiu foi
+ruim sim pode ser isso sim só que às
+
+00:19:09,320 --> 00:19:09,330
+ruim sim pode ser isso sim só que às
+ 
+
+00:19:09,330 --> 00:19:10,820
+ruim sim pode ser isso sim só que às
+vezes a ação subiu cinco porcento
+
+00:19:10,820 --> 00:19:10,830
+vezes a ação subiu cinco porcento
+ 
+
+00:19:10,830 --> 00:19:12,590
+vezes a ação subiu cinco porcento
+enquanto todas as outras ações do
+
+00:19:12,590 --> 00:19:12,600
+enquanto todas as outras ações do
+ 
+
+00:19:12,600 --> 00:19:14,600
+enquanto todas as outras ações do
+mercado se viram sem por cento se for a
+
+00:19:14,600 --> 00:19:14,610
+mercado se viram sem por cento se for a
+ 
+
+00:19:14,610 --> 00:19:17,210
+mercado se viram sem por cento se for a
+decisão boa Provavelmente o problema se
+
+00:19:17,210 --> 00:19:17,220
+decisão boa Provavelmente o problema se
+ 
+
+00:19:17,220 --> 00:19:18,620
+decisão boa Provavelmente o problema se
+tivesse comprado outra ação Teria sido
+
+00:19:18,620 --> 00:19:18,630
+tivesse comprado outra ação Teria sido
+ 
+
+00:19:18,630 --> 00:19:21,470
+tivesse comprado outra ação Teria sido
+melhor então qual vai ser o meu gabarito
+
+00:19:21,470 --> 00:19:21,480
+melhor então qual vai ser o meu gabarito
+ 
+
+00:19:21,480 --> 00:19:22,700
+melhor então qual vai ser o meu gabarito
+meu cabelo faz o seguinte eu vou
+
+00:19:22,700 --> 00:19:22,710
+meu cabelo faz o seguinte eu vou
+ 
+
+00:19:22,710 --> 00:19:24,590
+meu cabelo faz o seguinte eu vou
+comparar essas cotações das essas
+
+00:19:24,590 --> 00:19:24,600
+comparar essas cotações das essas
+ 
+
+00:19:24,600 --> 00:19:27,290
+comparar essas cotações das essas
+variações de cotação da ação com o
+
+00:19:27,290 --> 00:19:27,300
+variações de cotação da ação com o
+ 
+
+00:19:27,300 --> 00:19:29,750
+variações de cotação da ação com o
+próprio índice Bovespa as ações que
+
+00:19:29,750 --> 00:19:29,760
+próprio índice Bovespa as ações que
+ 
+
+00:19:29,760 --> 00:19:32,210
+próprio índice Bovespa as ações que
+subiram mais do que o índice Ibovespa eu
+
+00:19:32,210 --> 00:19:32,220
+subiram mais do que o índice Ibovespa eu
+ 
+
+00:19:32,220 --> 00:19:33,860
+subiram mais do que o índice Ibovespa eu
+vou falar Foram boas ações compra elas
+
+00:19:33,860 --> 00:19:33,870
+vou falar Foram boas ações compra elas
+ 
+
+00:19:33,870 --> 00:19:36,110
+vou falar Foram boas ações compra elas
+as ações que subiram menos do que o
+
+00:19:36,110 --> 00:19:36,120
+as ações que subiram menos do que o
+ 
+
+00:19:36,120 --> 00:19:39,140
+as ações que subiram menos do que o
+índice Bovespa foram ações ruins vende
+
+00:19:39,140 --> 00:19:39,150
+índice Bovespa foram ações ruins vende
+ 
+
+00:19:39,150 --> 00:19:41,150
+índice Bovespa foram ações ruins vende
+elas por quê que isso é importante por
+
+00:19:41,150 --> 00:19:41,160
+elas por quê que isso é importante por
+ 
+
+00:19:41,160 --> 00:19:43,100
+elas por quê que isso é importante por
+exemplo imagina um mês e o que aconteceu
+
+00:19:43,100 --> 00:19:43,110
+exemplo imagina um mês e o que aconteceu
+ 
+
+00:19:43,110 --> 00:19:45,380
+exemplo imagina um mês e o que aconteceu
+um negócio surreal e todas as suas
+
+00:19:45,380 --> 00:19:45,390
+um negócio surreal e todas as suas
+ 
+
+00:19:45,390 --> 00:19:47,630
+um negócio surreal e todas as suas
+caíram cinquenta por cento caso de uma
+
+00:19:47,630 --> 00:19:47,640
+caíram cinquenta por cento caso de uma
+ 
+
+00:19:47,640 --> 00:19:50,570
+caíram cinquenta por cento caso de uma
+ação que caiu 10% não será em que o
+
+00:19:50,570 --> 00:19:50,580
+ação que caiu 10% não será em que o
+ 
+
+00:19:50,580 --> 00:19:52,280
+ação que caiu 10% não será em que o
+mercado inteiro Caio cinquenta por cento
+
+00:19:52,280 --> 00:19:52,290
+mercado inteiro Caio cinquenta por cento
+ 
+
+00:19:52,290 --> 00:19:55,130
+mercado inteiro Caio cinquenta por cento
+casa tem uma programação vencedora Essa
+
+00:19:55,130 --> 00:19:55,140
+casa tem uma programação vencedora Essa
+ 
+
+00:19:55,140 --> 00:19:56,840
+casa tem uma programação vencedora Essa
+vai ser a nossa loja então o criar o
+
+00:19:56,840 --> 00:19:56,850
+vai ser a nossa loja então o criar o
+ 
+
+00:19:56,850 --> 00:19:58,490
+vai ser a nossa loja então o criar o
+gabarito nada mais é do que comparar
+
+00:19:58,490 --> 00:19:58,500
+gabarito nada mais é do que comparar
+ 
+
+00:19:58,500 --> 00:20:00,830
+gabarito nada mais é do que comparar
+essas cotações percentuais aqui com os
+
+00:20:00,830 --> 00:20:00,840
+essas cotações percentuais aqui com os
+ 
+
+00:20:00,840 --> 00:20:01,650
+essas cotações percentuais aqui com os
+percentuais do em
+
+00:20:01,650 --> 00:20:01,660
+percentuais do em
+ 
+
+00:20:01,660 --> 00:20:03,870
+percentuais do em
+e foi acima do índice Bovespa compras
+
+00:20:03,870 --> 00:20:03,880
+e foi acima do índice Bovespa compras
+ 
+
+00:20:03,880 --> 00:20:05,940
+e foi acima do índice Bovespa compras
+foi abaixo do índice Bovespa não compra
+
+00:20:05,940 --> 00:20:05,950
+foi abaixo do índice Bovespa não compra
+ 
+
+00:20:05,950 --> 00:20:08,610
+foi abaixo do índice Bovespa não compra
+essa vai ser a nossa lógica beleza show
+
+00:20:08,610 --> 00:20:08,620
+essa vai ser a nossa lógica beleza show
+ 
+
+00:20:08,620 --> 00:20:10,320
+essa vai ser a nossa lógica beleza show
+feito isso a gente vai para a parte de
+
+00:20:10,320 --> 00:20:10,330
+feito isso a gente vai para a parte de
+ 
+
+00:20:10,330 --> 00:20:11,940
+feito isso a gente vai para a parte de
+análise exploratória como eu comentei
+
+00:20:11,940 --> 00:20:11,950
+análise exploratória como eu comentei
+ 
+
+00:20:11,950 --> 00:20:13,440
+análise exploratória como eu comentei
+análise exploratória é uma etapa
+
+00:20:13,440 --> 00:20:13,450
+análise exploratória é uma etapa
+ 
+
+00:20:13,450 --> 00:20:15,510
+análise exploratória é uma etapa
+importante em todos os projetos de
+
+00:20:15,510 --> 00:20:15,520
+importante em todos os projetos de
+ 
+
+00:20:15,520 --> 00:20:17,490
+importante em todos os projetos de
+ciência de dados então basicamente a
+
+00:20:17,490 --> 00:20:17,500
+ciência de dados então basicamente a
+ 
+
+00:20:17,500 --> 00:20:18,900
+ciência de dados então basicamente a
+gente vai pegar todas as informações que
+
+00:20:18,900 --> 00:20:18,910
+gente vai pegar todas as informações que
+ 
+
+00:20:18,910 --> 00:20:21,900
+gente vai pegar todas as informações que
+existem disponíveis explorar elas olhar
+
+00:20:21,900 --> 00:20:21,910
+existem disponíveis explorar elas olhar
+ 
+
+00:20:21,910 --> 00:20:23,910
+existem disponíveis explorar elas olhar
+com relação das informações olhar se a
+
+00:20:23,910 --> 00:20:23,920
+com relação das informações olhar se a
+ 
+
+00:20:23,920 --> 00:20:25,500
+com relação das informações olhar se a
+gente pode manter aquilo daquele jeito
+
+00:20:25,500 --> 00:20:25,510
+gente pode manter aquilo daquele jeito
+ 
+
+00:20:25,510 --> 00:20:27,330
+gente pode manter aquilo daquele jeito
+que a gente tem que fazer ainda algum
+
+00:20:27,330 --> 00:20:27,340
+que a gente tem que fazer ainda algum
+ 
+
+00:20:27,340 --> 00:20:28,800
+que a gente tem que fazer ainda algum
+tratamento de tem que remover algum
+
+00:20:28,800 --> 00:20:28,810
+tratamento de tem que remover algum
+ 
+
+00:20:28,810 --> 00:20:30,900
+tratamento de tem que remover algum
+outro lá é coisa do tipo Enfim fazer
+
+00:20:30,900 --> 00:20:30,910
+outro lá é coisa do tipo Enfim fazer
+ 
+
+00:20:30,910 --> 00:20:32,100
+outro lá é coisa do tipo Enfim fazer
+essa primeira análise de realmente
+
+00:20:32,100 --> 00:20:32,110
+essa primeira análise de realmente
+ 
+
+00:20:32,110 --> 00:20:33,930
+essa primeira análise de realmente
+explorar as informações que você tem
+
+00:20:33,930 --> 00:20:33,940
+explorar as informações que você tem
+ 
+
+00:20:33,940 --> 00:20:35,340
+explorar as informações que você tem
+para você entender o que que tem ali
+
+00:20:35,340 --> 00:20:35,350
+para você entender o que que tem ali
+ 
+
+00:20:35,350 --> 00:20:36,420
+para você entender o que que tem ali
+dentro qual vai ser a melhor solução
+
+00:20:36,420 --> 00:20:36,430
+dentro qual vai ser a melhor solução
+ 
+
+00:20:36,430 --> 00:20:38,970
+dentro qual vai ser a melhor solução
+para gente construir depois e a etapa
+
+00:20:38,970 --> 00:20:38,980
+para gente construir depois e a etapa
+ 
+
+00:20:38,980 --> 00:20:40,050
+para gente construir depois e a etapa
+seguinte aumentar porque a gente chama
+
+00:20:40,050 --> 00:20:40,060
+seguinte aumentar porque a gente chama
+ 
+
+00:20:40,060 --> 00:20:42,210
+seguinte aumentar porque a gente chama
+de Fit excelência o que que é isso a
+
+00:20:42,210 --> 00:20:42,220
+de Fit excelência o que que é isso a
+ 
+
+00:20:42,220 --> 00:20:44,010
+de Fit excelência o que que é isso a
+nossa base de dados olhando o balanço
+
+00:20:44,010 --> 00:20:44,020
+nossa base de dados olhando o balanço
+ 
+
+00:20:44,020 --> 00:20:45,600
+nossa base de dados olhando o balanço
+patrimonial e demonstrativo resultado
+
+00:20:45,600 --> 00:20:45,610
+patrimonial e demonstrativo resultado
+ 
+
+00:20:45,610 --> 00:20:47,670
+patrimonial e demonstrativo resultado
+das empresas a gente tem lá disponível
+
+00:20:47,670 --> 00:20:47,680
+das empresas a gente tem lá disponível
+ 
+
+00:20:47,680 --> 00:20:50,660
+das empresas a gente tem lá disponível
+por exemplo 50 informações diferentes
+
+00:20:50,660 --> 00:20:50,670
+por exemplo 50 informações diferentes
+ 
+
+00:20:50,670 --> 00:20:54,930
+por exemplo 50 informações diferentes
+receita receita bruta receita líquida e
+
+00:20:54,930 --> 00:20:54,940
+receita receita bruta receita líquida e
+ 
+
+00:20:54,940 --> 00:20:59,970
+receita receita bruta receita líquida e
+ebitda lucro líquido lucro bruto custo
+
+00:20:59,970 --> 00:20:59,980
+ebitda lucro líquido lucro bruto custo
+ 
+
+00:20:59,980 --> 00:21:01,660
+ebitda lucro líquido lucro bruto custo
+custo direto e custo indireto
+
+00:21:01,660 --> 00:21:01,670
+custo direto e custo indireto
+ 
+
+00:21:01,670 --> 00:21:04,780
+custo direto e custo indireto
+e despesas despesas operacionais ativo
+
+00:21:04,780 --> 00:21:04,790
+e despesas despesas operacionais ativo
+ 
+
+00:21:04,790 --> 00:21:07,420
+e despesas despesas operacionais ativo
+Total ativo circulante ou seja tem uma
+
+00:21:07,420 --> 00:21:07,430
+Total ativo circulante ou seja tem uma
+ 
+
+00:21:07,430 --> 00:21:10,150
+Total ativo circulante ou seja tem uma
+série uma série de informações só são
+
+00:21:10,150 --> 00:21:10,160
+série uma série de informações só são
+ 
+
+00:21:10,160 --> 00:21:11,590
+série uma série de informações só são
+tantas informações mas tantas
+
+00:21:11,590 --> 00:21:11,600
+tantas informações mas tantas
+ 
+
+00:21:11,600 --> 00:21:13,930
+tantas informações mas tantas
+informações que provavelmente você pega
+
+00:21:13,930 --> 00:21:13,940
+informações que provavelmente você pega
+ 
+
+00:21:13,940 --> 00:21:15,880
+informações que provavelmente você pega
+todas essas informações e passar para
+
+00:21:15,880 --> 00:21:15,890
+todas essas informações e passar para
+ 
+
+00:21:15,890 --> 00:21:17,170
+todas essas informações e passar para
+sua inteligência artificial para ela
+
+00:21:17,170 --> 00:21:17,180
+sua inteligência artificial para ela
+ 
+
+00:21:17,180 --> 00:21:19,960
+sua inteligência artificial para ela
+para ela olhar tudo e tomar uma decisão
+
+00:21:19,960 --> 00:21:19,970
+para ela olhar tudo e tomar uma decisão
+ 
+
+00:21:19,970 --> 00:21:21,820
+para ela olhar tudo e tomar uma decisão
+baseada em tudo ela vai ser uma benção
+
+00:21:21,820 --> 00:21:21,830
+baseada em tudo ela vai ser uma benção
+ 
+
+00:21:21,830 --> 00:21:24,190
+baseada em tudo ela vai ser uma benção
+na Inteligência Artificial ruim isso
+
+00:21:24,190 --> 00:21:24,200
+na Inteligência Artificial ruim isso
+ 
+
+00:21:24,200 --> 00:21:25,780
+na Inteligência Artificial ruim isso
+aqui é um ponto importante quando está
+
+00:21:25,780 --> 00:21:25,790
+aqui é um ponto importante quando está
+ 
+
+00:21:25,790 --> 00:21:27,520
+aqui é um ponto importante quando está
+construindo inteligências artificiais já
+
+00:21:27,520 --> 00:21:27,530
+construindo inteligências artificiais já
+ 
+
+00:21:27,530 --> 00:21:29,950
+construindo inteligências artificiais já
+pode até anotar no seu caderninho ou
+
+00:21:29,950 --> 00:21:29,960
+pode até anotar no seu caderninho ou
+ 
+
+00:21:29,960 --> 00:21:31,300
+pode até anotar no seu caderninho ou
+registrar na sua memória que é o que
+
+00:21:31,300 --> 00:21:31,310
+registrar na sua memória que é o que
+ 
+
+00:21:31,310 --> 00:21:33,100
+registrar na sua memória que é o que
+quando foi construir uma inteligência
+
+00:21:33,100 --> 00:21:33,110
+quando foi construir uma inteligência
+ 
+
+00:21:33,110 --> 00:21:35,560
+quando foi construir uma inteligência
+artificial dependendo sempre do tamanho
+
+00:21:35,560 --> 00:21:35,570
+artificial dependendo sempre do tamanho
+ 
+
+00:21:35,570 --> 00:21:37,720
+artificial dependendo sempre do tamanho
+da sua base de idade Às vezes você tem
+
+00:21:37,720 --> 00:21:37,730
+da sua base de idade Às vezes você tem
+ 
+
+00:21:37,730 --> 00:21:39,880
+da sua base de idade Às vezes você tem
+que pegar menos informações para ela
+
+00:21:39,880 --> 00:21:39,890
+que pegar menos informações para ela
+ 
+
+00:21:39,890 --> 00:21:41,560
+que pegar menos informações para ela
+ficar melhor e você vai ver só na
+
+00:21:41,560 --> 00:21:41,570
+ficar melhor e você vai ver só na
+ 
+
+00:21:41,570 --> 00:21:43,000
+ficar melhor e você vai ver só na
+prática quando tiver construído o nosso
+
+00:21:43,000 --> 00:21:43,010
+prática quando tiver construído o nosso
+ 
+
+00:21:43,010 --> 00:21:45,490
+prática quando tiver construído o nosso
+código às vezes dar menos informações
+
+00:21:45,490 --> 00:21:45,500
+código às vezes dar menos informações
+ 
+
+00:21:45,500 --> 00:21:47,170
+código às vezes dar menos informações
+para Inteligência Artificial tomar a
+
+00:21:47,170 --> 00:21:47,180
+para Inteligência Artificial tomar a
+ 
+
+00:21:47,180 --> 00:21:49,540
+para Inteligência Artificial tomar a
+decisão de compra ou não contração é
+
+00:21:49,540 --> 00:21:49,550
+decisão de compra ou não contração é
+ 
+
+00:21:49,550 --> 00:21:51,580
+decisão de compra ou não contração é
+melhor do que você dar mais informações
+
+00:21:51,580 --> 00:21:51,590
+melhor do que você dar mais informações
+ 
+
+00:21:51,590 --> 00:21:53,290
+melhor do que você dar mais informações
+porque às vezes mais informações
+
+00:21:53,290 --> 00:21:53,300
+porque às vezes mais informações
+ 
+
+00:21:53,300 --> 00:21:55,270
+porque às vezes mais informações
+confunde mais ela ela não consegue
+
+00:21:55,270 --> 00:21:55,280
+confunde mais ela ela não consegue
+ 
+
+00:21:55,280 --> 00:21:57,310
+confunde mais ela ela não consegue
+chegar realmente uma solução porque ela
+
+00:21:57,310 --> 00:21:57,320
+chegar realmente uma solução porque ela
+ 
+
+00:21:57,320 --> 00:22:00,310
+chegar realmente uma solução porque ela
+tá olhando tanta coisa diferente e menos
+
+00:22:00,310 --> 00:22:00,320
+tá olhando tanta coisa diferente e menos
+ 
+
+00:22:00,320 --> 00:22:01,670
+tá olhando tanta coisa diferente e menos
+informações ela consegue já
+
+00:22:01,670 --> 00:22:01,680
+informações ela consegue já
+ 
+
+00:22:01,680 --> 00:22:04,640
+informações ela consegue já
+É sim filtrar o principal mais
+
+00:22:04,640 --> 00:22:04,650
+É sim filtrar o principal mais
+ 
+
+00:22:04,650 --> 00:22:06,410
+É sim filtrar o principal mais
+importante e conseguir analisar -
+
+00:22:06,410 --> 00:22:06,420
+importante e conseguir analisar -
+ 
+
+00:22:06,420 --> 00:22:08,180
+importante e conseguir analisar -
+informações Então esse passo 7
+
+00:22:08,180 --> 00:22:08,190
+informações Então esse passo 7
+ 
+
+00:22:08,190 --> 00:22:09,530
+informações Então esse passo 7
+justamente isso a gente vai pegar todos
+
+00:22:09,530 --> 00:22:09,540
+justamente isso a gente vai pegar todos
+ 
+
+00:22:09,540 --> 00:22:11,240
+justamente isso a gente vai pegar todos
+os nossos fundamentos que nessa etapa
+
+00:22:11,240 --> 00:22:11,250
+os nossos fundamentos que nessa etapa
+ 
+
+00:22:11,250 --> 00:22:13,190
+os nossos fundamentos que nessa etapa
+que a gente vai estar com 47 fundamentos
+
+00:22:13,190 --> 00:22:13,200
+que a gente vai estar com 47 fundamentos
+ 
+
+00:22:13,200 --> 00:22:15,920
+que a gente vai estar com 47 fundamentos
+e vai reduzir para cerca de 10 a gente
+
+00:22:15,920 --> 00:22:15,930
+e vai reduzir para cerca de 10 a gente
+ 
+
+00:22:15,930 --> 00:22:18,620
+e vai reduzir para cerca de 10 a gente
+vai aumentar meter a faca e cortar e só
+
+00:22:18,620 --> 00:22:18,630
+vai aumentar meter a faca e cortar e só
+ 
+
+00:22:18,630 --> 00:22:19,970
+vai aumentar meter a faca e cortar e só
+levará 10 fundamentos para nossa
+
+00:22:19,970 --> 00:22:19,980
+levará 10 fundamentos para nossa
+ 
+
+00:22:19,980 --> 00:22:21,350
+levará 10 fundamentos para nossa
+Inteligência Artificial olhar dessem
+
+00:22:21,350 --> 00:22:21,360
+Inteligência Artificial olhar dessem
+ 
+
+00:22:21,360 --> 00:22:23,630
+Inteligência Artificial olhar dessem
+informações de cada empresa e saber se
+
+00:22:23,630 --> 00:22:23,640
+informações de cada empresa e saber se
+ 
+
+00:22:23,640 --> 00:22:24,680
+informações de cada empresa e saber se
+ela tem que comprar ou não tem que
+
+00:22:24,680 --> 00:22:24,690
+ela tem que comprar ou não tem que
+ 
+
+00:22:24,690 --> 00:22:26,810
+ela tem que comprar ou não tem que
+comprar aquela empresa e aí depois a
+
+00:22:26,810 --> 00:22:26,820
+comprar aquela empresa e aí depois a
+ 
+
+00:22:26,820 --> 00:22:28,970
+comprar aquela empresa e aí depois a
+gente vai criar o nosso comparativo e
+
+00:22:28,970 --> 00:22:28,980
+gente vai criar o nosso comparativo e
+ 
+
+00:22:28,980 --> 00:22:30,590
+gente vai criar o nosso comparativo e
+aqui tem um pronto um ponto muito
+
+00:22:30,590 --> 00:22:30,600
+aqui tem um pronto um ponto muito
+ 
+
+00:22:30,600 --> 00:22:33,470
+aqui tem um pronto um ponto muito
+maneiro para mercado de ação que é o
+
+00:22:33,470 --> 00:22:33,480
+maneiro para mercado de ação que é o
+ 
+
+00:22:33,480 --> 00:22:36,290
+maneiro para mercado de ação que é o
+seguinte existem até alguns experimentos
+
+00:22:36,290 --> 00:22:36,300
+seguinte existem até alguns experimentos
+ 
+
+00:22:36,300 --> 00:22:39,200
+seguinte existem até alguns experimentos
+que o pessoal já fez de que você
+
+00:22:39,200 --> 00:22:39,210
+que o pessoal já fez de que você
+ 
+
+00:22:39,210 --> 00:22:41,330
+que o pessoal já fez de que você
+construiu uma carteira 100% aleatória
+
+00:22:41,330 --> 00:22:41,340
+construiu uma carteira 100% aleatória
+ 
+
+00:22:41,340 --> 00:22:44,060
+construiu uma carteira 100% aleatória
+pode ganhar uma carteira que tem uma
+
+00:22:44,060 --> 00:22:44,070
+pode ganhar uma carteira que tem uma
+ 
+
+00:22:44,070 --> 00:22:46,910
+pode ganhar uma carteira que tem uma
+lógica super inteligente assim vai então
+
+00:22:46,910 --> 00:22:46,920
+lógica super inteligente assim vai então
+ 
+
+00:22:46,920 --> 00:22:48,710
+lógica super inteligente assim vai então
+quê que a gente vai fazer quando você
+
+00:22:48,710 --> 00:22:48,720
+quê que a gente vai fazer quando você
+ 
+
+00:22:48,720 --> 00:22:50,570
+quê que a gente vai fazer quando você
+vai construir um modelo detergente
+
+00:22:50,570 --> 00:22:50,580
+vai construir um modelo detergente
+ 
+
+00:22:50,580 --> 00:22:52,340
+vai construir um modelo detergente
+artificial é interessante que você cria
+
+00:22:52,340 --> 00:22:52,350
+artificial é interessante que você cria
+ 
+
+00:22:52,350 --> 00:22:54,530
+artificial é interessante que você cria
+um parâmetro para dizer assim olha o meu
+
+00:22:54,530 --> 00:22:54,540
+um parâmetro para dizer assim olha o meu
+ 
+
+00:22:54,540 --> 00:22:56,060
+um parâmetro para dizer assim olha o meu
+modelo de tênis especial tem que ser
+
+00:22:56,060 --> 00:22:56,070
+modelo de tênis especial tem que ser
+ 
+
+00:22:56,070 --> 00:22:57,410
+modelo de tênis especial tem que ser
+pelo menos melhor que esse parâmetro
+
+00:22:57,410 --> 00:22:57,420
+pelo menos melhor que esse parâmetro
+ 
+
+00:22:57,420 --> 00:22:58,520
+pelo menos melhor que esse parâmetro
+aqui porque você não está me ajudando
+
+00:22:58,520 --> 00:22:58,530
+aqui porque você não está me ajudando
+ 
+
+00:22:58,530 --> 00:23:00,620
+aqui porque você não está me ajudando
+nada e no nosso caso é o que a gente
+
+00:23:00,620 --> 00:23:00,630
+nada e no nosso caso é o que a gente
+ 
+
+00:23:00,630 --> 00:23:01,650
+nada e no nosso caso é o que a gente
+chama de um modelo
+
+00:23:01,650 --> 00:23:01,660
+chama de um modelo
+ 
+
+00:23:01,660 --> 00:23:05,490
+chama de um modelo
+se você já modelo burro idiota mesmo mas
+
+00:23:05,490 --> 00:23:05,500
+se você já modelo burro idiota mesmo mas
+ 
+
+00:23:05,500 --> 00:23:07,260
+se você já modelo burro idiota mesmo mas
+caminho esse modelo a semente chuta a
+
+00:23:07,260 --> 00:23:07,270
+caminho esse modelo a semente chuta a
+ 
+
+00:23:07,270 --> 00:23:09,450
+caminho esse modelo a semente chuta a
+vou chutar a compra vende compra vende
+
+00:23:09,450 --> 00:23:09,460
+vou chutar a compra vende compra vende
+ 
+
+00:23:09,460 --> 00:23:11,280
+vou chutar a compra vende compra vende
+compra vem ele está estudando tem que
+
+00:23:11,280 --> 00:23:11,290
+compra vem ele está estudando tem que
+ 
+
+00:23:11,290 --> 00:23:12,390
+compra vem ele está estudando tem que
+comprar ou se não tem que comprar aquela
+
+00:23:12,390 --> 00:23:12,400
+comprar ou se não tem que comprar aquela
+ 
+
+00:23:12,400 --> 00:23:15,410
+comprar ou se não tem que comprar aquela
+são só que no caso do Mercado de Ações
+
+00:23:15,410 --> 00:23:15,420
+são só que no caso do Mercado de Ações
+ 
+
+00:23:15,420 --> 00:23:17,700
+são só que no caso do Mercado de Ações
+chutar se você tem que comprar ou não
+
+00:23:17,700 --> 00:23:17,710
+chutar se você tem que comprar ou não
+ 
+
+00:23:17,710 --> 00:23:20,190
+chutar se você tem que comprar ou não
+tem que comprar aquelas são pode dar bem
+
+00:23:20,190 --> 00:23:20,200
+tem que comprar aquelas são pode dar bem
+ 
+
+00:23:20,200 --> 00:23:22,350
+tem que comprar aquelas são pode dar bem
+certo por mais bizarro que possa parecer
+
+00:23:22,350 --> 00:23:22,360
+certo por mais bizarro que possa parecer
+ 
+
+00:23:22,360 --> 00:23:24,270
+certo por mais bizarro que possa parecer
+você simplesmente chegar e sair chutando
+
+00:23:24,270 --> 00:23:24,280
+você simplesmente chegar e sair chutando
+ 
+
+00:23:24,280 --> 00:23:25,680
+você simplesmente chegar e sair chutando
+é só que eu vou comprar essa essa essa
+
+00:23:25,680 --> 00:23:25,690
+é só que eu vou comprar essa essa essa
+ 
+
+00:23:25,690 --> 00:23:28,860
+é só que eu vou comprar essa essa essa
+essa Vem cá aleatoriamente mesmo pode
+
+00:23:28,860 --> 00:23:28,870
+essa Vem cá aleatoriamente mesmo pode
+ 
+
+00:23:28,870 --> 00:23:30,930
+essa Vem cá aleatoriamente mesmo pode
+ser que dê certo então quando a gente
+
+00:23:30,930 --> 00:23:30,940
+ser que dê certo então quando a gente
+ 
+
+00:23:30,940 --> 00:23:32,790
+ser que dê certo então quando a gente
+for construir realmente nosso projeto e
+
+00:23:32,790 --> 00:23:32,800
+for construir realmente nosso projeto e
+ 
+
+00:23:32,800 --> 00:23:34,170
+for construir realmente nosso projeto e
+discutir o resultado do nosso projeto
+
+00:23:34,170 --> 00:23:34,180
+discutir o resultado do nosso projeto
+ 
+
+00:23:34,180 --> 00:23:35,340
+discutir o resultado do nosso projeto
+você vai ver só que acontecendo na
+
+00:23:35,340 --> 00:23:35,350
+você vai ver só que acontecendo na
+ 
+
+00:23:35,350 --> 00:23:38,610
+você vai ver só que acontecendo na
+prática o chute simplesmente não é tão
+
+00:23:38,610 --> 00:23:38,620
+prática o chute simplesmente não é tão
+ 
+
+00:23:38,620 --> 00:23:40,260
+prática o chute simplesmente não é tão
+ruim assim e o que a gente o resultado
+
+00:23:40,260 --> 00:23:40,270
+ruim assim e o que a gente o resultado
+ 
+
+00:23:40,270 --> 00:23:41,700
+ruim assim e o que a gente o resultado
+final que a gente consegue chegar numa
+
+00:23:41,700 --> 00:23:41,710
+final que a gente consegue chegar numa
+ 
+
+00:23:41,710 --> 00:23:43,320
+final que a gente consegue chegar numa
+Inteligência Artificial não é tão melhor
+
+00:23:43,320 --> 00:23:43,330
+Inteligência Artificial não é tão melhor
+ 
+
+00:23:43,330 --> 00:23:46,260
+Inteligência Artificial não é tão melhor
+do que o chute só que pra cenário de
+
+00:23:46,260 --> 00:23:46,270
+do que o chute só que pra cenário de
+ 
+
+00:23:46,270 --> 00:23:48,270
+do que o chute só que pra cenário de
+carteira de ação às vezes um pouquinho
+
+00:23:48,270 --> 00:23:48,280
+carteira de ação às vezes um pouquinho
+ 
+
+00:23:48,280 --> 00:23:50,820
+carteira de ação às vezes um pouquinho
+melhor já é o suficiente para dar um
+
+00:23:50,820 --> 00:23:50,830
+melhor já é o suficiente para dar um
+ 
+
+00:23:50,830 --> 00:23:52,260
+melhor já é o suficiente para dar um
+impacto muito diferente na sua
+
+00:23:52,260 --> 00:23:52,270
+impacto muito diferente na sua
+ 
+
+00:23:52,270 --> 00:23:54,150
+impacto muito diferente na sua
+rentabilidade Ou seja eu quero dizer com
+
+00:23:54,150 --> 00:23:54,160
+rentabilidade Ou seja eu quero dizer com
+ 
+
+00:23:54,160 --> 00:23:57,090
+rentabilidade Ou seja eu quero dizer com
+isso Digamos que no chute você acerte
+
+00:23:57,090 --> 00:23:57,100
+isso Digamos que no chute você acerte
+ 
+
+00:23:57,100 --> 00:23:59,310
+isso Digamos que no chute você acerte
+metade metade da metade das empresas que
+
+00:23:59,310 --> 00:23:59,320
+metade metade da metade das empresas que
+ 
+
+00:23:59,320 --> 00:24:00,870
+metade metade da metade das empresas que
+eu chutei eu deveria ter comprado o
+
+00:24:00,870 --> 00:24:00,880
+eu chutei eu deveria ter comprado o
+ 
+
+00:24:00,880 --> 00:24:01,660
+eu chutei eu deveria ter comprado o
+mesmo elas subiram
+
+00:24:01,660 --> 00:24:01,670
+mesmo elas subiram
+ 
+
+00:24:01,670 --> 00:24:04,060
+mesmo elas subiram
+uma das empresas que eu chutei ela eu
+
+00:24:04,060 --> 00:24:04,070
+uma das empresas que eu chutei ela eu
+ 
+
+00:24:04,070 --> 00:24:05,320
+uma das empresas que eu chutei ela eu
+não deveria ter comprado elas elas
+
+00:24:05,320 --> 00:24:05,330
+não deveria ter comprado elas elas
+ 
+
+00:24:05,330 --> 00:24:07,480
+não deveria ter comprado elas elas
+caíram e aí você constrói uma
+
+00:24:07,480 --> 00:24:07,490
+caíram e aí você constrói uma
+ 
+
+00:24:07,490 --> 00:24:09,250
+caíram e aí você constrói uma
+inteligente oficial gigantesca que vai
+
+00:24:09,250 --> 00:24:09,260
+inteligente oficial gigantesca que vai
+ 
+
+00:24:09,260 --> 00:24:12,280
+inteligente oficial gigantesca que vai
+ficar 5050 fica 60/40 ela acerta em
+
+00:24:12,280 --> 00:24:12,290
+ficar 5050 fica 60/40 ela acerta em
+ 
+
+00:24:12,290 --> 00:24:13,690
+ficar 5050 fica 60/40 ela acerta em
+sessenta por cento dos casos e r
+
+00:24:13,690 --> 00:24:13,700
+sessenta por cento dos casos e r
+ 
+
+00:24:13,700 --> 00:24:15,520
+sessenta por cento dos casos e r
+quarenta por cento dos casos parece que
+
+00:24:15,520 --> 00:24:15,530
+quarenta por cento dos casos parece que
+ 
+
+00:24:15,530 --> 00:24:17,350
+quarenta por cento dos casos parece que
+é muito pouco ganho só que esse 10 por
+
+00:24:17,350 --> 00:24:17,360
+é muito pouco ganho só que esse 10 por
+ 
+
+00:24:17,360 --> 00:24:19,150
+é muito pouco ganho só que esse 10 por
+cento de diferença que você fez ali pode
+
+00:24:19,150 --> 00:24:19,160
+cento de diferença que você fez ali pode
+ 
+
+00:24:19,160 --> 00:24:20,560
+cento de diferença que você fez ali pode
+ser diferente da sua carteira uma render
+
+00:24:20,560 --> 00:24:20,570
+ser diferente da sua carteira uma render
+ 
+
+00:24:20,570 --> 00:24:22,810
+ser diferente da sua carteira uma render
+nada ou rendeu 1 cm só carteira renda em
+
+00:24:22,810 --> 00:24:22,820
+nada ou rendeu 1 cm só carteira renda em
+ 
+
+00:24:22,820 --> 00:24:24,760
+nada ou rendeu 1 cm só carteira renda em
+10 por cento no trimestre é óbvio
+
+00:24:24,760 --> 00:24:24,770
+10 por cento no trimestre é óbvio
+ 
+
+00:24:24,770 --> 00:24:26,200
+10 por cento no trimestre é óbvio
+reforçando aqui eu não tô dando
+
+00:24:26,200 --> 00:24:26,210
+reforçando aqui eu não tô dando
+ 
+
+00:24:26,210 --> 00:24:27,880
+reforçando aqui eu não tô dando
+recomendação para você vai comprando
+
+00:24:27,880 --> 00:24:27,890
+recomendação para você vai comprando
+ 
+
+00:24:27,890 --> 00:24:29,860
+recomendação para você vai comprando
+ação ela caramba chutando Então não sei
+
+00:24:29,860 --> 00:24:29,870
+ação ela caramba chutando Então não sei
+ 
+
+00:24:29,870 --> 00:24:31,690
+ação ela caramba chutando Então não sei
+o quê mas não nosso projeto é isso ficar
+
+00:24:31,690 --> 00:24:31,700
+o quê mas não nosso projeto é isso ficar
+ 
+
+00:24:31,700 --> 00:24:33,850
+o quê mas não nosso projeto é isso ficar
+acontecer eu tô querendo discutir
+
+00:24:33,850 --> 00:24:33,860
+acontecer eu tô querendo discutir
+ 
+
+00:24:33,860 --> 00:24:35,110
+acontecer eu tô querendo discutir
+Exatamente isso como que isso vai
+
+00:24:35,110 --> 00:24:35,120
+Exatamente isso como que isso vai
+ 
+
+00:24:35,120 --> 00:24:36,790
+Exatamente isso como que isso vai
+impactar o nosso modelo de Inteligência
+
+00:24:36,790 --> 00:24:36,800
+impactar o nosso modelo de Inteligência
+ 
+
+00:24:36,800 --> 00:24:38,500
+impactar o nosso modelo de Inteligência
+Artificial Então a gente vai ter essa
+
+00:24:38,500 --> 00:24:38,510
+Artificial Então a gente vai ter essa
+ 
+
+00:24:38,510 --> 00:24:40,690
+Artificial Então a gente vai ter essa
+nossa vez online e aí A partir dessa vez
+
+00:24:40,690 --> 00:24:40,700
+nossa vez online e aí A partir dessa vez
+ 
+
+00:24:40,700 --> 00:24:42,190
+nossa vez online e aí A partir dessa vez
+o a gente vai treinar os nossos modelos
+
+00:24:42,190 --> 00:24:42,200
+o a gente vai treinar os nossos modelos
+ 
+
+00:24:42,200 --> 00:24:44,680
+o a gente vai treinar os nossos modelos
+de tênis artificial Então a gente vai
+
+00:24:44,680 --> 00:24:44,690
+de tênis artificial Então a gente vai
+ 
+
+00:24:44,690 --> 00:24:46,120
+de tênis artificial Então a gente vai
+treinar e escolher a gente vai começar
+
+00:24:46,120 --> 00:24:46,130
+treinar e escolher a gente vai começar
+ 
+
+00:24:46,130 --> 00:24:47,440
+treinar e escolher a gente vai começar
+com vários modelos diferentes
+
+00:24:47,440 --> 00:24:47,450
+com vários modelos diferentes
+ 
+
+00:24:47,450 --> 00:24:50,230
+com vários modelos diferentes
+Inteligência Artificial regressão linear
+
+00:24:50,230 --> 00:24:50,240
+Inteligência Artificial regressão linear
+ 
+
+00:24:50,240 --> 00:24:53,550
+Inteligência Artificial regressão linear
+regressão logística árvore de decisão
+
+00:24:53,550 --> 00:24:53,560
+regressão logística árvore de decisão
+ 
+
+00:24:53,560 --> 00:24:56,170
+regressão logística árvore de decisão
+randomforest rede neural support Vector
+
+00:24:56,170 --> 00:24:56,180
+randomforest rede neural support Vector
+ 
+
+00:24:56,180 --> 00:24:58,690
+randomforest rede neural support Vector
+Machine e assim vai várias e várias
+
+00:24:58,690 --> 00:24:58,700
+Machine e assim vai várias e várias
+ 
+
+00:24:58,700 --> 00:25:00,130
+Machine e assim vai várias e várias
+Inteligência Artificial diferentes vai
+
+00:25:00,130 --> 00:25:00,140
+Inteligência Artificial diferentes vai
+ 
+
+00:25:00,140 --> 00:25:01,670
+Inteligência Artificial diferentes vai
+testar todas elas e vai ver
+
+00:25:01,670 --> 00:25:01,680
+testar todas elas e vai ver
+ 
+
+00:25:01,680 --> 00:25:03,740
+testar todas elas e vai ver
+e a gente vai escolher qual foi a melhor
+
+00:25:03,740 --> 00:25:03,750
+e a gente vai escolher qual foi a melhor
+ 
+
+00:25:03,750 --> 00:25:06,020
+e a gente vai escolher qual foi a melhor
+Inteligência Artificial e vai tunar ela
+
+00:25:06,020 --> 00:25:06,030
+Inteligência Artificial e vai tunar ela
+ 
+
+00:25:06,030 --> 00:25:07,430
+Inteligência Artificial e vai tunar ela
+vai melhorar Elsa a gente vai pegar ela
+
+00:25:07,430 --> 00:25:07,440
+vai melhorar Elsa a gente vai pegar ela
+ 
+
+00:25:07,440 --> 00:25:10,160
+vai melhorar Elsa a gente vai pegar ela
+e vai ter estar diferentes valores para
+
+00:25:10,160 --> 00:25:10,170
+e vai ter estar diferentes valores para
+ 
+
+00:25:10,170 --> 00:25:12,170
+e vai ter estar diferentes valores para
+os parâmetros que ela tem para para
+
+00:25:12,170 --> 00:25:12,180
+os parâmetros que ela tem para para
+ 
+
+00:25:12,180 --> 00:25:13,610
+os parâmetros que ela tem para para
+tornar essa melhor Inteligência
+
+00:25:13,610 --> 00:25:13,620
+tornar essa melhor Inteligência
+ 
+
+00:25:13,620 --> 00:25:16,310
+tornar essa melhor Inteligência
+Artificial melhor ainda bom feito isso a
+
+00:25:16,310 --> 00:25:16,320
+Artificial melhor ainda bom feito isso a
+ 
+
+00:25:16,320 --> 00:25:17,930
+Artificial melhor ainda bom feito isso a
+gente tem agora o nosso melhor modelo e
+
+00:25:17,930 --> 00:25:17,940
+gente tem agora o nosso melhor modelo e
+ 
+
+00:25:17,940 --> 00:25:19,430
+gente tem agora o nosso melhor modelo e
+a gente pode partir para aplicação
+
+00:25:19,430 --> 00:25:19,440
+a gente pode partir para aplicação
+ 
+
+00:25:19,440 --> 00:25:22,040
+a gente pode partir para aplicação
+prática Essa vai ser a última etapa do
+
+00:25:22,040 --> 00:25:22,050
+prática Essa vai ser a última etapa do
+ 
+
+00:25:22,050 --> 00:25:23,480
+prática Essa vai ser a última etapa do
+nosso projeto solo depois ter feito tudo
+
+00:25:23,480 --> 00:25:23,490
+nosso projeto solo depois ter feito tudo
+ 
+
+00:25:23,490 --> 00:25:25,100
+nosso projeto solo depois ter feito tudo
+a gente tem uma inteligência artificial
+
+00:25:25,100 --> 00:25:25,110
+a gente tem uma inteligência artificial
+ 
+
+00:25:25,110 --> 00:25:27,620
+a gente tem uma inteligência artificial
+que consegue dizer para a gente Quais as
+
+00:25:27,620 --> 00:25:27,630
+que consegue dizer para a gente Quais as
+ 
+
+00:25:27,630 --> 00:25:28,940
+que consegue dizer para a gente Quais as
+cores que tem que comprar e quais são os
+
+00:25:28,940 --> 00:25:28,950
+cores que tem que comprar e quais são os
+ 
+
+00:25:28,950 --> 00:25:30,530
+cores que tem que comprar e quais são os
+estão tem que comprar que a gente faz
+
+00:25:30,530 --> 00:25:30,540
+estão tem que comprar que a gente faz
+ 
+
+00:25:30,540 --> 00:25:33,920
+estão tem que comprar que a gente faz
+agora festa a gente pega um trimestre e
+
+00:25:33,920 --> 00:25:33,930
+agora festa a gente pega um trimestre e
+ 
+
+00:25:33,930 --> 00:25:36,020
+agora festa a gente pega um trimestre e
+aqui isso. É muito importante a gente
+
+00:25:36,020 --> 00:25:36,030
+aqui isso. É muito importante a gente
+ 
+
+00:25:36,030 --> 00:25:38,930
+aqui isso. É muito importante a gente
+pega um trimestre que ainda não foi
+
+00:25:38,930 --> 00:25:38,940
+pega um trimestre que ainda não foi
+ 
+
+00:25:38,940 --> 00:25:41,000
+pega um trimestre que ainda não foi
+visto pela nossa Inteligência Artificial
+
+00:25:41,000 --> 00:25:41,010
+visto pela nossa Inteligência Artificial
+ 
+
+00:25:41,010 --> 00:25:42,710
+visto pela nossa Inteligência Artificial
+como a seguir lembra que eu falei para
+
+00:25:42,710 --> 00:25:42,720
+como a seguir lembra que eu falei para
+ 
+
+00:25:42,720 --> 00:25:44,480
+como a seguir lembra que eu falei para
+vocês que a gente vai pegar nossa base
+
+00:25:44,480 --> 00:25:44,490
+vocês que a gente vai pegar nossa base
+ 
+
+00:25:44,490 --> 00:25:47,980
+vocês que a gente vai pegar nossa base
+de dados do final de 2012 eo início 2013
+
+00:25:47,980 --> 00:25:47,990
+de dados do final de 2012 eo início 2013
+ 
+
+00:25:47,990 --> 00:25:52,820
+de dados do final de 2012 eo início 2013
+até o final de 2020 então você não pode
+
+00:25:52,820 --> 00:25:52,830
+até o final de 2020 então você não pode
+ 
+
+00:25:52,830 --> 00:25:54,770
+até o final de 2020 então você não pode
+pegar essas informações e dá para sua
+
+00:25:54,770 --> 00:25:54,780
+pegar essas informações e dá para sua
+ 
+
+00:25:54,780 --> 00:25:55,910
+pegar essas informações e dá para sua
+inteligência artificial e falar olha
+
+00:25:55,910 --> 00:25:55,920
+inteligência artificial e falar olha
+ 
+
+00:25:55,920 --> 00:25:57,770
+inteligência artificial e falar olha
+escolhe a carteira de ação que seria
+
+00:25:57,770 --> 00:25:57,780
+escolhe a carteira de ação que seria
+ 
+
+00:25:57,780 --> 00:25:59,480
+escolhe a carteira de ação que seria
+melhor carteira durante esse período por
+
+00:25:59,480 --> 00:25:59,490
+melhor carteira durante esse período por
+ 
+
+00:25:59,490 --> 00:26:01,650
+melhor carteira durante esse período por
+quê Porque você criou a sua Inter
+
+00:26:01,650 --> 00:26:01,660
+quê Porque você criou a sua Inter
+ 
+
+00:26:01,660 --> 00:26:03,210
+quê Porque você criou a sua Inter
+eu tava analisando essas informações
+
+00:26:03,210 --> 00:26:03,220
+eu tava analisando essas informações
+ 
+
+00:26:03,220 --> 00:26:05,790
+eu tava analisando essas informações
+você não pode ter Estácio inteligência
+
+00:26:05,790 --> 00:26:05,800
+você não pode ter Estácio inteligência
+ 
+
+00:26:05,800 --> 00:26:07,710
+você não pode ter Estácio inteligência
+artificial com as informações que você
+
+00:26:07,710 --> 00:26:07,720
+artificial com as informações que você
+ 
+
+00:26:07,720 --> 00:26:09,750
+artificial com as informações que você
+deu para ela aprender porque ela já viu
+
+00:26:09,750 --> 00:26:09,760
+deu para ela aprender porque ela já viu
+ 
+
+00:26:09,760 --> 00:26:11,880
+deu para ela aprender porque ela já viu
+aquelas informações e também que roubado
+
+00:26:11,880 --> 00:26:11,890
+aquelas informações e também que roubado
+ 
+
+00:26:11,890 --> 00:26:13,350
+aquelas informações e também que roubado
+você tá dando informações que
+
+00:26:13,350 --> 00:26:13,360
+você tá dando informações que
+ 
+
+00:26:13,360 --> 00:26:16,050
+você tá dando informações que
+Inteligência Artificial já conhece para
+
+00:26:16,050 --> 00:26:16,060
+Inteligência Artificial já conhece para
+ 
+
+00:26:16,060 --> 00:26:17,640
+Inteligência Artificial já conhece para
+testar el você não pode fazer isso então
+
+00:26:17,640 --> 00:26:17,650
+testar el você não pode fazer isso então
+ 
+
+00:26:17,650 --> 00:26:18,660
+testar el você não pode fazer isso então
+você tem que pegar um cenário
+
+00:26:18,660 --> 00:26:18,670
+você tem que pegar um cenário
+ 
+
+00:26:18,670 --> 00:26:20,670
+você tem que pegar um cenário
+completamente novo e como a gente vir
+
+00:26:20,670 --> 00:26:20,680
+completamente novo e como a gente vir
+ 
+
+00:26:20,680 --> 00:26:22,560
+completamente novo e como a gente vir
+aqui para ter uma base de dados grande
+
+00:26:22,560 --> 00:26:22,570
+aqui para ter uma base de dados grande
+ 
+
+00:26:22,570 --> 00:26:25,140
+aqui para ter uma base de dados grande
+suficiente a gente analisou todas as
+
+00:26:25,140 --> 00:26:25,150
+suficiente a gente analisou todas as
+ 
+
+00:26:25,150 --> 00:26:27,570
+suficiente a gente analisou todas as
+nossas informações disponíveis desde o
+
+00:26:27,570 --> 00:26:27,580
+nossas informações disponíveis desde o
+ 
+
+00:26:27,580 --> 00:26:31,020
+nossas informações disponíveis desde o
+início 2003 até o final de 2020 o único
+
+00:26:31,020 --> 00:26:31,030
+início 2003 até o final de 2020 o único
+ 
+
+00:26:31,030 --> 00:26:32,580
+início 2003 até o final de 2020 o único
+trimestre no momento que eu gravar esse
+
+00:26:32,580 --> 00:26:32,590
+trimestre no momento que eu gravar esse
+ 
+
+00:26:32,590 --> 00:26:34,710
+trimestre no momento que eu gravar esse
+vídeo disponível para eu testar isso
+
+00:26:34,710 --> 00:26:34,720
+vídeo disponível para eu testar isso
+ 
+
+00:26:34,720 --> 00:26:37,140
+vídeo disponível para eu testar isso
+daqui foi o primeiro trimestre 2021
+
+00:26:37,140 --> 00:26:37,150
+daqui foi o primeiro trimestre 2021
+ 
+
+00:26:37,150 --> 00:26:39,780
+daqui foi o primeiro trimestre 2021
+Então se a gente tivesse no início de
+
+00:26:39,780 --> 00:26:39,790
+Então se a gente tivesse no início de
+ 
+
+00:26:39,790 --> 00:26:42,780
+Então se a gente tivesse no início de
+2021 comprado uma carteira de ações com
+
+00:26:42,780 --> 00:26:42,790
+2021 comprado uma carteira de ações com
+ 
+
+00:26:42,790 --> 00:26:44,490
+2021 comprado uma carteira de ações com
+base na recomendação do nosso modelo
+
+00:26:44,490 --> 00:26:44,500
+base na recomendação do nosso modelo
+ 
+
+00:26:44,500 --> 00:26:46,200
+base na recomendação do nosso modelo
+inteligência artificial qual seria o
+
+00:26:46,200 --> 00:26:46,210
+inteligência artificial qual seria o
+ 
+
+00:26:46,210 --> 00:26:47,520
+inteligência artificial qual seria o
+resultado dela no final daquele
+
+00:26:47,520 --> 00:26:47,530
+resultado dela no final daquele
+ 
+
+00:26:47,530 --> 00:26:51,090
+resultado dela no final daquele
+trimestre o resultado seria 10 por cento
+
+00:26:51,090 --> 00:26:51,100
+trimestre o resultado seria 10 por cento
+ 
+
+00:26:51,100 --> 00:26:53,070
+trimestre o resultado seria 10 por cento
+acima do Ibovespa Então esse foi o
+
+00:26:53,070 --> 00:26:53,080
+acima do Ibovespa Então esse foi o
+ 
+
+00:26:53,080 --> 00:26:54,600
+acima do Ibovespa Então esse foi o
+resultado que a gente voltou eu estado
+
+00:26:54,600 --> 00:26:54,610
+resultado que a gente voltou eu estado
+ 
+
+00:26:54,610 --> 00:26:56,820
+resultado que a gente voltou eu estado
+definitivo cara não necessariamente
+
+00:26:56,820 --> 00:26:56,830
+definitivo cara não necessariamente
+ 
+
+00:26:56,830 --> 00:26:58,770
+definitivo cara não necessariamente
+porque não necessariamente que pode ser
+
+00:26:58,770 --> 00:26:58,780
+porque não necessariamente que pode ser
+ 
+
+00:26:58,780 --> 00:27:00,240
+porque não necessariamente que pode ser
+qualquer estilo daqui a pouco para o
+
+00:27:00,240 --> 00:27:00,250
+qualquer estilo daqui a pouco para o
+ 
+
+00:27:00,250 --> 00:27:01,660
+qualquer estilo daqui a pouco para o
+próximo trimestre o que eu
+
+00:27:01,660 --> 00:27:01,670
+próximo trimestre o que eu
+ 
+
+00:27:01,670 --> 00:27:03,550
+próximo trimestre o que eu
+o inteiro só seguindo as recomendações
+
+00:27:03,550 --> 00:27:03,560
+o inteiro só seguindo as recomendações
+ 
+
+00:27:03,560 --> 00:27:06,610
+o inteiro só seguindo as recomendações
+dessa nossa carteira daqui e descubra
+
+00:27:06,610 --> 00:27:06,620
+dessa nossa carteira daqui e descubra
+ 
+
+00:27:06,620 --> 00:27:08,380
+dessa nossa carteira daqui e descubra
+aqui no primeiro trimestre e cresceu 10
+
+00:27:08,380 --> 00:27:08,390
+aqui no primeiro trimestre e cresceu 10
+ 
+
+00:27:08,390 --> 00:27:09,850
+aqui no primeiro trimestre e cresceu 10
+por cento mas aí no treino seguinte ele
+
+00:27:09,850 --> 00:27:09,860
+por cento mas aí no treino seguinte ele
+ 
+
+00:27:09,860 --> 00:27:11,890
+por cento mas aí no treino seguinte ele
+caiu Vinte por cento eu me ferrei então
+
+00:27:11,890 --> 00:27:11,900
+caiu Vinte por cento eu me ferrei então
+ 
+
+00:27:11,900 --> 00:27:14,620
+caiu Vinte por cento eu me ferrei então
+pode ser que no longo prazo sinal de
+
+00:27:14,620 --> 00:27:14,630
+pode ser que no longo prazo sinal de
+ 
+
+00:27:14,630 --> 00:27:16,420
+pode ser que no longo prazo sinal de
+certo mas pelo menos por curto prazo a
+
+00:27:16,420 --> 00:27:16,430
+certo mas pelo menos por curto prazo a
+ 
+
+00:27:16,430 --> 00:27:18,340
+certo mas pelo menos por curto prazo a
+gente sabe que isso daqui já minimamente
+
+00:27:18,340 --> 00:27:18,350
+gente sabe que isso daqui já minimamente
+ 
+
+00:27:18,350 --> 00:27:20,200
+gente sabe que isso daqui já minimamente
+funcionou agora é uma questão de tempo a
+
+00:27:20,200 --> 00:27:20,210
+funcionou agora é uma questão de tempo a
+ 
+
+00:27:20,210 --> 00:27:21,970
+funcionou agora é uma questão de tempo a
+gente esperar para ver se o nosso modelo
+
+00:27:21,970 --> 00:27:21,980
+gente esperar para ver se o nosso modelo
+ 
+
+00:27:21,980 --> 00:27:25,060
+gente esperar para ver se o nosso modelo
+é robusto é bom o suficiente para com o
+
+00:27:25,060 --> 00:27:25,070
+é robusto é bom o suficiente para com o
+ 
+
+00:27:25,070 --> 00:27:26,950
+é robusto é bom o suficiente para com o
+passar do tempo a gente conseguir provar
+
+00:27:26,950 --> 00:27:26,960
+passar do tempo a gente conseguir provar
+ 
+
+00:27:26,960 --> 00:27:28,510
+passar do tempo a gente conseguir provar
+se esse modelo o modelo que vai trazer
+
+00:27:28,510 --> 00:27:28,520
+se esse modelo o modelo que vai trazer
+ 
+
+00:27:28,520 --> 00:27:30,690
+se esse modelo o modelo que vai trazer
+dinheiro para gente você é o modelo veio
+
+00:27:30,690 --> 00:27:30,700
+dinheiro para gente você é o modelo veio
+ 
+
+00:27:30,700 --> 00:27:33,280
+dinheiro para gente você é o modelo veio
+deixar o dinheiro voando ali e perdendo
+
+00:27:33,280 --> 00:27:33,290
+deixar o dinheiro voando ali e perdendo
+ 
+
+00:27:33,290 --> 00:27:35,920
+deixar o dinheiro voando ali e perdendo
+dinheiro então esses 11 Passos com vídeo
+
+00:27:35,920 --> 00:27:35,930
+dinheiro então esses 11 Passos com vídeo
+ 
+
+00:27:35,930 --> 00:27:37,570
+dinheiro então esses 11 Passos com vídeo
+longo eu te explicando tudo que a gente
+
+00:27:37,570 --> 00:27:37,580
+longo eu te explicando tudo que a gente
+ 
+
+00:27:37,580 --> 00:27:38,950
+longo eu te explicando tudo que a gente
+vai fazer mas eu queria que você
+
+00:27:38,950 --> 00:27:38,960
+vai fazer mas eu queria que você
+ 
+
+00:27:38,960 --> 00:27:40,630
+vai fazer mas eu queria que você
+realmente entendesse cada uma das etapas
+
+00:27:40,630 --> 00:27:40,640
+realmente entendesse cada uma das etapas
+ 
+
+00:27:40,640 --> 00:27:42,670
+realmente entendesse cada uma das etapas
+porque agora que a gente foi partir para
+
+00:27:42,670 --> 00:27:42,680
+porque agora que a gente foi partir para
+ 
+
+00:27:42,680 --> 00:27:44,680
+porque agora que a gente foi partir para
+o código eu só vou relembrar eu vou
+
+00:27:44,680 --> 00:27:44,690
+o código eu só vou relembrar eu vou
+ 
+
+00:27:44,690 --> 00:27:46,030
+o código eu só vou relembrar eu vou
+tentar fazer referência a esse vídeo
+
+00:27:46,030 --> 00:27:46,040
+tentar fazer referência a esse vídeo
+ 
+
+00:27:46,040 --> 00:27:47,650
+tentar fazer referência a esse vídeo
+aqui porque nesse vídeo tentei detalhar
+
+00:27:47,650 --> 00:27:47,660
+aqui porque nesse vídeo tentei detalhar
+ 
+
+00:27:47,660 --> 00:27:49,870
+aqui porque nesse vídeo tentei detalhar
+o máximo possível cada uma das etapas
+
+00:27:49,870 --> 00:27:49,880
+o máximo possível cada uma das etapas
+ 
+
+00:27:49,880 --> 00:27:51,970
+o máximo possível cada uma das etapas
+para gente tomar a decisão de comprar ou
+
+00:27:51,970 --> 00:27:51,980
+para gente tomar a decisão de comprar ou
+ 
+
+00:27:51,980 --> 00:27:55,060
+para gente tomar a decisão de comprar ou
+não comprar uma ação e caro isso daqui é
+
+00:27:55,060 --> 00:27:55,070
+não comprar uma ação e caro isso daqui é
+ 
+
+00:27:55,070 --> 00:27:57,160
+não comprar uma ação e caro isso daqui é
+um baita projeto eu me amarrei encontro
+
+00:27:57,160 --> 00:27:57,170
+um baita projeto eu me amarrei encontro
+ 
+
+00:27:57,170 --> 00:27:58,360
+um baita projeto eu me amarrei encontro
+esse projeto todos tive que aprender
+
+00:27:58,360 --> 00:27:58,370
+esse projeto todos tive que aprender
+ 
+
+00:27:58,370 --> 00:28:00,400
+esse projeto todos tive que aprender
+muita coisa para construir esse projeto
+
+00:28:00,400 --> 00:28:00,410
+muita coisa para construir esse projeto
+ 
+
+00:28:00,410 --> 00:28:01,670
+muita coisa para construir esse projeto
+aqui e eu espero
+
+00:28:01,670 --> 00:28:01,680
+aqui e eu espero
+ 
+
+00:28:01,680 --> 00:28:03,800
+aqui e eu espero
+eu consegui ensinar tudo para vocês a
+
+00:28:03,800 --> 00:28:03,810
+eu consegui ensinar tudo para vocês a
+ 
+
+00:28:03,810 --> 00:28:05,390
+eu consegui ensinar tudo para vocês a
+gente vai passar a linha linha de código
+
+00:28:05,390 --> 00:28:05,400
+gente vai passar a linha linha de código
+ 
+
+00:28:05,400 --> 00:28:08,060
+gente vai passar a linha linha de código
+a partir da aula 2 eu já vou começar a
+
+00:28:08,060 --> 00:28:08,070
+a partir da aula 2 eu já vou começar a
+ 
+
+00:28:08,070 --> 00:28:09,800
+a partir da aula 2 eu já vou começar a
+construir código com vocês se eu ver que
+
+00:28:09,800 --> 00:28:09,810
+construir código com vocês se eu ver que
+ 
+
+00:28:09,810 --> 00:28:11,570
+construir código com vocês se eu ver que
+vai ser um código relativamente grande
+
+00:28:11,570 --> 00:28:11,580
+vai ser um código relativamente grande
+ 
+
+00:28:11,580 --> 00:28:13,700
+vai ser um código relativamente grande
+mas ao mesmo tempo em que a gente aplica
+
+00:28:13,700 --> 00:28:13,710
+mas ao mesmo tempo em que a gente aplica
+ 
+
+00:28:13,710 --> 00:28:15,740
+mas ao mesmo tempo em que a gente aplica
+muitos conceito de ciência de dados O
+
+00:28:15,740 --> 00:28:15,750
+muitos conceito de ciência de dados O
+ 
+
+00:28:15,750 --> 00:28:17,150
+muitos conceito de ciência de dados O
+que é o mais importante é que por nosso
+
+00:28:17,150 --> 00:28:17,160
+que é o mais importante é que por nosso
+ 
+
+00:28:17,160 --> 00:28:19,580
+que é o mais importante é que por nosso
+objetivo e também em que a gente resolve
+
+00:28:19,580 --> 00:28:19,590
+objetivo e também em que a gente resolve
+ 
+
+00:28:19,590 --> 00:28:21,530
+objetivo e também em que a gente resolve
+uma série de problemas e constrói um
+
+00:28:21,530 --> 00:28:21,540
+uma série de problemas e constrói um
+ 
+
+00:28:21,540 --> 00:28:23,960
+uma série de problemas e constrói um
+projeto completaço para gente chegar
+
+00:28:23,960 --> 00:28:23,970
+projeto completaço para gente chegar
+ 
+
+00:28:23,970 --> 00:28:25,880
+projeto completaço para gente chegar
+nesse nosso estado final aqui de um
+
+00:28:25,880 --> 00:28:25,890
+nesse nosso estado final aqui de um
+ 
+
+00:28:25,890 --> 00:28:28,010
+nesse nosso estado final aqui de um
+modelo de previsão de ação Quem sabe a
+
+00:28:28,010 --> 00:28:28,020
+modelo de previsão de ação Quem sabe a
+ 
+
+00:28:28,020 --> 00:28:29,240
+modelo de previsão de ação Quem sabe a
+gente não chegou no modelo realmente
+
+00:28:29,240 --> 00:28:29,250
+gente não chegou no modelo realmente
+ 
+
+00:28:29,250 --> 00:28:31,760
+gente não chegou no modelo realmente
+muito bom só o tempo vai dizer isso pra
+
+00:28:31,760 --> 00:28:31,770
+muito bom só o tempo vai dizer isso pra
+ 
+
+00:28:31,770 --> 00:28:34,190
+muito bom só o tempo vai dizer isso pra
+gente beleza bom te vejo então na
+
+00:28:34,190 --> 00:28:34,200
+gente beleza bom te vejo então na
+ 
+
+00:28:34,200 --> 00:28:35,960
+gente beleza bom te vejo então na
+próxima aula se escreve aqui embaixo
+
+00:28:35,960 --> 00:28:35,970
+próxima aula se escreve aqui embaixo
+ 
+
+00:28:35,970 --> 00:28:38,450
+próxima aula se escreve aqui embaixo
+para você participar esse avisar das
+
+00:28:38,450 --> 00:28:38,460
+para você participar esse avisar das
+ 
+
+00:28:38,460 --> 00:28:42,110
+para você participar esse avisar das
+próximas aulas um grande abraço e a
+

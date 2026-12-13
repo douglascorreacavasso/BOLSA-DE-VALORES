@@ -1,0 +1,3575 @@
+{
+ "consultas": [
+  {
+   "alvo": "trading agents multi-agent LLM stock trading",
+   "seg": 57.5,
+   "resumo": {
+    "segundos": 56.12,
+    "paginas_lidas": 4,
+    "achados_por_tipo": {
+     "texto": 2,
+     "imagem": 2,
+     "programa": 8
+    },
+    "duplicadas_juntadas": 0,
+    "parou_por": "rodadas acabaram",
+    "por_fonte": {
+     "wikipedia_pt": {
+      "decisao": "lido",
+      "bytes": 883,
+      "segundos": 0.323,
+      "detalhe": "",
+      "candidatos": 2
+     },
+     "internet_archive_texto": {
+      "decisao": "lido",
+      "bytes": 805,
+      "segundos": 2.897,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "github": {
+      "decisao": "lido",
+      "bytes": 46622,
+      "segundos": 2.108,
+      "detalhe": "",
+      "candidatos": 8
+     },
+     "commons": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "openverse": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "internet_archive_video": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "commons_video": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "crossref": {
+      "decisao": "lido",
+      "bytes": 32724,
+      "segundos": 2.823,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "openalex": {
+      "decisao": "lido",
+      "bytes": 169477,
+      "segundos": 3.408,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "hacker_news": {
+      "decisao": "lido",
+      "bytes": 44782,
+      "segundos": 2.432,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "stackoverflow": {
+      "decisao": "lido",
+      "bytes": 67,
+      "segundos": 2.32,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "gdelt_noticias": {
+      "decisao": "limite_de_taxa",
+      "bytes": 0,
+      "segundos": 21.098,
+      "detalhe": "o site pediu calma (Retry-After: ?); espero e não insisto"
+     },
+     "npm": {
+      "decisao": "lido",
+      "bytes": 10801,
+      "segundos": 2.092,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "gitlab": {
+      "decisao": "lido",
+      "bytes": 2,
+      "segundos": 3.105,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "huggingface": {
+      "decisao": "lido",
+      "bytes": 2,
+      "segundos": 2.194,
+      "detalhe": "",
+      "candidatos": 0
+     }
+    }
+   },
+   "achados": [
+    {
+     "tipo": "texto",
+     "url": "https://doi.org/10.48550/arxiv.2412.20138",
+     "titulo": "[2412.20138] TradingAgents: Multi-Agents LLM Financial Trading Framework",
+     "trecho": "Title:TradingAgents: Multi-Agents LLM Financial Trading Framework",
+     "fontes": [
+      "openalex",
+      "https://doi.org/10.48550/arxiv.2412.20138"
+     ],
+     "licenca": "ver página",
+     "relevancia": 1.0,
+     "foco": "titulo",
+     "acesso": "2026-12-06 16:40:28",
+     "sha256": "775d6129b8322930bdea6ae8deeb9baa18ee1720d48d2b9d62abf02215b08ecc",
+     "rodada": 1,
+     "classe": "web",
+     "rota": "direta",
+     "dominio": "doi.org",
+     "descricao_site": "Abstract page for arXiv paper 2412.20138: TradingAgents: Multi-Agents LLM Financial Trading Framework",
+     "miniatura": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+     "origem": "openalex"
+    },
+    {
+     "tipo": "texto",
+     "url": "https://github.com/lucemia/trading-agents-plugin",
+     "titulo": "GitHub - lucemia/trading-agents-plugin: Multi-agent trading analysis as a Claude Code slash command — no external LLM API cost · GitHub",
+     "trecho": "Multi-agent trading analysis as a Claude Code plugin — powered entirely by your Claude subscription, no external LLM API cost.",
+     "fontes": [
+      "https://github.com/lucemia/trading-agents-plugin"
+     ],
+     "licenca": "ver página",
+     "relevancia": 0.86,
+     "foco": "titulo",
+     "acesso": "2026-12-06 16:40:30",
+     "sha256": "2a93991c6092954dcf649efce3687ae793d88d57b18903fb5c968d91740fed20",
+     "rodada": 1,
+     "classe": "web",
+     "rota": "direta",
+     "dominio": "github.com",
+     "descricao_site": "Multi-agent trading analysis as a Claude Code slash command — no external LLM API cost - lucemia/trading-agents-plugin",
+     "miniatura": "https://opengraph.githubassets.com/562267ed4e1a0657e4d97343be9fe244d4e18c749aaef2fed1800f5aa045a671/lucemia/trading-agents-plugin",
+     "origem": "hacker_news"
+    },
+    {
+     "tipo": "imagem",
+     "url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+     "titulo": "[2412.20138] TradingAgents: Multi-Agents LLM Financial Trading Framework",
+     "trecho": "",
+     "fontes": [
+      "https://doi.org/10.48550/arxiv.2412.20138"
+     ],
+     "licenca": "desconhecida",
+     "pagina": "https://doi.org/10.48550/arxiv.2412.20138",
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:40:30",
+     "baixado": false,
+     "dominio": "arxiv.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "imagem",
+     "url": "https://opengraph.githubassets.com/562267ed4e1a0657e4d97343be9fe244d4e18c749aaef2fed1800f5aa045a671/lucemia/trading-agents-plugin",
+     "titulo": "GitHub - lucemia/trading-agents-plugin: Multi-agent trading analysis as a Claude Code slash command — no external LLM API cost · GitHub",
+     "trecho": "",
+     "fontes": [
+      "https://github.com/lucemia/trading-agents-plugin"
+     ],
+     "licenca": "desconhecida",
+     "pagina": "https://github.com/lucemia/trading-agents-plugin",
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:40:32",
+     "baixado": false,
+     "dominio": "opengraph.githubassets.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/TradingGoose/TradingGoose.github.io",
+     "titulo": "TradingGoose/TradingGoose.github.io",
+     "trecho": "A Multi-Agents LLM Financial Trading Framework for both individual stock analysis & portfolio management",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "AGPL-3.0",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:39:41",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/r2m-ai/trading-bot",
+     "titulo": "r2m-ai/trading-bot",
+     "trecho": "Multi-agent macro trading bot: multi-factor stock scoring, momentum portfolio construction, backtesting vs SPY/Nasdaq, and live Alpaca execution.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "NOASSERTION",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:39:41",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/harrypapadakis/StockSim",
+     "titulo": "harrypapadakis/StockSim",
+     "trecho": "💹 StockSim: Multi-Agent LLM Financial Market Simulator — A realistic trading simulation platform for evaluating large language models in dynamic financial environments.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "sem licença declarada",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:39:41",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/QuantiaAI/helm-agents",
+     "titulo": "QuantiaAI/helm-agents",
+     "trecho": "多智能体 LLM 股票/加密交易决策台 —— 13 位 AI 分析师研究、辩论、风控压测,收敛出可追溯、可实时观看的交易决策。 | Multi-agent LLM trading desk: 13 AI analysts research, debate & stress-test risk to converge on one traceable, streamed stock/crypto trade decision. Not financial advice.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "Apache-2.0",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:39:41",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/r2m-ai/alpha-agent",
+     "titulo": "r2m-ai/alpha-agent",
+     "trecho": "An AI-driven multi-agent trading platform for options trading and stock trends analysis. This project leverages advanced machine learning, real-time market data, and a modular multi-agent framework.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "sem licença declarada",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:39:41",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/saketnayak/trading-command-center",
+     "titulo": "saketnayak/trading-command-center",
+     "trecho": "Self-hosted web UI for AI-powered stock & crypto research — multi-agent LLM analysis, live streaming, portfolio tracker, watchlist scheduling, and outcome tracking.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "MIT",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:39:41",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/1carlito/LLM-Stock-Manager",
+     "titulo": "1carlito/LLM-Stock-Manager",
+     "trecho": "Multi-agent trading backtest framework (Rigid): Sentiment, Fundamental, and Valuation agents feed a Reasoning Agent that makes trading decisions; a Portfolio Manager handles allocation. Uses manually curated news data and historical prices to evaluate LLM performance in financial analysis.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "sem licença declarada",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:39:41",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://www.npmjs.com/package/amm-strategy-backtester",
+     "titulo": "amm-strategy-backtester",
+     "trecho": "Write and backtest trading strategies against a multi-agent AMM token market with liquidity and vesting.",
+     "fontes": [
+      "npm"
+     ],
+     "licenca": "ver pacote",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:40:15",
+     "baixado": false,
+     "dominio": "www.npmjs.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    }
+   ]
+  },
+  {
+   "alvo": "FinGPT financial large language model",
+   "seg": 53.9,
+   "resumo": {
+    "segundos": 52.48,
+    "paginas_lidas": 0,
+    "achados_por_tipo": {
+     "referencia": 1,
+     "programa": 8
+    },
+    "duplicadas_juntadas": 1,
+    "parou_por": "a rodada não trouxe nada novo",
+    "por_fonte": {
+     "wikipedia_pt": {
+      "decisao": "lido",
+      "bytes": 200,
+      "segundos": 0.359,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "internet_archive_texto": {
+      "decisao": "lido",
+      "bytes": 724,
+      "segundos": 2.859,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "github": {
+      "decisao": "lido",
+      "bytes": 49633,
+      "segundos": 2.116,
+      "detalhe": "",
+      "candidatos": 8
+     },
+     "commons": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "openverse": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "internet_archive_video": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "commons_video": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "crossref": {
+      "decisao": "lido",
+      "bytes": 31116,
+      "segundos": 2.848,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "openalex": {
+      "decisao": "lido",
+      "bytes": 139746,
+      "segundos": 3.172,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "hacker_news": {
+      "decisao": "lido",
+      "bytes": 5522,
+      "segundos": 2.364,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "stackoverflow": {
+      "decisao": "lido",
+      "bytes": 67,
+      "segundos": 2.307,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "gdelt_noticias": {
+      "decisao": "lido",
+      "bytes": 2,
+      "segundos": 26.953,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "npm": {
+      "decisao": "lido",
+      "bytes": 8352,
+      "segundos": 2.083,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "gitlab": {
+      "decisao": "lido",
+      "bytes": 2,
+      "segundos": 2.63,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "huggingface": {
+      "decisao": "lido",
+      "bytes": 2,
+      "segundos": 2.19,
+      "detalhe": "",
+      "candidatos": 0
+     }
+    }
+   },
+   "achados": [
+    {
+     "tipo": "referencia",
+     "url": "https://doi.org/10.2139/ssrn.4489826",
+     "titulo": "FinGPT: Open-Source Financial Large Language Models",
+     "trecho": "SSRN Electronic Journal",
+     "fontes": [
+      "openalex"
+     ],
+     "licenca": "metadados CC0 (OpenAlex)",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:40:44",
+     "baixado": false,
+     "dominio": "doi.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/AI4Finance-Foundation/FinGPT",
+     "titulo": "AI4Finance-Foundation/FinGPT",
+     "trecho": "FinGPT: Open-Source Financial Large Language Models!  Revolutionize 🔥    We release the trained model on HuggingFace.",
+     "fontes": [
+      "github",
+      "hacker_news"
+     ],
+     "licenca": "MIT",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:40:38",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/AI4Finance-Foundation/FinRobot",
+     "titulo": "AI4Finance-Foundation/FinRobot",
+     "trecho": "FinRobot: An Open-Source AI Agent Platform for Financial Applications using Large Language Models",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "Apache-2.0",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:40:38",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/joeljohn159/FinGPT",
+     "titulo": "joeljohn159/FinGPT",
+     "trecho": "FinOracle is a domain-specific large language model (LLM) fine-tuned for the financial industry. Built on GPT-2, this project uses Supervised Fine-Tuning (SFT) and Reinforcement Learning with Human Feedback (RLHF) to deliver accurate and actionable insights from financial data.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "sem licença declarada",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:40:38",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/MahithaGS/Metrics-Evaluation-Framework-for-Financial-Large-Language-Model",
+     "titulo": "MahithaGS/Metrics-Evaluation-Framework-for-Financial-Large-Language-Model",
+     "trecho": "Developed an India-specific financial benchmark to assess LLMs (FinBERT, FinGPT, BloombergGPT, ChatGPT) using FLAME-Cer and FLAME-Sce frameworks..",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "sem licença declarada",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:40:38",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/FEISTYVIP/FinGPT-Open-Source-Financial-Large-Language-Models-Revolutionize-We-release-the-trained-model-on",
+     "titulo": "FEISTYVIP/FinGPT-Open-Source-Financial-Large-Language-Models-Revolutionize-We-release-the-trained-model-on",
+     "trecho": "FinGPT: Open-Source Financial Large Language Models! Revolutionize 🔥 We release the trained model on HuggingFace",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "MIT",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:40:38",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/Ludwig-H-PW/FinRobot",
+     "titulo": "Ludwig-H-PW/FinRobot",
+     "trecho": "🤖 Analyze financial data effortlessly with FinRobot, an open-source AI agent platform powered by large language models for insightful decision-making.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "Apache-2.0",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:40:38",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/AK47BK/FinGPT",
+     "titulo": "AK47BK/FinGPT",
+     "trecho": "FinGPT: Open-Source Financial Large Language Models!  Revolutionize 🔥    We release the trained model on HuggingFace.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "MIT",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:40:38",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/Army161/FinGPT",
+     "titulo": "Army161/FinGPT",
+     "trecho": "FinGPT: Open-Source Financial Large Language Models!  Revolutionize 🔥    We release the trained model on HuggingFace.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "MIT",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:40:38",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    }
+   ]
+  },
+  {
+   "alvo": "B3 brasil cotações API ações",
+   "seg": 64.4,
+   "resumo": {
+    "segundos": 63.13,
+    "paginas_lidas": 9,
+    "achados_por_tipo": {
+     "texto": 5,
+     "imagem": 4
+    },
+    "duplicadas_juntadas": 5,
+    "parou_por": "teto de tempo",
+    "por_fonte": {
+     "wikipedia_pt": {
+      "decisao": "lido",
+      "bytes": 3105,
+      "segundos": 0.348,
+      "detalhe": "",
+      "candidatos": 8
+     },
+     "internet_archive_texto": {
+      "decisao": "lido",
+      "bytes": 858,
+      "segundos": 2.962,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "github": {
+      "decisao": "lido",
+      "bytes": 55,
+      "segundos": 2.099,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "commons": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "openverse": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "internet_archive_video": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "commons_video": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "crossref": {
+      "decisao": "lido",
+      "bytes": 31210,
+      "segundos": 2.86,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "openalex": {
+      "decisao": "lido",
+      "bytes": 120274,
+      "segundos": 3.169,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "hacker_news": {
+      "decisao": "lido",
+      "bytes": 467,
+      "segundos": 2.489,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "stackoverflow": {
+      "decisao": "lido",
+      "bytes": 67,
+      "segundos": 2.355,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "gdelt_noticias": {
+      "decisao": "limite_de_taxa",
+      "bytes": 0,
+      "segundos": 17.151,
+      "detalhe": "o site pediu calma (Retry-After: ?); espero e não insisto"
+     },
+     "npm": {
+      "decisao": "lido",
+      "bytes": 9168,
+      "segundos": 2.892,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "gitlab": {
+      "decisao": "lido",
+      "bytes": 2,
+      "segundos": 2.558,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "huggingface": {
+      "decisao": "lido",
+      "bytes": 2,
+      "segundos": 2.189,
+      "detalhe": "",
+      "candidatos": 0
+     }
+    }
+   },
+   "achados": [
+    {
+     "tipo": "texto",
+     "url": "https://doi.org/10.4025/enfoque.v33i3.23054",
+     "titulo": "O efeito dos fundos de private equity nas cotações das ações de empresas com abertura de capital no Brasil entre 2004 a 2007\n\t\t\t\t\t\t\t| Enfoque: Reflexão Contábil",
+     "trecho": "O efeito dos fundos de private equity nas cotações das ações de empresas com abertura de capital no Brasil entre 2004 a 2007",
+     "fontes": [
+      "crossref",
+      "https://doi.org/10.4025/enfoque.v33i3.23054"
+     ],
+     "licenca": "ver página",
+     "relevancia": 0.6,
+     "foco": "titulo",
+     "acesso": "2026-12-06 16:42:25",
+     "sha256": "311922a8bf70807a26960092b1f37de55eefca64282f3f2bfc7946f2223e49ae",
+     "rodada": 1,
+     "classe": "web",
+     "rota": "direta",
+     "dominio": "doi.org",
+     "descricao_site": "",
+     "miniatura": null,
+     "origem": "crossref"
+    },
+    {
+     "tipo": "texto",
+     "url": "https://pt.wikipedia.org/wiki/JBS",
+     "titulo": "JBS – Wikipédia, a enciclopédia livre",
+     "trecho": "JBS (B3: JBSS32 )[5] é uma empresa brasileira do setor de alimentos fundada em 1953 em Goiás. Seus negócios são divididos em três unidades fora do Brasil, por meio da JBS Foods International: a JBS USA, JBS Australia e JBS Canada. A empresa mantém operações atualmente em mais de 20 países, com vendas e produtos em mais de 180 países, em todos os 5 continentes.[6]",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/JBS"
+     ],
+     "licenca": "ver página",
+     "relevancia": 0.8,
+     "foco": "mencao",
+     "acesso": "2026-12-06 16:42:08",
+     "sha256": "fd57e7cca71752c243215bc0d0a27a0380fcac4724bd4248de63771d75277f9b",
+     "rodada": 1,
+     "classe": "web",
+     "rota": "direta",
+     "dominio": "pt.wikipedia.org",
+     "descricao_site": "",
+     "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Logotipo_da_JBS_%282023%29.svg/1280px-Logotipo_da_JBS_%282023%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+     "origem": "wikipedia_pt"
+    },
+    {
+     "tipo": "texto",
+     "url": "https://pt.wikipedia.org/wiki/Meta_Platforms",
+     "titulo": "Meta Platforms – Wikipédia, a enciclopédia livre",
+     "trecho": "Em julho, a Meta apresentou o Muse Spark 1.1 e abriu uma versão pública de teste para desenvolvedores por meio da Meta Model API, ampliando o acesso a seu modelo multimodal de IA para o desenvolvimento de programas. Em agosto,[41] firmou uma parceria com a federação de sindicatos da construção North America's Building Trades Unions (NABTU) para apoiar a construção e manutenção de centros de dados ",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/Meta_Platforms"
+     ],
+     "licenca": "ver página",
+     "relevancia": 0.8,
+     "foco": "mencao",
+     "acesso": "2026-12-06 16:42:13",
+     "sha256": "8f3d71e242813dbc08ff6ac1077dd5c4a490b1b5962c615c329a964409214442",
+     "rodada": 1,
+     "classe": "web",
+     "rota": "direta",
+     "dominio": "pt.wikipedia.org",
+     "descricao_site": "",
+     "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Meta_HQ_2023.png/1280px-Meta_HQ_2023.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+     "origem": "wikipedia_pt"
+    },
+    {
+     "tipo": "texto",
+     "url": "https://pt.wikipedia.org/wiki/PRIO",
+     "titulo": "PRIO – Wikipédia, a enciclopédia livre",
+     "trecho": "Em 2010, abriu capital na antiga Bovespa (atual B3) e, em janeiro de 2015, mudou o seu nome para PetroRio. Em junho do mesmo ano, as ações ordinárias da empresa começaram a ser negociadas na Bovespa, sob o nome de pregão PetroRio e código de negociação PRIO3.[6][7] Cerca de 80% dos colaboradores são acionistas da Companhia, que incentiva a aquisição de ações por parte dos funcionários por meio de ",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/PRIO"
+     ],
+     "licenca": "ver página",
+     "relevancia": 0.8,
+     "foco": "mencao",
+     "acesso": "2026-12-06 16:42:15",
+     "sha256": "70c6406f71176f1a58c0728842adb32350f43bb732a6b3b8e47b9b4a3296750b",
+     "rodada": 1,
+     "classe": "web",
+     "rota": "direta",
+     "dominio": "pt.wikipedia.org",
+     "descricao_site": "",
+     "miniatura": null,
+     "origem": "wikipedia_pt"
+    },
+    {
+     "tipo": "texto",
+     "url": "https://pt.wikipedia.org/wiki/BTG_Pactual",
+     "titulo": "BTG Pactual – Wikipédia, a enciclopédia livre",
+     "trecho": "Em abril de 2012, BTG Pactual se tornou uma empresa listada na bolsa, captando R$ 3,656 bilhões junto aos investidores da B3 numa oferta primária incluindo ações de duas entidades diferentes: o Banco BTG Pactual S.A, que controla as operações de investment banking, e o BTG Pactual Participations, uma empresa offshore para investimentos líquidos e ilíquidos criados para fins de planejamento tributá",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/BTG_Pactual"
+     ],
+     "licenca": "ver página",
+     "relevancia": 0.6,
+     "foco": "mencao",
+     "acesso": "2026-12-06 16:42:17",
+     "sha256": "0feb8bec567bb16ae682debee17bac6eb149c317ef7c36f760c236b9f61ccd54",
+     "rodada": 1,
+     "classe": "web",
+     "rota": "direta",
+     "dominio": "pt.wikipedia.org",
+     "descricao_site": "",
+     "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Btg-logo-blue.svg/1280px-Btg-logo-blue.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+     "origem": "wikipedia_pt"
+    },
+    {
+     "tipo": "imagem",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Logotipo_da_JBS_%282023%29.svg/1280px-Logotipo_da_JBS_%282023%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+     "titulo": "JBS – Wikipédia, a enciclopédia livre",
+     "trecho": "",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/JBS"
+     ],
+     "licenca": "desconhecida",
+     "pagina": "https://pt.wikipedia.org/wiki/JBS",
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:42:10",
+     "baixado": false,
+     "dominio": "thumb.wikimedia.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "imagem",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/40px-Flag_of_Brazil.svg.png?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "titulo": "Brasil",
+     "trecho": "",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/JBS",
+      "https://pt.wikipedia.org/wiki/PRIO",
+      "https://pt.wikipedia.org/wiki/BTG_Pactual"
+     ],
+     "licenca": "desconhecida",
+     "pagina": "https://pt.wikipedia.org/wiki/JBS",
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:42:10",
+     "baixado": false,
+     "dominio": "thumb.wikimedia.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "imagem",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Meta_HQ_2023.png/1280px-Meta_HQ_2023.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+     "titulo": "Meta Platforms – Wikipédia, a enciclopédia livre",
+     "trecho": "",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/Meta_Platforms"
+     ],
+     "licenca": "desconhecida",
+     "pagina": "https://pt.wikipedia.org/wiki/Meta_Platforms",
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:42:15",
+     "baixado": false,
+     "dominio": "thumb.wikimedia.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "imagem",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Btg-logo-blue.svg/1280px-Btg-logo-blue.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+     "titulo": "BTG Pactual – Wikipédia, a enciclopédia livre",
+     "trecho": "",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/BTG_Pactual"
+     ],
+     "licenca": "desconhecida",
+     "pagina": "https://pt.wikipedia.org/wiki/BTG_Pactual",
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:42:19",
+     "baixado": false,
+     "dominio": "thumb.wikimedia.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    }
+   ]
+  },
+  {
+   "alvo": "backtesting python library trading",
+   "seg": 12.4,
+   "resumo": {
+    "segundos": 8.99,
+    "paginas_lidas": 0,
+    "achados_por_tipo": {
+     "programa": 15
+    },
+    "duplicadas_juntadas": 0,
+    "parou_por": "a rodada não trouxe nada novo",
+    "por_fonte": {
+     "wikipedia_pt": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "internet_archive_texto": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "github": {
+      "decisao": "lido",
+      "bytes": 44819,
+      "segundos": 2.16,
+      "detalhe": "",
+      "candidatos": 8
+     },
+     "commons": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "openverse": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "internet_archive_video": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "commons_video": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "crossref": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "openalex": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "hacker_news": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "stackoverflow": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "gdelt_noticias": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "npm": {
+      "decisao": "lido",
+      "bytes": 12079,
+      "segundos": 2.098,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "gitlab": {
+      "decisao": "lido",
+      "bytes": 7829,
+      "segundos": 2.512,
+      "detalhe": "",
+      "candidatos": 8
+     },
+     "huggingface": {
+      "decisao": "lido",
+      "bytes": 2,
+      "segundos": 2.216,
+      "detalhe": "",
+      "candidatos": 0
+     }
+    }
+   },
+   "achados": [
+    {
+     "tipo": "programa",
+     "url": "https://github.com/mementum/backtrader",
+     "titulo": "mementum/backtrader",
+     "trecho": "Python Backtesting library for trading strategies",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "GPL-3.0",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:42:34",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/cuemacro/finmarketpy",
+     "titulo": "cuemacro/finmarketpy",
+     "trecho": "Python library for backtesting trading strategies & analyzing financial markets (formerly pythalesians)",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "Apache-2.0",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:42:34",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/Chandlercjy/OnePy",
+     "titulo": "Chandlercjy/OnePy",
+     "trecho": "Python Backtesting library for OnePiece in trading.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "MIT",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:42:34",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/goldspanlabs/optopsy",
+     "titulo": "goldspanlabs/optopsy",
+     "trecho": "A nimble options research and backtesting library for Python",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "AGPL-3.0",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:42:34",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/edouardpoitras/NowTrade",
+     "titulo": "edouardpoitras/NowTrade",
+     "trecho": "Python library for backtesting technical/mechanical strategies in the stock and currency markets",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "MIT",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:42:34",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/manuwhs/Trapyng",
+     "titulo": "manuwhs/Trapyng",
+     "trecho": "Python library to implement advanced trading strategies using machine learning and perform backtesting.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "sem licença declarada",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:42:34",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/s-kust/python-backtesting-template",
+     "titulo": "s-kust/python-backtesting-template",
+     "trecho": "Trading strategy template that uses the Python backtesting library",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "sem licença declarada",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:42:34",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://gitlab.com/mesh18/backtrader",
+     "titulo": "dongfang zhao / backtrader",
+     "trecho": "Python Backtesting library for trading strategies",
+     "fontes": [
+      "gitlab"
+     ],
+     "licenca": "ver projeto",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:42:38",
+     "baixado": false,
+     "dominio": "gitlab.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://gitlab.com/zhulinhai/backtrader",
+     "titulo": "zhulinhai / backtraderQuant",
+     "trecho": "Python Backtesting library for trading strategies",
+     "fontes": [
+      "gitlab"
+     ],
+     "licenca": "ver projeto",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:42:38",
+     "baixado": false,
+     "dominio": "gitlab.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://gitlab.com/tailaijin1991/backtrader",
+     "titulo": "Tailai Jin / backtrader",
+     "trecho": "Python Backtesting library for trading strategies",
+     "fontes": [
+      "gitlab"
+     ],
+     "licenca": "ver projeto",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:42:38",
+     "baixado": false,
+     "dominio": "gitlab.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://gitlab.com/chaseli/backtrader",
+     "titulo": "chase / backtrader",
+     "trecho": "Python Backtesting library for trading strategies",
+     "fontes": [
+      "gitlab"
+     ],
+     "licenca": "ver projeto",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:42:38",
+     "baixado": false,
+     "dominio": "gitlab.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://gitlab.com/chrismao87/backtrader",
+     "titulo": "chrismao87 / backtrader",
+     "trecho": "Python Backtesting library for trading strategies",
+     "fontes": [
+      "gitlab"
+     ],
+     "licenca": "ver projeto",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:42:38",
+     "baixado": false,
+     "dominio": "gitlab.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://gitlab.com/chixuandream/backtrader",
+     "titulo": "Chi Xuan / backtrader",
+     "trecho": "Python Backtesting library for trading strategies",
+     "fontes": [
+      "gitlab"
+     ],
+     "licenca": "ver projeto",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:42:38",
+     "baixado": false,
+     "dominio": "gitlab.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://gitlab.com/ikulyatin/finmarketpy",
+     "titulo": "Ilya Kulyatin / finmarketpy",
+     "trecho": "Python library for backtesting trading strategies & analyzing financial markets (formerly pythalesians)",
+     "fontes": [
+      "gitlab"
+     ],
+     "licenca": "ver projeto",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:42:38",
+     "baixado": false,
+     "dominio": "gitlab.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://gitlab.com/ikulyatin/backtrader",
+     "titulo": "Ilya Kulyatin / backtrader",
+     "trecho": "Python Backtesting library for trading strategies",
+     "fontes": [
+      "gitlab"
+     ],
+     "licenca": "ver projeto",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:42:38",
+     "baixado": false,
+     "dominio": "gitlab.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    }
+   ]
+  },
+  {
+   "alvo": "sentiment analysis financial news model",
+   "seg": 60.1,
+   "resumo": {
+    "segundos": 57.52,
+    "paginas_lidas": 10,
+    "achados_por_tipo": {
+     "texto": 3,
+     "referencia": 1,
+     "imagem": 2,
+     "programa": 9
+    },
+    "duplicadas_juntadas": 0,
+    "parou_por": "teto de páginas",
+    "por_fonte": {
+     "wikipedia_pt": {
+      "decisao": "lido",
+      "bytes": 3250,
+      "segundos": 0.514,
+      "detalhe": "",
+      "candidatos": 8
+     },
+     "internet_archive_texto": {
+      "decisao": "lido",
+      "bytes": 2218,
+      "segundos": 2.879,
+      "detalhe": "",
+      "candidatos": 8
+     },
+     "github": {
+      "decisao": "lido",
+      "bytes": 55487,
+      "segundos": 2.127,
+      "detalhe": "",
+      "candidatos": 8
+     },
+     "commons": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "openverse": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "internet_archive_video": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "commons_video": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "crossref": {
+      "decisao": "lido",
+      "bytes": 74130,
+      "segundos": 3.032,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "openalex": {
+      "decisao": "lido",
+      "bytes": 131282,
+      "segundos": 3.082,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "hacker_news": {
+      "decisao": "lido",
+      "bytes": 40216,
+      "segundos": 2.408,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "stackoverflow": {
+      "decisao": "lido",
+      "bytes": 3868,
+      "segundos": 2.321,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "gdelt_noticias": {
+      "decisao": "limite_de_taxa",
+      "bytes": 0,
+      "segundos": 14.388,
+      "detalhe": "o site pediu calma (Retry-After: ?); espero e não insisto"
+     },
+     "npm": {
+      "decisao": "lido",
+      "bytes": 8947,
+      "segundos": 2.083,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "gitlab": {
+      "decisao": "lido",
+      "bytes": 1249,
+      "segundos": 2.506,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "huggingface": {
+      "decisao": "lido",
+      "bytes": 2,
+      "segundos": 2.192,
+      "detalhe": "",
+      "candidatos": 0
+     }
+    }
+   },
+   "achados": [
+    {
+     "tipo": "texto",
+     "url": "https://archive.org/details/10.11591eei.v14i2.8469",
+     "titulo": "The impact of BERT-infused deep learning models on sentiment analysis accuracy in financial news : Bulletin of Electrical Engineering and Informatics : Free Download, Borrow, and Streaming : Internet ",
+     "trecho": "The impact of BERT-infused deep learning models on sentiment analysis accuracy in financial news",
+     "fontes": [
+      "https://archive.org/details/10.11591eei.v14i2.8469"
+     ],
+     "licenca": "ver página",
+     "relevancia": 0.8,
+     "foco": "titulo",
+     "acesso": "2026-12-06 16:43:37",
+     "sha256": "850c5b0e15714def491af9c0cb20b99231fe391e46f5e5682e84d3a1f790f80c",
+     "rodada": 1,
+     "classe": "web",
+     "rota": "direta",
+     "dominio": "archive.org",
+     "descricao_site": "This study delves into the enhancement of sentiment analysis accuracy within the financial news domain through the integration of bidirectional encoder...",
+     "miniatura": "https://archive.org/services/img/10.11591eei.v14i2.8469/full/pct:300/0/default.jpg",
+     "origem": "internet_archive_texto"
+    },
+    {
+     "tipo": "texto",
+     "url": "https://pt.wikipedia.org/wiki/Hype",
+     "titulo": "Hype – Wikipédia, a enciclopédia livre",
+     "trecho": "1 2 3 4 5 6 7 8 9 10 Murugesan, A. (2016, October 2). LinkedIn. Retrieved August 28, 2018, from https://www.linkedin.com/pulse/critical-analysis-garners-hype-cycleanuthama-murugesan Remus, R., Quasthoff, U., & Heyer, G. (2010). SentiWS - a Publicly Available Germanlanguage Resource for Sentiment Analysis. Proceedings of the 7th International Language Ressources and Evaluation (LREC'10), (pp. 1168-",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/Hype"
+     ],
+     "licenca": "ver página",
+     "relevancia": 1.0,
+     "foco": "mencao",
+     "acesso": "2026-12-06 16:43:36",
+     "sha256": "fe4e130af7bf4f627f28591efde0e8eb5a8fff3977f454182d7f5e41a21a0d70",
+     "rodada": 1,
+     "classe": "web",
+     "rota": "direta",
+     "dominio": "pt.wikipedia.org",
+     "descricao_site": "",
+     "miniatura": null,
+     "origem": "wikipedia_pt"
+    },
+    {
+     "tipo": "texto",
+     "url": "https://pt.wikipedia.org/wiki/An%C3%A1lise_de_sentimento",
+     "titulo": "Análise de sentimento – Wikipédia, a enciclopédia livre",
+     "trecho": "1 2 3 Pang, Bo; Lee, Lillian (6 de julho de 2008). «Opinion Mining and Sentiment Analysis» [Mineração de opinião e análise de sentimento]. Foundations and Trends in Information Retrieval (em inglês). 2 (1–2): 1–135. ISSN 1554-0669. doi:10.1561/1500000011. Consultado em 12 de novembro de 2026. Cópia arquivada em 11 de dezembro de 2025",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/An%C3%A1lise_de_sentimento"
+     ],
+     "licenca": "ver página",
+     "relevancia": 0.8,
+     "foco": "mencao",
+     "acesso": "2026-12-06 16:43:21",
+     "sha256": "36bad6a0b9ee095e83b8cb31ff37e2fb9f08bb1e8604be1ad46902e2212eb7b1",
+     "rodada": 1,
+     "classe": "web",
+     "rota": "direta",
+     "dominio": "pt.wikipedia.org",
+     "descricao_site": "",
+     "miniatura": "https://upload.wikimedia.org/wikipedia/commons/4/45/TwitterSocialSentiment.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+     "origem": "wikipedia_pt"
+    },
+    {
+     "tipo": "referencia",
+     "url": "https://doi.org/10.1109/icpics62053.2024.10796670",
+     "titulo": "Financial Sentiment Analysis on News and Reports Using Large Language Models and FinBERT",
+     "trecho": "IEEE International Conference on Power, Intelligent Computing and Systems (ICPICS)",
+     "fontes": [
+      "openalex"
+     ],
+     "licenca": "metadados CC0 (OpenAlex)",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:42:55",
+     "baixado": false,
+     "dominio": "doi.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "imagem",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/TwitterSocialSentiment.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+     "titulo": "Análise de sentimento – Wikipédia, a enciclopédia livre",
+     "trecho": "",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/An%C3%A1lise_de_sentimento"
+     ],
+     "licenca": "desconhecida",
+     "pagina": "https://pt.wikipedia.org/wiki/An%C3%A1lise_de_sentimento",
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:43:24",
+     "baixado": false,
+     "dominio": "upload.wikimedia.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "imagem",
+     "url": "https://archive.org/services/img/10.11591eei.v14i2.8469/full/pct:300/0/default.jpg",
+     "titulo": "The impact of BERT-infused deep learning models on sentiment analysis accuracy in financial news : Bulletin of Electrical Engineering and Informatics : Free Download, Borrow, and Streaming : Internet ",
+     "trecho": "",
+     "fontes": [
+      "https://archive.org/details/10.11591eei.v14i2.8469"
+     ],
+     "licenca": "desconhecida",
+     "pagina": "https://archive.org/details/10.11591eei.v14i2.8469",
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:43:39",
+     "baixado": false,
+     "dominio": "archive.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/LikithMeruvu/FinBert-Finetuning-for-Stock-Sentiment",
+     "titulo": "LikithMeruvu/FinBert-Finetuning-for-Stock-Sentiment",
+     "trecho": "I have fineTuned FinBert Model on 4.9k Financial News Headlines, Got 81-82% ACC and it perfrom well in Financial Stock News Sentiment Analysis",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "MIT",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:42:49",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/vrunm/Text-Classification-Financial-Phrase-Bank",
+     "titulo": "vrunm/Text-Classification-Financial-Phrase-Bank",
+     "trecho": "Built a sentiment analysis model to predict the sentiment of a Financial News article. A comparative study of different optimizers used for training was done.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "MIT",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:42:49",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/NanditaRao/Sentiment-Analysis-On-Finance-Data",
+     "titulo": "NanditaRao/Sentiment-Analysis-On-Finance-Data",
+     "trecho": "The application is a cloud service that provides the functionality of performing sentiment analysis on stock market and financial data. The application can be hosted on Google App Engine and makes use of many of the GAE services like Search Service, MemCache, DataStore etc. Given the name of a company, data from various sources like Twitter, Facebook Graph, Google News, Google Finance etc is aggregated. For each source, different models have been pretrained using some prior data. Using different models provided us with a chance to utilize different Machine Learning methodologies based on the type of data from each source. The various techniques that we have built and tested on are :Naive Bayes, Multinomial and Bernoulli text representations, KNN.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "sem licença declarada",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:42:49",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/Kofwana/Dynamic-Sentiment-Analysis-for-Financial-News-and-Forex-Trading",
+     "titulo": "Kofwana/Dynamic-Sentiment-Analysis-for-Financial-News-and-Forex-Trading",
+     "trecho": "Analyzing sentiment in financial news articles and headlines, generating dynamic prompts for sentiment analysis models, and potentially using the sentiment analysis results for forex trading decisions. ",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "sem licença declarada",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:42:49",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/brendajanuario/Sentiment-Analysis-Applied-to-News-from-the-Brazilian-StockMarket",
+     "titulo": "brendajanuario/Sentiment-Analysis-Applied-to-News-from-the-Brazilian-StockMarket",
+     "trecho": "This code uses Python's scikit-learn library to train a machine learning model capable of labeling Brazilian financial market news as positive, negative or neutral.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "sem licença declarada",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:42:49",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/forbes110/FIANA--Financial-News-Analyzer",
+     "titulo": "forbes110/FIANA--Financial-News-Analyzer",
+     "trecho": "Apply pre-trained models to help quickly grasp investment news, including three tasks, 1. summarizationm 2. sentiment analysis 3. domain classification",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "sem licença declarada",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:42:49",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/giorgosfatouros/sentiment-analysis-for-financial-news",
+     "titulo": "giorgosfatouros/sentiment-analysis-for-financial-news",
+     "trecho": "REST API for sentiment analysis in financial news using FinBERT pre-trained model.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "Apache-2.0",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:42:49",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/SayamAlt/Financial-News-Sentiment-Analysis",
+     "titulo": "SayamAlt/Financial-News-Sentiment-Analysis",
+     "trecho": "Successfully developed a fine-tuned DistilBERT transformer model which can accurately predict the overall sentiment of a piece of financial news up to an accuracy of nearly 81.5%.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "Apache-2.0",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:42:49",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://gitlab.com/johnzz/news-analytics-in-finance",
+     "titulo": "johnzz cene / News Analytics in Finance -",
+     "trecho": "Sentiment Enhanced Signals (SES) is a daily trading signals product that has been developed with this domain knowledge to consolidate market data and news (meta) data, connecting sentiment analysis to financial models.",
+     "fontes": [
+      "gitlab"
+     ],
+     "licenca": "ver projeto",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:43:19",
+     "baixado": false,
+     "dominio": "gitlab.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    }
+   ]
+  },
+  {
+   "alvo": "technical analysis indicators library",
+   "seg": 12.8,
+   "resumo": {
+    "segundos": 9.33,
+    "paginas_lidas": 0,
+    "achados_por_tipo": {
+     "programa": 9
+    },
+    "duplicadas_juntadas": 0,
+    "parou_por": "a rodada não trouxe nada novo",
+    "por_fonte": {
+     "wikipedia_pt": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "internet_archive_texto": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "github": {
+      "decisao": "lido",
+      "bytes": 42421,
+      "segundos": 2.111,
+      "detalhe": "",
+      "candidatos": 8
+     },
+     "commons": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "openverse": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "internet_archive_video": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "commons_video": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "crossref": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "openalex": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "hacker_news": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "stackoverflow": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "gdelt_noticias": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "npm": {
+      "decisao": "lido",
+      "bytes": 9825,
+      "segundos": 2.093,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "gitlab": {
+      "decisao": "lido",
+      "bytes": 2,
+      "segundos": 2.922,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "huggingface": {
+      "decisao": "lido",
+      "bytes": 2,
+      "segundos": 2.206,
+      "detalhe": "",
+      "candidatos": 0
+     }
+    }
+   },
+   "achados": [
+    {
+     "tipo": "programa",
+     "url": "https://github.com/andredumas/techan.js",
+     "titulo": "andredumas/techan.js",
+     "trecho": "A visual, technical analysis and charting (Candlestick, OHLC, indicators) library built on D3.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "MIT",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:43:46",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/TulipCharts/tulipindicators",
+     "titulo": "TulipCharts/tulipindicators",
+     "trecho": "Technical Analysis Indicator Function Library in C",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "LGPL-3.0",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:43:46",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/nardew/talipp",
+     "titulo": "nardew/talipp",
+     "trecho": "talipp - incremental technical analysis library for python",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "MIT",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:43:46",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/TA-Lib/ta-lib",
+     "titulo": "TA-Lib/ta-lib",
+     "trecho": "Technical analysis library: indicators and candlestick patterns, batch and streaming, native in C, Rust, Java, C#... and more",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "BSD-3-Clause",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:43:46",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/jrmeier/fast-trade",
+     "titulo": "jrmeier/fast-trade",
+     "trecho": "low code backtesting library utilizing polars and technical analysis indicators",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "AGPL-3.0",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:43:46",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/amv-dev/yata",
+     "titulo": "amv-dev/yata",
+     "trecho": "Yet Another Technical Analysis library [for Rust]",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "Apache-2.0",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:43:46",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/greyblake/ta-rs",
+     "titulo": "greyblake/ta-rs",
+     "trecho": "Technical analysis library for Rust language",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "MIT",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:43:46",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/karlwancl/Trady",
+     "titulo": "karlwancl/Trady",
+     "trecho": "Trady is a handy library for computing technical indicators, and it targets to be an automated trading system that provides stock data feeding, indicator computing, strategy building and automatic trading. It is built based on .NET Standard 2.0.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "Apache-2.0",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:43:46",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://www.npmjs.com/package/trading-signals",
+     "titulo": "trading-signals",
+     "trecho": "Technical indicators to run technical analysis with JavaScript / TypeScript.",
+     "fontes": [
+      "npm"
+     ],
+     "licenca": "ver pacote",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:43:48",
+     "baixado": false,
+     "dominio": "www.npmjs.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    }
+   ]
+  },
+  {
+   "alvo": "portfolio optimization risk python",
+   "seg": 11.3,
+   "resumo": {
+    "segundos": 9.29,
+    "paginas_lidas": 0,
+    "achados_por_tipo": {
+     "programa": 8
+    },
+    "duplicadas_juntadas": 0,
+    "parou_por": "a rodada não trouxe nada novo",
+    "por_fonte": {
+     "wikipedia_pt": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "internet_archive_texto": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "github": {
+      "decisao": "lido",
+      "bytes": 48264,
+      "segundos": 2.098,
+      "detalhe": "",
+      "candidatos": 8
+     },
+     "commons": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "openverse": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "internet_archive_video": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "commons_video": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "crossref": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "openalex": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "hacker_news": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "stackoverflow": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "gdelt_noticias": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "npm": {
+      "decisao": "lido",
+      "bytes": 9002,
+      "segundos": 2.076,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "gitlab": {
+      "decisao": "lido",
+      "bytes": 2,
+      "segundos": 2.924,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "huggingface": {
+      "decisao": "lido",
+      "bytes": 2,
+      "segundos": 2.188,
+      "detalhe": "",
+      "candidatos": 0
+     }
+    }
+   },
+   "achados": [
+    {
+     "tipo": "programa",
+     "url": "https://github.com/dcajasn/Riskfolio-Lib",
+     "titulo": "dcajasn/Riskfolio-Lib",
+     "trecho": "Portfolio Optimization in Python",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "BSD-3-Clause",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:43:59",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/PyPortfolio/PyPortfolioOpt",
+     "titulo": "PyPortfolio/PyPortfolioOpt",
+     "trecho": "Financial portfolio optimization in python, including classical efficient frontier, Black-Litterman, Hierarchical Risk Parity",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "MIT",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:43:59",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/skfolio/skfolio",
+     "titulo": "skfolio/skfolio",
+     "trecho": "Python library for portfolio optimization and risk models, built on scikit-learn",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "BSD-3-Clause",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:43:59",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/fortitudo-tech/fortitudo.tech",
+     "titulo": "fortitudo-tech/fortitudo.tech",
+     "trecho": "Entropy Pooling views and stress testing combined with Conditional Value-at-Risk (CVaR) portfolio optimization in Python.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "GPL-3.0",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:43:59",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/huuan26/polars-anta",
+     "titulo": "huuan26/polars-anta",
+     "trecho": "Quantitative finance & alpha research in Polars: technical & microstructure features, risk neutralization, multiple-testing checks, portfolio optimization, and backtesting.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "Apache-2.0",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:43:59",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/StreetJammer/hyperliquid-vault-analyzer",
+     "titulo": "StreetJammer/hyperliquid-vault-analyzer",
+     "trecho": "Advanced ML-powered analyzer for hyperliquid.xyz vaults with portfolio optimization and risk analysis. Features include intelligent weight allocation, risk-adjusted return optimization, performance prediction, and comprehensive reporting",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "sem licença declarada",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:43:59",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/shreejitverma/Dynamic-Portfolio-Optimization",
+     "titulo": "shreejitverma/Dynamic-Portfolio-Optimization",
+     "trecho": "Real-time portfolio optimization with convex and non-convex methods, adaptive rebalancing, and multi-factor modeling across rates, FX, credit, and market risk (MS thesis, WorldQuant University).",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "MIT",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:43:59",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/Gouldh/Monte-Carlo-Portfolio-Optimization",
+     "titulo": "Gouldh/Monte-Carlo-Portfolio-Optimization",
+     "trecho": "This project involves portfolio optimization using Monte Carlo simulation to identify an optimal investment portfolio that maximizes returns while minimizing risk. The project is an application of Modern Portfolio Theory and the concept of the Efficient Frontier.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "MIT",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:43:59",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    }
+   ]
+  },
+  {
+   "alvo": "bolsa de valores análise fundamentalista",
+   "seg": 59.3,
+   "resumo": {
+    "segundos": 56.63,
+    "paginas_lidas": 10,
+    "achados_por_tipo": {
+     "texto": 9,
+     "referencia": 1,
+     "imagem": 6
+    },
+    "duplicadas_juntadas": 0,
+    "parou_por": "teto de páginas",
+    "por_fonte": {
+     "wikipedia_pt": {
+      "decisao": "lido",
+      "bytes": 4234,
+      "segundos": 0.428,
+      "detalhe": "",
+      "candidatos": 8
+     },
+     "internet_archive_texto": {
+      "decisao": "lido",
+      "bytes": 981,
+      "segundos": 2.839,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "github": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "commons": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "openverse": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "internet_archive_video": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "commons_video": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "crossref": {
+      "decisao": "lido",
+      "bytes": 14124,
+      "segundos": 2.713,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "openalex": {
+      "decisao": "lido",
+      "bytes": 110497,
+      "segundos": 3.239,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "hacker_news": {
+      "decisao": "lido",
+      "bytes": 471,
+      "segundos": 2.395,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "stackoverflow": {
+      "decisao": "lido",
+      "bytes": 67,
+      "segundos": 2.293,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "gdelt_noticias": {
+      "decisao": "limite_de_taxa",
+      "bytes": 0,
+      "segundos": 20.702,
+      "detalhe": "o site pediu calma (Retry-After: ?); espero e não insisto"
+     },
+     "npm": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "gitlab": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "huggingface": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     }
+    }
+   },
+   "achados": [
+    {
+     "tipo": "texto",
+     "url": "https://doi.org/10.22167/2675-6528-202600819",
+     "titulo": "Análise fundamentalista de ações de empresas de medicina diagnóstica listadas na Bolsa de Valores do Brasil - Revista E&S",
+     "trecho": "Análise fundamentalista de ações de empresas de medicina diagnóstica listadas na Bolsa de Valores do Brasil",
+     "fontes": [
+      "crossref",
+      "https://doi.org/10.22167/2675-6528-202600819"
+     ],
+     "licenca": "ver página",
+     "relevancia": 1.0,
+     "foco": "titulo",
+     "acesso": "2026-12-06 16:45:00",
+     "sha256": "d1e96ff7e48a695f617b38d445e76577382f620bc85375967ec026b282203fed",
+     "rodada": 1,
+     "classe": "web",
+     "rota": "direta",
+     "dominio": "doi.org",
+     "descricao_site": "A análise fundamentalista comparativa de empresas de medicina diagnóstica listadas na Bolsa de Valores do Brasil foi realizada, focando em Fleury S.A. (...",
+     "miniatura": "https://revistaes.com.br/opengraph-image.png",
+     "origem": "crossref"
+    },
+    {
+     "tipo": "texto",
+     "url": "https://pt.wikipedia.org/wiki/An%C3%A1lise_fundamentalista",
+     "titulo": "Análise fundamentalista – Wikipédia, a enciclopédia livre",
+     "trecho": "A Análise fundamentalista (ou Análise fundamental) é a análise da situação financeira, econômica e mercadológica de uma empresa, um setor ou dado econômico, uma commodity ou uma moeda e suas expectativas e projeções para o futuro.[1]",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/An%C3%A1lise_fundamentalista"
+     ],
+     "licenca": "ver página",
+     "relevancia": 1.0,
+     "foco": "titulo",
+     "acesso": "2026-12-06 16:44:43",
+     "sha256": "38071460127ee39e7fbde27f2f4564ed20149d071a59bc1f5979c768028842f7",
+     "rodada": 1,
+     "classe": "web",
+     "rota": "direta",
+     "dominio": "pt.wikipedia.org",
+     "descricao_site": "",
+     "miniatura": null,
+     "origem": "wikipedia_pt"
+    },
+    {
+     "tipo": "texto",
+     "url": "https://pt.wikipedia.org/wiki/An%C3%A1lise_t%C3%A9cnica",
+     "titulo": "Análise técnica – Wikipédia, a enciclopédia livre",
+     "trecho": "A análise técnica surgiu no século XVIII com Munehisa Homma(1724-1803) em Sakata no Japão após ele herdar os negócios de sua família com a morte de seu pai na bolsa de arroz de Dojima.",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/An%C3%A1lise_t%C3%A9cnica"
+     ],
+     "licenca": "ver página",
+     "relevancia": 1.0,
+     "foco": "titulo",
+     "acesso": "2026-12-06 16:44:47",
+     "sha256": "5c03cf4bfd8fa9d3d126d93a877860a7dc885f0c5e4ce3278140771dcf6b55ed",
+     "rodada": 1,
+     "classe": "web",
+     "rota": "direta",
+     "dominio": "pt.wikipedia.org",
+     "descricao_site": "",
+     "miniatura": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Market_Data_Index_BVSP_on_20050726_202626_UTC.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+     "origem": "wikipedia_pt"
+    },
+    {
+     "tipo": "texto",
+     "url": "https://pt.wikipedia.org/wiki/An%C3%A1lise_financeira",
+     "titulo": "Análise financeira – Wikipédia, a enciclopédia livre",
+     "trecho": "Os rácios são uma forma de observar aritmeticamente as relações entre os diversos valores extraídos dos documentos financeiros e são de extrema importância para análise da situação das empresas. No entanto, devem ser utilizados com o máximo de cuidado, pois podem levar a conclusões erradas.",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/An%C3%A1lise_financeira"
+     ],
+     "licenca": "ver página",
+     "relevancia": 1.0,
+     "foco": "titulo",
+     "acesso": "2026-12-06 16:44:57",
+     "sha256": "d3624b0e226e741f4b7b4fb2e4830a07198689064d7a505d33743fd42b85361f",
+     "rodada": 1,
+     "classe": "web",
+     "rota": "direta",
+     "dominio": "pt.wikipedia.org",
+     "descricao_site": "",
+     "miniatura": null,
+     "origem": "wikipedia_pt"
+    },
+    {
+     "tipo": "texto",
+     "url": "https://pt.wikipedia.org/wiki/%C3%8Dndice_de_bolsa_de_valores",
+     "titulo": "Índice de bolsa de valores – Wikipédia, a enciclopédia livre",
+     "trecho": "Em finanças, um índice de ações, ou índice de bolsa de valores, é um índice que mede o desempenho de um mercado de ações, ou de um subconjunto de um mercado de ações. Ele ajuda os investidores a comparar os níveis atuais de preços das ações com os preços passados para calcular o desempenho do mercado.[1]",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/%C3%8Dndice_de_bolsa_de_valores"
+     ],
+     "licenca": "ver página",
+     "relevancia": 0.5,
+     "foco": "titulo",
+     "acesso": "2026-12-06 16:44:49",
+     "sha256": "ec5da25a7d803e768435a346f28a59357966a70817a39c416e7dc95327b64ff8",
+     "rodada": 1,
+     "classe": "web",
+     "rota": "direta",
+     "dominio": "pt.wikipedia.org",
+     "descricao_site": "",
+     "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Comparison_of_three_stock_indices_after_1975.svg/1280px-Comparison_of_three_stock_indices_after_1975.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+     "origem": "wikipedia_pt"
+    },
+    {
+     "tipo": "texto",
+     "url": "https://pt.wikipedia.org/wiki/A%C3%A7%C3%A3o_%28finan%C3%A7as%29",
+     "titulo": "Ação (finanças) – Wikipédia, a enciclopédia livre",
+     "trecho": "Quando as ações são emitidas por companhias abertas ou assemelhadas, são negociados em bolsa de valores ou no mercado de balcão.",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/A%C3%A7%C3%A3o_%28finan%C3%A7as%29"
+     ],
+     "licenca": "ver página",
+     "relevancia": 1.0,
+     "foco": "mencao",
+     "acesso": "2026-12-06 16:44:45",
+     "sha256": "0a541572e8fe7bea131cfc7c9e61f2019a64e2dc303990a45ea3f19c7d845100",
+     "rodada": 1,
+     "classe": "web",
+     "rota": "direta",
+     "dominio": "pt.wikipedia.org",
+     "descricao_site": "",
+     "miniatura": null,
+     "origem": "wikipedia_pt"
+    },
+    {
+     "tipo": "texto",
+     "url": "https://pt.wikipedia.org/wiki/Home_broker",
+     "titulo": "Home broker – Wikipédia, a enciclopédia livre",
+     "trecho": "É uma forma de negociação de papéis em bolsa de valores pelo meio de ordens emitidas em meio eletrônico para corretoras de títulos mobiliários regularmente credenciadas. É a tecnologia que proporciona acesso a negociações em renda variável através da rede mundial de computadores.",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/Home_broker"
+     ],
+     "licenca": "ver página",
+     "relevancia": 1.0,
+     "foco": "mencao",
+     "acesso": "2026-12-06 16:44:51",
+     "sha256": "9dd1b54fcb1e46583e9f51d54b2f6980f3d5d2e36fb5d503a0bfe7c5d7fe2285",
+     "rodada": 1,
+     "classe": "web",
+     "rota": "direta",
+     "dominio": "pt.wikipedia.org",
+     "descricao_site": "",
+     "miniatura": null,
+     "origem": "wikipedia_pt"
+    },
+    {
+     "tipo": "texto",
+     "url": "https://pt.wikipedia.org/wiki/Investimento_em_crescimento",
+     "titulo": "Investimento em crescimento – Wikipédia, a enciclopédia livre",
+     "trecho": "Gestão ativa Investimentos alternativos Ativos Alocação de ativos Ativo Valorização de capital Obrigação Caixa Diversificação de investimentos Patrimônio líquido ESG Planejamento sucessório Finanças Consultor financeiro Ativo financeiro Autonomia financeira Educação financeira Plano financeiro Planejador financeiro pessoal Análise fundamentalista Título público Investimento em crescimento Ação de ",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/Investimento_em_crescimento"
+     ],
+     "licenca": "ver página",
+     "relevancia": 1.0,
+     "foco": "mencao",
+     "acesso": "2026-12-06 16:44:53",
+     "sha256": "548d99c87f772f3d0b3060981bbb2b02c62d292eeedf17d3f7be761cd5deb6fa",
+     "rodada": 1,
+     "classe": "web",
+     "rota": "direta",
+     "dominio": "pt.wikipedia.org",
+     "descricao_site": "",
+     "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Edgar_Degas_-_Portraits_at_the_Stock_Exchange_-_Google_Art_Project.jpg/1280px-Edgar_Degas_-_Portraits_at_the_Stock_Exchange_-_Google_Art_Project.jpg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+     "origem": "wikipedia_pt"
+    },
+    {
+     "tipo": "texto",
+     "url": "https://pt.wikipedia.org/wiki/Gest%C3%A3o_ativa",
+     "titulo": "Gestão ativa – Wikipédia, a enciclopédia livre",
+     "trecho": "O investidor ativo procura obter retorno adicional por meio de compras e vendas vantajosas. Na abordagem baseada em avaliação, busca divergências entre preço e valor estimado, comprando ativos considerados subavaliados e vendendo os considerados sobreavaliados.[7] A análise fundamentalista examina a capacidade de geração de caixa, os cenários, a posição competitiva e outras características da empr",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/Gest%C3%A3o_ativa"
+     ],
+     "licenca": "ver página",
+     "relevancia": 1.0,
+     "foco": "mencao",
+     "acesso": "2026-12-06 16:44:55",
+     "sha256": "cce997bdd178e7862048bb8c8e3f7657803f7e1c84bbcf67945bfffced38cba3",
+     "rodada": 1,
+     "classe": "web",
+     "rota": "direta",
+     "dominio": "pt.wikipedia.org",
+     "descricao_site": "",
+     "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Thomas_Edison_stock_ticker_NMAH-JN2014-3625.jpg/1280px-Thomas_Edison_stock_ticker_NMAH-JN2014-3625.jpg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+     "origem": "wikipedia_pt"
+    },
+    {
+     "tipo": "referencia",
+     "url": "https://openalex.org/W7220788361",
+     "titulo": "CORRELAÇÃO ENTRE A ANÁLISE FUNDAMENTALISTA E A ANÁLISE GRÁFICA DE EMPRESAS QUE NEGOCIAM AÇÕES NA BOLSA DE VALORES",
+     "trecho": "Revista de Ciências Contábeis|RCiC-UFMT|",
+     "fontes": [
+      "openalex"
+     ],
+     "licenca": "metadados CC0 (OpenAlex)",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:44:17",
+     "baixado": false,
+     "dominio": "openalex.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "imagem",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Market_Data_Index_BVSP_on_20050726_202626_UTC.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+     "titulo": "Análise técnica – Wikipédia, a enciclopédia livre",
+     "trecho": "",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/An%C3%A1lise_t%C3%A9cnica"
+     ],
+     "licenca": "desconhecida",
+     "pagina": "https://pt.wikipedia.org/wiki/An%C3%A1lise_t%C3%A9cnica",
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:44:49",
+     "baixado": false,
+     "dominio": "upload.wikimedia.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "imagem",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Comparison_of_three_stock_indices_after_1975.svg/1280px-Comparison_of_three_stock_indices_after_1975.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+     "titulo": "Índice de bolsa de valores – Wikipédia, a enciclopédia livre",
+     "trecho": "",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/%C3%8Dndice_de_bolsa_de_valores"
+     ],
+     "licenca": "desconhecida",
+     "pagina": "https://pt.wikipedia.org/wiki/%C3%8Dndice_de_bolsa_de_valores",
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:44:51",
+     "baixado": false,
+     "dominio": "thumb.wikimedia.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "imagem",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Edgar_Degas_-_Portraits_at_the_Stock_Exchange_-_Google_Art_Project.jpg/1280px-Edgar_Degas_-_Portraits_at_the_Stock_Exchange_-_Google_Art_Project.jpg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+     "titulo": "Investimento em crescimento – Wikipédia, a enciclopédia livre",
+     "trecho": "",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/Investimento_em_crescimento"
+     ],
+     "licenca": "desconhecida",
+     "pagina": "https://pt.wikipedia.org/wiki/Investimento_em_crescimento",
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:44:55",
+     "baixado": false,
+     "dominio": "thumb.wikimedia.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "imagem",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Edgar_Degas_-_Portraits_at_the_Stock_Exchange_-_Google_Art_Project.jpg/330px-Edgar_Degas_-_Portraits_at_the_Stock_Exchange_-_Google_Art_Project.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "titulo": "Pintura de homens de cartola conversando numa bolsa de valores",
+     "trecho": "",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/Investimento_em_crescimento"
+     ],
+     "licenca": "desconhecida",
+     "pagina": "https://pt.wikipedia.org/wiki/Investimento_em_crescimento",
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:44:55",
+     "baixado": false,
+     "dominio": "thumb.wikimedia.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "imagem",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Thomas_Edison_stock_ticker_NMAH-JN2014-3625.jpg/1280px-Thomas_Edison_stock_ticker_NMAH-JN2014-3625.jpg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+     "titulo": "Gestão ativa – Wikipédia, a enciclopédia livre",
+     "trecho": "",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/Gest%C3%A3o_ativa"
+     ],
+     "licenca": "desconhecida",
+     "pagina": "https://pt.wikipedia.org/wiki/Gest%C3%A3o_ativa",
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:44:57",
+     "baixado": false,
+     "dominio": "thumb.wikimedia.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "imagem",
+     "url": "https://revistaes.com.br/opengraph-image.png",
+     "titulo": "Análise fundamentalista de ações de empresas de medicina diagnóstica listadas na Bolsa de Valores do Brasil - Revista E&S",
+     "trecho": "",
+     "fontes": [
+      "https://doi.org/10.22167/2675-6528-202600819"
+     ],
+     "licenca": "desconhecida",
+     "pagina": "https://doi.org/10.22167/2675-6528-202600819",
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:45:05",
+     "baixado": false,
+     "dominio": "revistaes.com.br",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    }
+   ]
+  },
+  {
+   "alvo": "candlestick chart pattern recognition vision",
+   "seg": 56.7,
+   "resumo": {
+    "segundos": 54.93,
+    "paginas_lidas": 1,
+    "achados_por_tipo": {
+     "texto": 1,
+     "imagem": 1,
+     "programa": 2
+    },
+    "duplicadas_juntadas": 0,
+    "parou_por": "rodadas acabaram",
+    "por_fonte": {
+     "wikipedia_pt": {
+      "decisao": "lido",
+      "bytes": 71,
+      "segundos": 0.293,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "internet_archive_texto": {
+      "decisao": "lido",
+      "bytes": 773,
+      "segundos": 2.844,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "github": {
+      "decisao": "lido",
+      "bytes": 12702,
+      "segundos": 2.105,
+      "detalhe": "",
+      "candidatos": 2
+     },
+     "commons": {
+      "decisao": "lido",
+      "bytes": 14031,
+      "segundos": 0.09,
+      "detalhe": "",
+      "candidatos": 5
+     },
+     "openverse": {
+      "decisao": "lido",
+      "bytes": 69,
+      "segundos": 0.1,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "internet_archive_video": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "commons_video": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "crossref": {
+      "decisao": "lido",
+      "bytes": 43108,
+      "segundos": 2.986,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "openalex": {
+      "decisao": "lido",
+      "bytes": 175351,
+      "segundos": 2.91,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "hacker_news": {
+      "decisao": "lido",
+      "bytes": 469,
+      "segundos": 2.832,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "stackoverflow": {
+      "decisao": "lido",
+      "bytes": 67,
+      "segundos": 2.47,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "gdelt_noticias": {
+      "decisao": "limite_de_taxa",
+      "bytes": 0,
+      "segundos": 22.867,
+      "detalhe": "o site pediu calma (Retry-After: ?); espero e não insisto"
+     },
+     "npm": {
+      "decisao": "lido",
+      "bytes": 9625,
+      "segundos": 2.095,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "gitlab": {
+      "decisao": "lido",
+      "bytes": 2,
+      "segundos": 3.086,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "huggingface": {
+      "decisao": "lido",
+      "bytes": 2,
+      "segundos": 2.193,
+      "detalhe": "",
+      "candidatos": 0
+     }
+    }
+   },
+   "achados": [
+    {
+     "tipo": "texto",
+     "url": "https://doi.org/10.5281/zenodo.19697761",
+     "titulo": "Empirical Audit of Frontier Vision-Language Models for Candlestick-Chart Pattern Recognition | Zenodo",
+     "trecho": "Empirical Audit of Frontier Vision-Language Models for Candlestick-Chart Pattern Recognition",
+     "fontes": [
+      "openalex",
+      "https://doi.org/10.5281/zenodo.19697761"
+     ],
+     "licenca": "ver página",
+     "relevancia": 1.0,
+     "foco": "titulo",
+     "acesso": "2026-12-06 16:45:57",
+     "sha256": "1b63a478d6d1f0f00200d2f671ab510881af163b73504fec36d03800662a7a6b",
+     "rodada": 1,
+     "classe": "web",
+     "rota": "direta",
+     "dominio": "doi.org",
+     "descricao_site": " Empirical audit evaluating whether frontier vision-language models (VLMs) can serve as pattern-recognition experts inside a production cryptocurrency signal…",
+     "miniatura": "https://zenodo.org/static/images/zenodo-og.png",
+     "origem": "openalex"
+    },
+    {
+     "tipo": "imagem",
+     "url": "https://zenodo.org/static/images/zenodo-og.png",
+     "titulo": "Empirical Audit of Frontier Vision-Language Models for Candlestick-Chart Pattern Recognition | Zenodo",
+     "trecho": "",
+     "fontes": [
+      "https://doi.org/10.5281/zenodo.19697761"
+     ],
+     "licenca": "desconhecida",
+     "pagina": "https://doi.org/10.5281/zenodo.19697761",
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:46:02",
+     "baixado": false,
+     "dominio": "zenodo.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/Harsh-Jain-10/StockVisionPro",
+     "titulo": "Harsh-Jain-10/StockVisionPro",
+     "trecho": "📈 StockVision Pro — AI-powered stock analytics dashboard built with React + Vite. Features live market data for equities, indices, crypto & stocks, candlestick charts with pattern recognition, AI signals, 30-day price forecasts, news sentiment analysis, paper trading portfolio, backtesting engine, stock comparison lab, and an AI chatbot assistant.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "MIT",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:45:13",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/NagaSekhar23/Simple-Candlestick-Pattern-Recognition",
+     "titulo": "NagaSekhar23/Simple-Candlestick-Pattern-Recognition",
+     "trecho": "Build a system that uses basic computer vision to detect classic candlestick patterns from stock chart images, generates rule-based trading signals based on these patterns, backtests the strategy on historical price data.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "sem licença declarada",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:45:13",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    }
+   ]
+  },
+  {
+   "alvo": "time series forecasting transformer stock",
+   "seg": 65.4,
+   "resumo": {
+    "segundos": 62.91,
+    "paginas_lidas": 7,
+    "achados_por_tipo": {
+     "texto": 3,
+     "referencia": 1,
+     "imagem": 1,
+     "programa": 9
+    },
+    "duplicadas_juntadas": 0,
+    "parou_por": "teto de tempo",
+    "por_fonte": {
+     "wikipedia_pt": {
+      "decisao": "lido",
+      "bytes": 915,
+      "segundos": 0.425,
+      "detalhe": "",
+      "candidatos": 2
+     },
+     "internet_archive_texto": {
+      "decisao": "lido",
+      "bytes": 1657,
+      "segundos": 3.154,
+      "detalhe": "",
+      "candidatos": 4
+     },
+     "github": {
+      "decisao": "lido",
+      "bytes": 47903,
+      "segundos": 2.114,
+      "detalhe": "",
+      "candidatos": 8
+     },
+     "commons": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "openverse": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "internet_archive_video": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "commons_video": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "crossref": {
+      "decisao": "lido",
+      "bytes": 28163,
+      "segundos": 2.942,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "openalex": {
+      "decisao": "lido",
+      "bytes": 149733,
+      "segundos": 3.207,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "hacker_news": {
+      "decisao": "lido",
+      "bytes": 19547,
+      "segundos": 2.428,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "stackoverflow": {
+      "decisao": "lido",
+      "bytes": 2202,
+      "segundos": 2.326,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "gdelt_noticias": {
+      "decisao": "limite_de_taxa",
+      "bytes": 0,
+      "segundos": 21.581,
+      "detalhe": "o site pediu calma (Retry-After: ?); espero e não insisto"
+     },
+     "npm": {
+      "decisao": "lido",
+      "bytes": 10832,
+      "segundos": 2.095,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "gitlab": {
+      "decisao": "lido",
+      "bytes": 2,
+      "segundos": 3.354,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "huggingface": {
+      "decisao": "lido",
+      "bytes": 2,
+      "segundos": 2.395,
+      "detalhe": "",
+      "candidatos": 0
+     }
+    }
+   },
+   "achados": [
+    {
+     "tipo": "texto",
+     "url": "https://doi.org/10.54097/9cvcyp93",
+     "titulo": "Multivariate Stock Time-Series Forecasting Using an Improved Transformer\n\t\t\t\t\t\t\t| Mathematical Modeling and Algorithm Application",
+     "trecho": "Multivariate Stock Time-Series Forecasting Using an Improved Transformer",
+     "fontes": [
+      "crossref",
+      "https://doi.org/10.54097/9cvcyp93"
+     ],
+     "licenca": "ver página",
+     "relevancia": 1.0,
+     "foco": "titulo",
+     "acesso": "2026-12-06 16:47:03",
+     "sha256": "abdc649e8634a4f28576a8ec6465152c0978ca2f63813219f7f611cc45fff1b3",
+     "rodada": 1,
+     "classe": "web",
+     "rota": "direta",
+     "dominio": "doi.org",
+     "descricao_site": "",
+     "miniatura": null,
+     "origem": "crossref"
+    },
+    {
+     "tipo": "texto",
+     "url": "https://archive.org/details/10.11591csit.v7i3.p291-303",
+     "titulo": "Time series forecasting: a comparative analysis of ARIMA, LSTM, and TFT models with missing data handling : Maryam Hosseini; Mohamad Forouzanfar : Free Download, Borrow, and Streaming : Internet Archi",
+     "trecho": "Time series forecasting: a comparative analysis of ARIMA, LSTM, and TFT models with missing data handling",
+     "fontes": [
+      "https://archive.org/details/10.11591csit.v7i3.p291-303"
+     ],
+     "licenca": "ver página",
+     "relevancia": 0.6,
+     "foco": "titulo",
+     "acesso": "2026-12-06 16:46:59",
+     "sha256": "7f385725b1e5546d316fcccbdfdf11d3269a479ac995be2420e7714cb357aaab",
+     "rodada": 1,
+     "classe": "web",
+     "rota": "direta",
+     "dominio": "archive.org",
+     "descricao_site": "Time series forecasting plays a critical role in finance, healthcare, and energy applications, where accurate predictions support decision-making and...",
+     "miniatura": "https://archive.org/services/img/10.11591csit.v7i3.p291-303/full/pct:300/0/default.jpg",
+     "origem": "internet_archive_texto"
+    },
+    {
+     "tipo": "texto",
+     "url": "https://pt.wikipedia.org/wiki/Modelo_autorregressivo",
+     "titulo": "Modelo autorregressivo – Wikipédia, a enciclopédia livre",
+     "trecho": "Outra extensão é o modelo autorregressivo variante no tempo (TVAR, do inglês time-varying autoregressive), cujos coeficientes podem mudar ao longo do tempo, o que permite modelar processos não estacionários.[6]:resumo[7]:2 Modelos TVAR têm sido aplicados em situações em que a dinâmica do sistema não é constante, por exemplo na modelagem de séries temporais de sensores,[7]:1–2[8]:2 em climatologia,",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/Modelo_autorregressivo"
+     ],
+     "licenca": "ver página",
+     "relevancia": 0.8,
+     "foco": "mencao",
+     "acesso": "2026-12-06 16:46:50",
+     "sha256": "af76828ae80d36bf0f689d5fc77dd43f30241c28882512a1a1b98b06e7f0b6cb",
+     "rodada": 1,
+     "classe": "web",
+     "rota": "direta",
+     "dominio": "pt.wikipedia.org",
+     "descricao_site": "",
+     "miniatura": null,
+     "origem": "wikipedia_pt"
+    },
+    {
+     "tipo": "referencia",
+     "url": "https://doi.org/10.48550/arxiv.2502.09625",
+     "titulo": "Transformer Based Time-Series Forecasting for Stock",
+     "trecho": "RePEc: Research Papers in Economics",
+     "fontes": [
+      "openalex"
+     ],
+     "licenca": "metadados CC0 (OpenAlex)",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:46:16",
+     "baixado": false,
+     "dominio": "doi.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "imagem",
+     "url": "https://archive.org/services/img/10.11591csit.v7i3.p291-303/full/pct:300/0/default.jpg",
+     "titulo": "Time series forecasting: a comparative analysis of ARIMA, LSTM, and TFT models with missing data handling : Maryam Hosseini; Mohamad Forouzanfar : Free Download, Borrow, and Streaming : Internet Archi",
+     "trecho": "",
+     "fontes": [
+      "https://archive.org/details/10.11591csit.v7i3.p291-303"
+     ],
+     "licenca": "desconhecida",
+     "pagina": "https://archive.org/details/10.11591csit.v7i3.p291-303",
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:47:00",
+     "baixado": false,
+     "dominio": "archive.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/MuralidharB/tft-stocks",
+     "titulo": "MuralidharB/tft-stocks",
+     "trecho": "Inference model for stock prediction using Temporal Fusion Transformers for Interpretable Multi-horizon Time Series Forecasting",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "MIT",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:46:10",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/DyeDye-diyung/Framework_for_Financial_Time-Series_Forecasting",
+     "titulo": "DyeDye-diyung/Framework_for_Financial_Time-Series_Forecasting",
+     "trecho": "This repository contains the official source code and data for the research paper: Enhancing stock price forecasting with a modular deep learning framework incorporating plug-and-play Transformer variants.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "Apache-2.0",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:46:10",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/AlfredT15/StockMarketPrediction",
+     "titulo": "AlfredT15/StockMarketPrediction",
+     "trecho": "Multivariate time-series forecasting on stock market data using a transformer neural network",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "MIT",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:46:10",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/harshitt13/Stock-Market-Prediction-Model",
+     "titulo": "harshitt13/Stock-Market-Prediction-Model",
+     "trecho": "The ultimate open-source quantitative forecasting engine. Features a PyTorch Time-Series Transformer, Bayesian architecture optimization, and dynamic Volatility-Aware (VIX) Meta-Learning.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "MIT",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:46:10",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/Ghruank/stocktransformers",
+     "titulo": "Ghruank/stocktransformers",
+     "trecho": "This project predicts stock prices using transformer models and Time2Vec encoding for time series forecasting. It compares LSTM, Transformer, and Informer models to determine the best-performing model for volatile and non-volatile stocks.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "sem licença declarada",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:46:10",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/Yang8823/SwinTST",
+     "titulo": "Yang8823/SwinTST",
+     "trecho": "[ICSECS 2025] A Hierarchical Shifted-Window Time Series Transformer for Stock Market Index Price Forecasting",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "sem licença declarada",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:46:10",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/singh-rounak/LLM-Stock-Price-Prediction",
+     "titulo": "singh-rounak/LLM-Stock-Price-Prediction",
+     "trecho": "Developed an end-to-end stock price prediction model by integrating LLM-based sentiment analysis of financial news with time series forecasting, leveraging Python, TensorFlow, and Hugging Face Transformers; achieved enhanced prediction accuracy by incorporating sentiment data.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "sem licença declarada",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:46:10",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/SanjayTiwaryMLAI/time-series-transformers",
+     "titulo": "SanjayTiwaryMLAI/time-series-transformers",
+     "trecho": "Temporal Fusion Transformer, PatchTST and iTransformer for stock, energy and weather forecasting",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "sem licença declarada",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:46:10",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://www.npmjs.com/package/arima",
+     "titulo": "arima",
+     "trecho": "ARIMA, SARIMA, SARIMAX and AutoARIMA models for time series analysis and forecasting",
+     "fontes": [
+      "npm"
+     ],
+     "licenca": "ver pacote",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:46:44",
+     "baixado": false,
+     "dominio": "www.npmjs.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    }
+   ]
+  },
+  {
+   "alvo": "mercado de ações inteligência artificial",
+   "seg": 59.5,
+   "resumo": {
+    "segundos": 56.29,
+    "paginas_lidas": 9,
+    "achados_por_tipo": {
+     "texto": 8,
+     "referencia": 1,
+     "video": 2,
+     "imagem": 5
+    },
+    "duplicadas_juntadas": 6,
+    "parou_por": "rodadas acabaram",
+    "por_fonte": {
+     "wikipedia_pt": {
+      "decisao": "lido",
+      "bytes": 4058,
+      "segundos": 0.394,
+      "detalhe": "",
+      "candidatos": 8
+     },
+     "internet_archive_texto": {
+      "decisao": "lido",
+      "bytes": 886,
+      "segundos": 3.037,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "github": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "commons": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "openverse": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "internet_archive_video": {
+      "decisao": "lido",
+      "bytes": 1600,
+      "segundos": 1.916,
+      "detalhe": "",
+      "candidatos": 6
+     },
+     "commons_video": {
+      "decisao": "lido",
+      "bytes": 20,
+      "segundos": 0.146,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "crossref": {
+      "decisao": "lido",
+      "bytes": 20245,
+      "segundos": 2.881,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "openalex": {
+      "decisao": "lido",
+      "bytes": 115927,
+      "segundos": 2.912,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "hacker_news": {
+      "decisao": "lido",
+      "bytes": 492,
+      "segundos": 2.367,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "stackoverflow": {
+      "decisao": "lido",
+      "bytes": 67,
+      "segundos": 2.313,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "gdelt_noticias": {
+      "decisao": "limite_de_taxa",
+      "bytes": 0,
+      "segundos": 18.615,
+      "detalhe": "o site pediu calma (Retry-After: ?); espero e não insisto"
+     },
+     "npm": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "gitlab": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "huggingface": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     }
+    }
+   },
+   "achados": [
+    {
+     "tipo": "texto",
+     "url": "https://pt.wikipedia.org/wiki/Intelig%C3%AAncia_artificial",
+     "titulo": "Inteligência artificial – Wikipédia, a enciclopédia livre",
+     "trecho": "Objetivos principais Inteligência artificial geral superinteligência artificial Inteligência artificial estreita Agente de IA Agente inteligente Autoaperfeiçoamento recursivo Planejamento Visão computacional Jogos gerais Representação de conhecimento Processamento de linguagem natural Robótica Segurança da inteligência artificial",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/Intelig%C3%AAncia_artificial"
+     ],
+     "licenca": "ver página",
+     "relevancia": 1.0,
+     "foco": "titulo",
+     "acesso": "2026-12-06 16:47:44",
+     "sha256": "ad0810cacefe2611365b2c1070c6e30929bb8019c43cbaa634386d02746928c6",
+     "rodada": 1,
+     "classe": "web",
+     "rota": "direta",
+     "dominio": "pt.wikipedia.org",
+     "descricao_site": "",
+     "miniatura": null,
+     "origem": "wikipedia_pt"
+    },
+    {
+     "tipo": "texto",
+     "url": "https://pt.wikipedia.org/wiki/Intelig%C3%AAncia_artificial_simb%C3%B3lica",
+     "titulo": "Inteligência artificial simbólica – Wikipédia, a enciclopédia livre",
+     "trecho": "Objetivos principais Inteligência artificial geral superinteligência artificial Inteligência artificial estreita Agente de IA Agente inteligente Autoaperfeiçoamento recursivo Planejamento Visão computacional Jogos gerais Representação de conhecimento Processamento de linguagem natural Robótica Segurança da inteligência artificial",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/Intelig%C3%AAncia_artificial_simb%C3%B3lica"
+     ],
+     "licenca": "ver página",
+     "relevancia": 1.0,
+     "foco": "titulo",
+     "acesso": "2026-12-06 16:47:46",
+     "sha256": "2f3f3633b3fc3b1cac14df823a2d1cdee99683a8e3cc28040422e0cc32865581",
+     "rodada": 1,
+     "classe": "web",
+     "rota": "direta",
+     "dominio": "pt.wikipedia.org",
+     "descricao_site": "",
+     "miniatura": null,
+     "origem": "wikipedia_pt"
+    },
+    {
+     "tipo": "texto",
+     "url": "https://pt.wikipedia.org/wiki/Intelig%C3%AAncia_artificial_generativa",
+     "titulo": "Inteligência artificial generativa – Wikipédia, a enciclopédia livre",
+     "trecho": "Objetivos principais Inteligência artificial geral superinteligência artificial Inteligência artificial estreita Agente de IA Agente inteligente Autoaperfeiçoamento recursivo Planejamento Visão computacional Jogos gerais Representação de conhecimento Processamento de linguagem natural Robótica Segurança da inteligência artificial",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/Intelig%C3%AAncia_artificial_generativa"
+     ],
+     "licenca": "ver página",
+     "relevancia": 1.0,
+     "foco": "titulo",
+     "acesso": "2026-12-06 16:47:48",
+     "sha256": "658cd9e8e1dbe92bfd0663f8c23085c46019a456255c8b12703f70dedd11b52f",
+     "rodada": 1,
+     "classe": "web",
+     "rota": "direta",
+     "dominio": "pt.wikipedia.org",
+     "descricao_site": "",
+     "miniatura": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Th%C3%A9%C3%A2tre_D%E2%80%99op%C3%A9ra_Spatial.png/1280px-Th%C3%A9%C3%A2tre_D%E2%80%99op%C3%A9ra_Spatial.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+     "origem": "wikipedia_pt"
+    },
+    {
+     "tipo": "texto",
+     "url": "https://pt.wikipedia.org/wiki/Aplica%C3%A7%C3%B5es_da_intelig%C3%AAncia_artificial",
+     "titulo": "Aplicações da inteligência artificial – Wikipédia, a enciclopédia livre",
+     "trecho": "Objetivos principais Inteligência artificial geral superinteligência artificial Inteligência artificial estreita Agente de IA Agente inteligente Autoaperfeiçoamento recursivo Planejamento Visão computacional Jogos gerais Representação de conhecimento Processamento de linguagem natural Robótica Segurança da inteligência artificial",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/Aplica%C3%A7%C3%B5es_da_intelig%C3%AAncia_artificial"
+     ],
+     "licenca": "ver página",
+     "relevancia": 1.0,
+     "foco": "titulo",
+     "acesso": "2026-12-06 16:47:50",
+     "sha256": "2bf59c1056e01c4eae9bc71ffdb7b78b6445ef356863c85c7c022e043ae4505e",
+     "rodada": 1,
+     "classe": "web",
+     "rota": "direta",
+     "dominio": "pt.wikipedia.org",
+     "descricao_site": "",
+     "miniatura": null,
+     "origem": "wikipedia_pt"
+    },
+    {
+     "tipo": "texto",
+     "url": "https://pt.wikipedia.org/wiki/Regula%C3%A7%C3%A3o_da_intelig%C3%AAncia_artificial",
+     "titulo": "Regulação da inteligência artificial – Wikipédia, a enciclopédia livre",
+     "trecho": "Desenvolvimento e uso de sistemas de inteligência artificial[1]",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/Regula%C3%A7%C3%A3o_da_intelig%C3%AAncia_artificial"
+     ],
+     "licenca": "ver página",
+     "relevancia": 1.0,
+     "foco": "titulo",
+     "acesso": "2026-12-06 16:47:54",
+     "sha256": "b2b60b1feea64bfb89f263b6888ce8cb52cf2277d04c64dff9b3ea5fffa273a7",
+     "rodada": 1,
+     "classe": "web",
+     "rota": "direta",
+     "dominio": "pt.wikipedia.org",
+     "descricao_site": "",
+     "miniatura": null,
+     "origem": "wikipedia_pt"
+    },
+    {
+     "tipo": "texto",
+     "url": "https://pt.wikipedia.org/wiki/Engenharia_de_intelig%C3%AAncia_artificial",
+     "titulo": "Engenharia de inteligência artificial – Wikipédia, a enciclopédia livre",
+     "trecho": "Objetivos principais Inteligência artificial geral superinteligência artificial Inteligência artificial estreita Agente de IA Agente inteligente Autoaperfeiçoamento recursivo Planejamento Visão computacional Jogos gerais Representação de conhecimento Processamento de linguagem natural Robótica Segurança da inteligência artificial",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/Engenharia_de_intelig%C3%AAncia_artificial"
+     ],
+     "licenca": "ver página",
+     "relevancia": 1.0,
+     "foco": "titulo",
+     "acesso": "2026-12-06 16:47:58",
+     "sha256": "a98a6263af09d071597622cc92400e9ddff94bbe7f5e140bc69415e355ea8515",
+     "rodada": 1,
+     "classe": "web",
+     "rota": "direta",
+     "dominio": "pt.wikipedia.org",
+     "descricao_site": "",
+     "miniatura": null,
+     "origem": "wikipedia_pt"
+    },
+    {
+     "tipo": "texto",
+     "url": "https://pt.wikipedia.org/wiki/Intelig%C3%AAncia_artificial_na_educa%C3%A7%C3%A3o",
+     "titulo": "Inteligência artificial na educação – Wikipédia, a enciclopédia livre",
+     "trecho": "Uso de inteligência artificial em ambientes de aprendizagem",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/Intelig%C3%AAncia_artificial_na_educa%C3%A7%C3%A3o"
+     ],
+     "licenca": "ver página",
+     "relevancia": 0.75,
+     "foco": "titulo",
+     "acesso": "2026-12-06 16:47:52",
+     "sha256": "d6ad970e18595f9dcf27123a8f4753f2d0c6d6e5c6a463419f2c730968336f13",
+     "rodada": 1,
+     "classe": "web",
+     "rota": "direta",
+     "dominio": "pt.wikipedia.org",
+     "descricao_site": "",
+     "miniatura": null,
+     "origem": "wikipedia_pt"
+    },
+    {
+     "tipo": "texto",
+     "url": "https://pt.wikipedia.org/wiki/Intelig%C3%AAncia_artificial_na_sa%C3%BAde",
+     "titulo": "Inteligência artificial na saúde – Wikipédia, a enciclopédia livre",
+     "trecho": "Informática médica e inteligência artificial",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/Intelig%C3%AAncia_artificial_na_sa%C3%BAde"
+     ],
+     "licenca": "ver página",
+     "relevancia": 0.75,
+     "foco": "titulo",
+     "acesso": "2026-12-06 16:47:57",
+     "sha256": "2516d8569a77467d931d80d86f10a556fef4fcdb6d3a04ef02758b466bbc032f",
+     "rodada": 1,
+     "classe": "web",
+     "rota": "direta",
+     "dominio": "pt.wikipedia.org",
+     "descricao_site": "",
+     "miniatura": "https://upload.wikimedia.org/wikipedia/commons/7/77/X-ray_of_hand%2C_where_bone_age_is_automatically_found_by_BoneXpert_software.jpg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+     "origem": "wikipedia_pt"
+    },
+    {
+     "tipo": "referencia",
+     "url": "https://doi.org/10.21528/cbic2015-038",
+     "titulo": "Ferramenta de Inteligência Artificial para Seleção de Carteiras de Ações no Setor Elétrico",
+     "trecho": "Anais do 12. Congresso Brasileiro de Inteligência Computacional",
+     "fontes": [
+      "crossref"
+     ],
+     "licenca": "metadados CC0 (Crossref)",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:47:18",
+     "baixado": false,
+     "dominio": "doi.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "video",
+     "url": "https://archive.org/details/youtube-GtdnpbaxQbw",
+     "titulo": "INTELIGÊNCIA ARTIFICIAL - O PAVOR DOS JUMENTOS",
+     "trecho": "",
+     "fontes": [
+      "internet_archive_video"
+     ],
+     "licenca": "não informada",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:47:15",
+     "baixado": false,
+     "dominio": "archive.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "video",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d9/Borneo_wildlife_on_the_Kinabatangan_River.webm/Borneo_wildlife_on_the_Kinabatangan_River.webm.240p.vp9.webm",
+     "titulo": "Inteligência artificial generativa – Wikipédia, a enciclopédia livre",
+     "trecho": "",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/Intelig%C3%AAncia_artificial_generativa"
+     ],
+     "licenca": "desconhecida",
+     "pagina": "https://pt.wikipedia.org/wiki/Intelig%C3%AAncia_artificial_generativa",
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:47:50",
+     "baixado": false,
+     "dominio": "upload.wikimedia.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item",
+     "outros_enderecos": [
+      "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d9/Borneo_wildlife_on_the_Kinabatangan_River.webm/Borneo_wildlife_on_the_Kinabatangan_River.webm.360p.mpeg4.mov",
+      "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d9/Borneo_wildlife_on_the_Kinabatangan_River.webm/Borneo_wildlife_on_the_Kinabatangan_River.webm.480p.vp9.webm",
+      "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d9/Borneo_wildlife_on_the_Kinabatangan_River.webm/Borneo_wildlife_on_the_Kinabatangan_River.webm.1080p.vp9.webm"
+     ]
+    },
+    {
+     "tipo": "imagem",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Dall-e_3_%28jan_%2724%29_artificial_intelligence_icon.png/40px-Dall-e_3_%28jan_%2724%29_artificial_intelligence_icon.png?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "titulo": "",
+     "trecho": "",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/Intelig%C3%AAncia_artificial",
+      "https://pt.wikipedia.org/wiki/Intelig%C3%AAncia_artificial_na_educa%C3%A7%C3%A3o",
+      "https://pt.wikipedia.org/wiki/Regula%C3%A7%C3%A3o_da_intelig%C3%AAncia_artificial",
+      "https://pt.wikipedia.org/wiki/Intelig%C3%AAncia_artificial_na_sa%C3%BAde"
+     ],
+     "licenca": "desconhecida",
+     "pagina": "https://pt.wikipedia.org/wiki/Intelig%C3%AAncia_artificial",
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:47:46",
+     "baixado": false,
+     "dominio": "thumb.wikimedia.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "imagem",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Th%C3%A9%C3%A2tre_D%E2%80%99op%C3%A9ra_Spatial.png/1280px-Th%C3%A9%C3%A2tre_D%E2%80%99op%C3%A9ra_Spatial.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+     "titulo": "Inteligência artificial generativa – Wikipédia, a enciclopédia livre",
+     "trecho": "",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/Intelig%C3%AAncia_artificial_generativa"
+     ],
+     "licenca": "desconhecida",
+     "pagina": "https://pt.wikipedia.org/wiki/Intelig%C3%AAncia_artificial_generativa",
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:47:50",
+     "baixado": false,
+     "dominio": "thumb.wikimedia.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "imagem",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Restoration_using_Artificial_intelligence.jpg/250px-Restoration_using_Artificial_intelligence.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "titulo": "",
+     "trecho": "",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/Aplica%C3%A7%C3%B5es_da_intelig%C3%AAncia_artificial"
+     ],
+     "licenca": "desconhecida",
+     "pagina": "https://pt.wikipedia.org/wiki/Aplica%C3%A7%C3%B5es_da_intelig%C3%AAncia_artificial",
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:47:52",
+     "baixado": false,
+     "dominio": "thumb.wikimedia.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "imagem",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/President_Joe_Biden_holds_a_bipartisan_meeting_on_Artificial_Intelligence_%28AI%29_with_Senators_Chuck_Schumer_%28D-NY%29%2C_Martin_Heinrich_%28D-MN%29%2C_Mike_Rounds_%28R-SD%29_and_Todd_Young_%28R-IN%29%2C_Tuesday%2C_October_31%2C_2023%2C_in_the_Oval_Office.jpg/250px-thumbnail.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "titulo": "",
+     "trecho": "",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/Regula%C3%A7%C3%A3o_da_intelig%C3%AAncia_artificial"
+     ],
+     "licenca": "desconhecida",
+     "pagina": "https://pt.wikipedia.org/wiki/Regula%C3%A7%C3%A3o_da_intelig%C3%AAncia_artificial",
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:47:57",
+     "baixado": false,
+     "dominio": "thumb.wikimedia.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "imagem",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/X-ray_of_hand%2C_where_bone_age_is_automatically_found_by_BoneXpert_software.jpg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+     "titulo": "Inteligência artificial na saúde – Wikipédia, a enciclopédia livre",
+     "trecho": "",
+     "fontes": [
+      "https://pt.wikipedia.org/wiki/Intelig%C3%AAncia_artificial_na_sa%C3%BAde"
+     ],
+     "licenca": "desconhecida",
+     "pagina": "https://pt.wikipedia.org/wiki/Intelig%C3%AAncia_artificial_na_sa%C3%BAde",
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:47:58",
+     "baixado": false,
+     "dominio": "upload.wikimedia.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    }
+   ]
+  },
+  {
+   "alvo": "CVM B3 dados abertos demonstrações financeiras",
+   "seg": 62.8,
+   "resumo": {
+    "segundos": 61.39,
+    "paginas_lidas": 8,
+    "achados_por_tipo": {
+     "referencia": 1
+    },
+    "duplicadas_juntadas": 0,
+    "parou_por": "teto de tempo",
+    "por_fonte": {
+     "wikipedia_pt": {
+      "decisao": "lido",
+      "bytes": 3106,
+      "segundos": 0.362,
+      "detalhe": "",
+      "candidatos": 8
+     },
+     "internet_archive_texto": {
+      "decisao": "lido",
+      "bytes": 917,
+      "segundos": 2.856,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "github": {
+      "decisao": "lido",
+      "bytes": 55,
+      "segundos": 2.089,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "commons": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "openverse": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "internet_archive_video": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "commons_video": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "crossref": {
+      "decisao": "lido",
+      "bytes": 32408,
+      "segundos": 2.828,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "openalex": {
+      "decisao": "lido",
+      "bytes": 153504,
+      "segundos": 3.189,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "hacker_news": {
+      "decisao": "lido",
+      "bytes": 496,
+      "segundos": 2.37,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "stackoverflow": {
+      "decisao": "lido",
+      "bytes": 67,
+      "segundos": 2.308,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "gdelt_noticias": {
+      "decisao": "limite_de_taxa",
+      "bytes": 0,
+      "segundos": 19.357,
+      "detalhe": "o site pediu calma (Retry-After: ?); espero e não insisto"
+     },
+     "npm": {
+      "decisao": "lido",
+      "bytes": 8963,
+      "segundos": 2.091,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "gitlab": {
+      "decisao": "lido",
+      "bytes": 2,
+      "segundos": 2.571,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "huggingface": {
+      "decisao": "lido",
+      "bytes": 2,
+      "segundos": 2.209,
+      "detalhe": "",
+      "candidatos": 0
+     }
+    }
+   },
+   "achados": [
+    {
+     "tipo": "referencia",
+     "url": "https://doi.org/10.29327/2169333.6.1-10",
+     "titulo": "Republicação das Demonstrações Financeiras das Empresas Listadas na B3",
+     "trecho": "Revista Multifaces",
+     "fontes": [
+      "openalex"
+     ],
+     "licenca": "metadados CC0 (OpenAlex)",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:48:20",
+     "baixado": false,
+     "dominio": "doi.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    }
+   ]
+  }
+ ],
+ "erros": []
+}

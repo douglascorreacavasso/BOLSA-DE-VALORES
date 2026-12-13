@@ -1,0 +1,1197 @@
+{
+ "consultas": [
+  {
+   "alvo": "FinGPT financial large language model",
+   "seg": 54.7,
+   "resumo": {
+    "segundos": 53.46,
+    "paginas_lidas": 0,
+    "achados_por_tipo": {
+     "referencia": 1,
+     "programa": 9
+    },
+    "duplicadas_juntadas": 1,
+    "parou_por": "a rodada não trouxe nada novo",
+    "por_fonte": {
+     "wikipedia_pt": {
+      "decisao": "lido",
+      "bytes": 200,
+      "segundos": 0.477,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "internet_archive_texto": {
+      "decisao": "lido",
+      "bytes": 724,
+      "segundos": 3.019,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "github": {
+      "decisao": "lido",
+      "bytes": 49633,
+      "segundos": 2.523,
+      "detalhe": "",
+      "candidatos": 8
+     },
+     "commons": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "openverse": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "internet_archive_video": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "commons_video": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "crossref": {
+      "decisao": "lido",
+      "bytes": 31116,
+      "segundos": 2.897,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "openalex": {
+      "decisao": "lido",
+      "bytes": 139746,
+      "segundos": 3.151,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "hacker_news": {
+      "decisao": "lido",
+      "bytes": 5433,
+      "segundos": 2.441,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "stackoverflow": {
+      "decisao": "lido",
+      "bytes": 67,
+      "segundos": 2.361,
+      "detalhe": "",
+      "relaxada": "FinGPT",
+      "candidatos": 1
+     },
+     "gdelt_noticias": {
+      "decisao": "limite_de_taxa",
+      "bytes": 0,
+      "segundos": 13.597,
+      "detalhe": "o site pediu calma (Retry-After: ?); espero e não insisto"
+     },
+     "npm": {
+      "decisao": "lido",
+      "bytes": 8348,
+      "segundos": 2.877,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "gitlab": {
+      "decisao": "lido",
+      "bytes": 2,
+      "segundos": 2.55,
+      "detalhe": "",
+      "relaxada": "FinGPT",
+      "candidatos": 7
+     },
+     "huggingface": {
+      "decisao": "lido",
+      "bytes": 2,
+      "segundos": 2.304,
+      "detalhe": "",
+      "relaxada": "FinGPT financial",
+      "candidatos": 1
+     }
+    }
+   },
+   "achados": [
+    {
+     "tipo": "referencia",
+     "url": "https://doi.org/10.2139/ssrn.4489826",
+     "titulo": "FinGPT: Open-Source Financial Large Language Models",
+     "trecho": "SSRN Electronic Journal",
+     "fontes": [
+      "openalex"
+     ],
+     "licenca": "metadados CC0 (OpenAlex)",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:58:24",
+     "baixado": false,
+     "dominio": "doi.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/AI4Finance-Foundation/FinGPT",
+     "titulo": "AI4Finance-Foundation/FinGPT",
+     "trecho": "FinGPT: Open-Source Financial Large Language Models!  Revolutionize 🔥    We release the trained model on HuggingFace.",
+     "fontes": [
+      "github",
+      "hacker_news"
+     ],
+     "licenca": "MIT",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:58:18",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/AI4Finance-Foundation/FinRobot",
+     "titulo": "AI4Finance-Foundation/FinRobot",
+     "trecho": "FinRobot: An Open-Source AI Agent Platform for Financial Applications using Large Language Models",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "Apache-2.0",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:58:18",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/joeljohn159/FinGPT",
+     "titulo": "joeljohn159/FinGPT",
+     "trecho": "FinOracle is a domain-specific large language model (LLM) fine-tuned for the financial industry. Built on GPT-2, this project uses Supervised Fine-Tuning (SFT) and Reinforcement Learning with Human Feedback (RLHF) to deliver accurate and actionable insights from financial data.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "sem licença declarada",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:58:18",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/MahithaGS/Metrics-Evaluation-Framework-for-Financial-Large-Language-Model",
+     "titulo": "MahithaGS/Metrics-Evaluation-Framework-for-Financial-Large-Language-Model",
+     "trecho": "Developed an India-specific financial benchmark to assess LLMs (FinBERT, FinGPT, BloombergGPT, ChatGPT) using FLAME-Cer and FLAME-Sce frameworks..",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "sem licença declarada",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:58:18",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/FEISTYVIP/FinGPT-Open-Source-Financial-Large-Language-Models-Revolutionize-We-release-the-trained-model-on",
+     "titulo": "FEISTYVIP/FinGPT-Open-Source-Financial-Large-Language-Models-Revolutionize-We-release-the-trained-model-on",
+     "trecho": "FinGPT: Open-Source Financial Large Language Models! Revolutionize 🔥 We release the trained model on HuggingFace",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "MIT",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:58:18",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/Ludwig-H-PW/FinRobot",
+     "titulo": "Ludwig-H-PW/FinRobot",
+     "trecho": "🤖 Analyze financial data effortlessly with FinRobot, an open-source AI agent platform powered by large language models for insightful decision-making.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "Apache-2.0",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:58:18",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/AK47BK/FinGPT",
+     "titulo": "AK47BK/FinGPT",
+     "trecho": "FinGPT: Open-Source Financial Large Language Models!  Revolutionize 🔥    We release the trained model on HuggingFace.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "MIT",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:58:18",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/Army161/FinGPT",
+     "titulo": "Army161/FinGPT",
+     "trecho": "FinGPT: Open-Source Financial Large Language Models!  Revolutionize 🔥    We release the trained model on HuggingFace.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "MIT",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:58:18",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://gitlab.com/ashioyajotham/asof",
+     "titulo": "Victor Ashioya / asof",
+     "trecho": "A quant trading system platform based on FinGPT, demonstrating new applications of large pre-trained Language Models in quantitative finance.",
+     "fontes": [
+      "gitlab"
+     ],
+     "licenca": "ver projeto",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:58:56",
+     "baixado": false,
+     "dominio": "gitlab.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    }
+   ]
+  },
+  {
+   "alvo": "B3 brasil cotações API ações",
+   "seg": 81.8,
+   "resumo": {
+    "segundos": 81.24,
+    "paginas_lidas": 0,
+    "achados_por_tipo": {
+     "referencia": 1
+    },
+    "duplicadas_juntadas": 0,
+    "parou_por": "teto de tempo",
+    "por_fonte": {
+     "wikipedia_pt": {
+      "decisao": "lido",
+      "bytes": 3105,
+      "segundos": 0.398,
+      "detalhe": "",
+      "candidatos": 8
+     },
+     "internet_archive_texto": {
+      "decisao": "lido",
+      "bytes": 858,
+      "segundos": 3.794,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "github": {
+      "decisao": "lido",
+      "bytes": 55,
+      "segundos": 2.31,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "commons": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "openverse": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "internet_archive_video": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "commons_video": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "crossref": {
+      "decisao": "lido",
+      "bytes": 31212,
+      "segundos": 3.022,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "openalex": {
+      "decisao": "lido",
+      "bytes": 120275,
+      "segundos": 3.32,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "hacker_news": {
+      "decisao": "lido",
+      "bytes": 477,
+      "segundos": 2.417,
+      "detalhe": "",
+      "relaxada": "B3",
+      "candidatos": 1
+     },
+     "stackoverflow": {
+      "decisao": "lido",
+      "bytes": 67,
+      "segundos": 2.304,
+      "detalhe": "",
+      "relaxada": "B3 brasil",
+      "candidatos": 1
+     },
+     "gdelt_noticias": {
+      "decisao": "lido",
+      "bytes": 2,
+      "segundos": 18.922,
+      "detalhe": "",
+      "relaxada": "B3 brasil",
+      "candidatos": 1
+     },
+     "npm": {
+      "decisao": "lido",
+      "bytes": 9168,
+      "segundos": 2.913,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "gitlab": {
+      "decisao": "lido",
+      "bytes": 2,
+      "segundos": 2.577,
+      "detalhe": "",
+      "relaxada": "B3 brasil",
+      "candidatos": 8
+     },
+     "huggingface": {
+      "decisao": "lido",
+      "bytes": 2,
+      "segundos": 2.564,
+      "detalhe": "",
+      "relaxada": "B3",
+      "candidatos": 8
+     }
+    }
+   },
+   "achados": [
+    {
+     "tipo": "referencia",
+     "url": "https://doi.org/10.4025/enfoque.v33i3.23054",
+     "titulo": "O efeito dos fundos de private equity nas cotações das ações de empresas com abertura de capital no Brasil entre 2004 a 2007",
+     "trecho": "Enfoque: Reflexão Contábil",
+     "fontes": [
+      "crossref"
+     ],
+     "licenca": "metadados CC0 (Crossref)",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 16:59:16",
+     "baixado": false,
+     "dominio": "doi.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    }
+   ]
+  },
+  {
+   "alvo": "mercado de ações inteligência artificial",
+   "seg": 65.9,
+   "resumo": {
+    "segundos": 65.04,
+    "paginas_lidas": 0,
+    "achados_por_tipo": {
+     "referencia": 1,
+     "video": 1
+    },
+    "duplicadas_juntadas": 0,
+    "parou_por": "teto de tempo",
+    "por_fonte": {
+     "wikipedia_pt": {
+      "decisao": "lido",
+      "bytes": 4058,
+      "segundos": 0.588,
+      "detalhe": "",
+      "candidatos": 8
+     },
+     "internet_archive_texto": {
+      "decisao": "lido",
+      "bytes": 886,
+      "segundos": 2.993,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "github": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "commons": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "openverse": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "internet_archive_video": {
+      "decisao": "lido",
+      "bytes": 1600,
+      "segundos": 2.277,
+      "detalhe": "",
+      "candidatos": 6
+     },
+     "commons_video": {
+      "decisao": "lido",
+      "bytes": 20,
+      "segundos": 0.141,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "crossref": {
+      "decisao": "lido",
+      "bytes": 20247,
+      "segundos": 3.22,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "openalex": {
+      "decisao": "lido",
+      "bytes": 115927,
+      "segundos": 3.536,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "hacker_news": {
+      "decisao": "lido",
+      "bytes": 481,
+      "segundos": 5.103,
+      "detalhe": "",
+      "relaxada": "mercado",
+      "candidatos": 1
+     },
+     "stackoverflow": {
+      "decisao": "lido",
+      "bytes": 67,
+      "segundos": 2.339,
+      "detalhe": "",
+      "relaxada": "mercado artificial",
+      "candidatos": 1
+     },
+     "gdelt_noticias": {
+      "decisao": "lido",
+      "bytes": 52,
+      "segundos": 32.14,
+      "detalhe": "",
+      "erro": "resposta fora do formato esperado: Expecting value: line 1 column 1 (char 0)"
+     },
+     "npm": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "gitlab": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "huggingface": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     }
+    }
+   },
+   "achados": [
+    {
+     "tipo": "referencia",
+     "url": "https://doi.org/10.21528/cbic2015-038",
+     "titulo": "Ferramenta de Inteligência Artificial para Seleção de Carteiras de Ações no Setor Elétrico",
+     "trecho": "Anais do 12. Congresso Brasileiro de Inteligência Computacional",
+     "fontes": [
+      "crossref"
+     ],
+     "licenca": "metadados CC0 (Crossref)",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 17:00:38",
+     "baixado": false,
+     "dominio": "doi.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "video",
+     "url": "https://archive.org/details/youtube-GtdnpbaxQbw",
+     "titulo": "INTELIGÊNCIA ARTIFICIAL - O PAVOR DOS JUMENTOS",
+     "trecho": "",
+     "fontes": [
+      "internet_archive_video"
+     ],
+     "licenca": "não informada",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 17:00:34",
+     "baixado": false,
+     "dominio": "archive.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    }
+   ]
+  },
+  {
+   "alvo": "candlestick chart pattern recognition vision",
+   "seg": 62.2,
+   "resumo": {
+    "segundos": 61.1,
+    "paginas_lidas": 0,
+    "achados_por_tipo": {
+     "referencia": 1,
+     "programa": 3
+    },
+    "duplicadas_juntadas": 0,
+    "parou_por": "teto de tempo",
+    "por_fonte": {
+     "wikipedia_pt": {
+      "decisao": "lido",
+      "bytes": 71,
+      "segundos": 0.299,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "internet_archive_texto": {
+      "decisao": "lido",
+      "bytes": 774,
+      "segundos": 3.249,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "github": {
+      "decisao": "lido",
+      "bytes": 12702,
+      "segundos": 2.422,
+      "detalhe": "",
+      "candidatos": 2
+     },
+     "commons": {
+      "decisao": "lido",
+      "bytes": 14031,
+      "segundos": 0.112,
+      "detalhe": "",
+      "candidatos": 5
+     },
+     "openverse": {
+      "decisao": "lido",
+      "bytes": 69,
+      "segundos": 0.114,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "internet_archive_video": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "commons_video": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "crossref": {
+      "decisao": "lido",
+      "bytes": 43109,
+      "segundos": 3.072,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "openalex": {
+      "decisao": "lido",
+      "bytes": 175351,
+      "segundos": 3.3,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "hacker_news": {
+      "decisao": "lido",
+      "bytes": 459,
+      "segundos": 2.749,
+      "detalhe": "",
+      "relaxada": "candlestick chart",
+      "candidatos": 1
+     },
+     "stackoverflow": {
+      "decisao": "lido",
+      "bytes": 67,
+      "segundos": 2.34,
+      "detalhe": "",
+      "relaxada": "candlestick chart",
+      "candidatos": 1
+     },
+     "gdelt_noticias": {
+      "decisao": "limite_de_taxa",
+      "bytes": 0,
+      "segundos": 26.125,
+      "detalhe": "o site pediu calma (Retry-After: ?); espero e não insisto"
+     },
+     "npm": {
+      "decisao": "lido",
+      "bytes": 9627,
+      "segundos": 2.389,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "gitlab": {
+      "decisao": "lido",
+      "bytes": 2,
+      "segundos": 2.844,
+      "detalhe": "",
+      "relaxada": "candlestick chart",
+      "candidatos": 8
+     },
+     "huggingface": {
+      "decisao": "lido",
+      "bytes": 2,
+      "segundos": 2.241,
+      "detalhe": "",
+      "relaxada": "candlestick",
+      "candidatos": 6
+     }
+    }
+   },
+   "achados": [
+    {
+     "tipo": "referencia",
+     "url": "https://doi.org/10.5281/zenodo.19697761",
+     "titulo": "Empirical Audit of Frontier Vision-Language Models for Candlestick-Chart Pattern Recognition",
+     "trecho": "Zenodo (CERN European Organization for Nuclear Research)",
+     "fontes": [
+      "openalex"
+     ],
+     "licenca": "metadados CC0 (OpenAlex)",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 17:01:47",
+     "baixado": false,
+     "dominio": "doi.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/Harsh-Jain-10/StockVisionPro",
+     "titulo": "Harsh-Jain-10/StockVisionPro",
+     "trecho": "📈 StockVision Pro — AI-powered stock analytics dashboard built with React + Vite. Features live market data for equities, indices, crypto & stocks, candlestick charts with pattern recognition, AI signals, 30-day price forecasts, news sentiment analysis, paper trading portfolio, backtesting engine, stock comparison lab, and an AI chatbot assistant.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "MIT",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 17:01:40",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/NagaSekhar23/Simple-Candlestick-Pattern-Recognition",
+     "titulo": "NagaSekhar23/Simple-Candlestick-Pattern-Recognition",
+     "trecho": "Build a system that uses basic computer vision to detect classic candlestick patterns from stock chart images, generates rule-based trading signals based on these patterns, backtests the strategy on historical price data.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "sem licença declarada",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 17:01:40",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://huggingface.co/rohanjain2312/candlestick-pattern-recognition-system-yolo",
+     "titulo": "rohanjain2312/candlestick-pattern-recognition-system-yolo",
+     "trecho": "object-detection",
+     "fontes": [
+      "huggingface"
+     ],
+     "licenca": "ver ficha do modelo",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 17:02:35",
+     "baixado": false,
+     "dominio": "huggingface.co",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    }
+   ]
+  },
+  {
+   "alvo": "CVM B3 dados abertos demonstrações financeiras",
+   "seg": 61.1,
+   "resumo": {
+    "segundos": 60.41,
+    "paginas_lidas": 0,
+    "achados_por_tipo": {
+     "referencia": 1
+    },
+    "duplicadas_juntadas": 0,
+    "parou_por": "teto de tempo",
+    "por_fonte": {
+     "wikipedia_pt": {
+      "decisao": "lido",
+      "bytes": 3106,
+      "segundos": 0.374,
+      "detalhe": "",
+      "candidatos": 8
+     },
+     "internet_archive_texto": {
+      "decisao": "lido",
+      "bytes": 917,
+      "segundos": 2.876,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "github": {
+      "decisao": "lido",
+      "bytes": 55,
+      "segundos": 2.368,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "commons": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "openverse": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "internet_archive_video": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "commons_video": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "crossref": {
+      "decisao": "lido",
+      "bytes": 32410,
+      "segundos": 3.297,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "openalex": {
+      "decisao": "lido",
+      "bytes": 153505,
+      "segundos": 3.384,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "hacker_news": {
+      "decisao": "lido",
+      "bytes": 483,
+      "segundos": 2.458,
+      "detalhe": "",
+      "relaxada": "CVM B3",
+      "candidatos": 1
+     },
+     "stackoverflow": {
+      "decisao": "lido",
+      "bytes": 67,
+      "segundos": 2.425,
+      "detalhe": "",
+      "relaxada": "CVM B3",
+      "candidatos": 1
+     },
+     "gdelt_noticias": {
+      "decisao": "limite_de_taxa",
+      "bytes": 0,
+      "segundos": 25.489,
+      "detalhe": "o site pediu calma (Retry-After: ?); espero e não insisto"
+     },
+     "npm": {
+      "decisao": "lido",
+      "bytes": 8955,
+      "segundos": 2.943,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "gitlab": {
+      "decisao": "lido",
+      "bytes": 2,
+      "segundos": 2.58,
+      "detalhe": "",
+      "relaxada": "CVM B3",
+      "candidatos": 8
+     },
+     "huggingface": {
+      "decisao": "lido",
+      "bytes": 2,
+      "segundos": 2.217,
+      "detalhe": "",
+      "relaxada": "CVM",
+      "candidatos": 8
+     }
+    }
+   },
+   "achados": [
+    {
+     "tipo": "referencia",
+     "url": "https://doi.org/10.29327/2169333.6.1-10",
+     "titulo": "Republicação das Demonstrações Financeiras das Empresas Listadas na B3",
+     "trecho": "Revista Multifaces",
+     "fontes": [
+      "openalex"
+     ],
+     "licenca": "metadados CC0 (OpenAlex)",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 17:02:49",
+     "baixado": false,
+     "dominio": "doi.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    }
+   ]
+  },
+  {
+   "alvo": "trading agents multi-agent LLM stock trading",
+   "seg": 63.2,
+   "resumo": {
+    "segundos": 62.04,
+    "paginas_lidas": 2,
+    "achados_por_tipo": {
+     "referencia": 1,
+     "programa": 11
+    },
+    "duplicadas_juntadas": 0,
+    "parou_por": "teto de tempo",
+    "por_fonte": {
+     "wikipedia_pt": {
+      "decisao": "lido",
+      "bytes": 883,
+      "segundos": 0.378,
+      "detalhe": "",
+      "candidatos": 2
+     },
+     "internet_archive_texto": {
+      "decisao": "lido",
+      "bytes": 805,
+      "segundos": 2.861,
+      "detalhe": "",
+      "candidatos": 0
+     },
+     "github": {
+      "decisao": "lido",
+      "bytes": 46622,
+      "segundos": 2.856,
+      "detalhe": "",
+      "candidatos": 8
+     },
+     "commons": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "openverse": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "internet_archive_video": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "commons_video": {
+      "decisao": "tipo_nao_pedido",
+      "bytes": 0
+     },
+     "crossref": {
+      "decisao": "lido",
+      "bytes": 32725,
+      "segundos": 2.809,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "openalex": {
+      "decisao": "lido",
+      "bytes": 169477,
+      "segundos": 3.387,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "hacker_news": {
+      "decisao": "lido",
+      "bytes": 44856,
+      "segundos": 2.643,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "stackoverflow": {
+      "decisao": "lido",
+      "bytes": 67,
+      "segundos": 2.356,
+      "detalhe": "",
+      "relaxada": "trading agents",
+      "candidatos": 1
+     },
+     "gdelt_noticias": {
+      "decisao": "limite_de_taxa",
+      "bytes": 0,
+      "segundos": 23.472,
+      "detalhe": "o site pediu calma (Retry-After: ?); espero e não insisto"
+     },
+     "npm": {
+      "decisao": "lido",
+      "bytes": 10797,
+      "segundos": 3.127,
+      "detalhe": "",
+      "candidatos": 1
+     },
+     "gitlab": {
+      "decisao": "lido",
+      "bytes": 2,
+      "segundos": 2.985,
+      "detalhe": "",
+      "relaxada": "trading agents",
+      "candidatos": 8
+     },
+     "huggingface": {
+      "decisao": "lido",
+      "bytes": 2,
+      "segundos": 2.237,
+      "detalhe": "",
+      "relaxada": "trading agents",
+      "candidatos": 3
+     }
+    }
+   },
+   "achados": [
+    {
+     "tipo": "referencia",
+     "url": "https://doi.org/10.48550/arxiv.2412.20138",
+     "titulo": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
+     "trecho": "RePEc: Research Papers in Economics",
+     "fontes": [
+      "openalex"
+     ],
+     "licenca": "metadados CC0 (OpenAlex)",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 17:03:50",
+     "baixado": false,
+     "dominio": "doi.org",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/TradingGoose/TradingGoose.github.io",
+     "titulo": "TradingGoose/TradingGoose.github.io",
+     "trecho": "A Multi-Agents LLM Financial Trading Framework for both individual stock analysis & portfolio management",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "AGPL-3.0",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 17:03:44",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/r2m-ai/trading-bot",
+     "titulo": "r2m-ai/trading-bot",
+     "trecho": "Multi-agent macro trading bot: multi-factor stock scoring, momentum portfolio construction, backtesting vs SPY/Nasdaq, and live Alpaca execution.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "NOASSERTION",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 17:03:44",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/harrypapadakis/StockSim",
+     "titulo": "harrypapadakis/StockSim",
+     "trecho": "💹 StockSim: Multi-Agent LLM Financial Market Simulator — A realistic trading simulation platform for evaluating large language models in dynamic financial environments.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "sem licença declarada",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 17:03:44",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/QuantiaAI/helm-agents",
+     "titulo": "QuantiaAI/helm-agents",
+     "trecho": "多智能体 LLM 股票/加密交易决策台 —— 13 位 AI 分析师研究、辩论、风控压测,收敛出可追溯、可实时观看的交易决策。 | Multi-agent LLM trading desk: 13 AI analysts research, debate & stress-test risk to converge on one traceable, streamed stock/crypto trade decision. Not financial advice.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "Apache-2.0",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 17:03:44",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/r2m-ai/alpha-agent",
+     "titulo": "r2m-ai/alpha-agent",
+     "trecho": "An AI-driven multi-agent trading platform for options trading and stock trends analysis. This project leverages advanced machine learning, real-time market data, and a modular multi-agent framework.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "sem licença declarada",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 17:03:44",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/saketnayak/trading-command-center",
+     "titulo": "saketnayak/trading-command-center",
+     "trecho": "Self-hosted web UI for AI-powered stock & crypto research — multi-agent LLM analysis, live streaming, portfolio tracker, watchlist scheduling, and outcome tracking.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "MIT",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 17:03:44",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://github.com/1carlito/LLM-Stock-Manager",
+     "titulo": "1carlito/LLM-Stock-Manager",
+     "trecho": "Multi-agent trading backtest framework (Rigid): Sentiment, Fundamental, and Valuation agents feed a Reasoning Agent that makes trading decisions; a Portfolio Manager handles allocation. Uses manually curated news data and historical prices to evaluate LLM performance in financial analysis.",
+     "fontes": [
+      "github"
+     ],
+     "licenca": "sem licença declarada",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 17:03:44",
+     "baixado": false,
+     "dominio": "github.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://www.npmjs.com/package/amm-strategy-backtester",
+     "titulo": "amm-strategy-backtester",
+     "trecho": "Write and backtest trading strategies against a multi-agent AMM token market with liquidity and vesting.",
+     "fontes": [
+      "npm"
+     ],
+     "licenca": "ver pacote",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 17:04:23",
+     "baixado": false,
+     "dominio": "www.npmjs.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://gitlab.com/Tallamann7/TradingAgents",
+     "titulo": "Quasi Mang / TradingAgents",
+     "trecho": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
+     "fontes": [
+      "gitlab"
+     ],
+     "licenca": "ver projeto",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 17:04:28",
+     "baixado": false,
+     "dominio": "gitlab.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://gitlab.com/wbohanon/TradingAgents",
+     "titulo": "wbohanon / TradingAgents",
+     "trecho": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
+     "fontes": [
+      "gitlab"
+     ],
+     "licenca": "ver projeto",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 17:04:28",
+     "baixado": false,
+     "dominio": "gitlab.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    },
+    {
+     "tipo": "programa",
+     "url": "https://gitlab.com/grokggg/TradingAgents",
+     "titulo": "grokggg / TradingAgents",
+     "trecho": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
+     "fontes": [
+      "gitlab"
+     ],
+     "licenca": "ver projeto",
+     "pagina": null,
+     "miniatura": null,
+     "relevancia": null,
+     "acesso": "2026-12-06 17:04:28",
+     "baixado": false,
+     "dominio": "gitlab.com",
+     "nota": "só link e metadados; baixar passa pela quarentena item por item"
+    }
+   ]
+  }
+ ],
+ "erros": []
+}
