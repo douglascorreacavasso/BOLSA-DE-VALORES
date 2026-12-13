@@ -56,7 +56,13 @@ function verdict(evidence={}){
 function simulate(records,config,rules){
   const {instrument,source,as_of,initial_cash,period}=config;
   check(positive(initial_cash)&&Number.isInteger(period)&&period>=2&&period<=250,'parâmetros inválidos');
-  const bars=asOf(records,{instrument,source,at:as_of});
+  const snapshot=asOf(records,{instrument,source,at:as_of});
+  // Não usar revisões futuras como preços históricos de execução ou marcação.
+  const bars=snapshot.map(b=>{
+    const original=asOf(records,{instrument,source,at:b.close_at}).find(x=>x.open_at===b.open_at);
+    check(original&&original.synthetic&&b.synthetic,'barra sem versão contemporânea sintética');
+    return original;
+  });
   check(bars.length>=period+2,'histórico insuficiente');
   for(let i=1;i<bars.length;i++)check(bars[i-1].close_at<bars[i].open_at,'barras sobrepostas');
   check(bars.every(b=>b.synthetic),'somente dados sintéticos nesta versão');
@@ -64,9 +70,10 @@ function simulate(records,config,rules){
   for(let i=0;i<bars.length;i++){
     const b=bars[i];
     if(pending&&pending.at<b.open_at){
-      const rate=costAt(rules,b.open_at).bps/10000;
+      const changing=(pending.long&&qty===0)||(!pending.long&&qty>0);
+      const rate=changing?costAt(rules,b.open_at).bps/10000:0;
       if(pending.long&&qty===0){
-        qty=cash/(b.open*(1+rate));const cost=qty*b.open*rate;fees+=cost;cash=0;
+        qty=(cash/b.open)/(1+rate);check(positive(qty),'quantidade fora da faixa numérica');const cost=qty*b.open*rate;fees+=cost;cash=0;
         trades.push({side:'entrada_ficticia',signal_at:pending.at,execution_at:b.open_at,price:b.open,qty,fee:cost});
       }else if(!pending.long&&qty>0){
         const cost=qty*b.open*rate;cash=qty*b.open-cost;fees+=cost;
@@ -84,8 +91,8 @@ function simulate(records,config,rules){
       pending={at:b.close_at,long:tail[tail.length-1].close>mean};
     }
   }
-  const final=equity[equity.length-1];
-  return {kind:'simulacao_sintetica',initial_cash,final_equity:final,return_fraction:final/initial_cash-1,fees,position_units:qty,mark_to_market:true,taxes_included:false,trades,equity,max_drawdown:drawdown(equity),verdict:verdict({kind:'simulacao_sintetica'})};
+  const final=equity[equity.length-1];check(Number.isFinite(final/initial_cash)&&nonnegative(fees),'retorno fora da faixa numérica');
+  return {kind:'simulacao_sintetica',price_basis:'versao_contemporanea_ao_fechamento_sintetico',initial_cash,final_equity:final,return_fraction:final/initial_cash-1,fees,position_units:qty,mark_to_market:true,taxes_included:false,trades,equity,max_drawdown:drawdown(equity),verdict:verdict({kind:'simulacao_sintetica'})};
 }
 // LENTE: contrato de evidência; não substitui Ocrota nem executa OCR.
 function evidence(raw){

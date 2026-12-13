@@ -1,0 +1,33 @@
+'use strict';
+// Requer Node >= 22.13 com node:sqlite. Bancos separados por programa.
+const {DatabaseSync}=require('node:sqlite');
+const {createHash}=require('node:crypto');
+const {makeJournal}=require('./journal.cjs');
+const {makeBar,ingest,asOf}=require('./pregao-core.cjs');
+function connect(path){
+  if(typeof path!=='string'||!path.trim())throw Error('caminho obrigatório');
+  const db=new DatabaseSync(path);
+  db.exec('PRAGMA busy_timeout=5000; PRAGMA journal_mode=WAL; PRAGMA synchronous=FULL;');
+  return db;
+}
+function tx(db,fn){db.exec('BEGIN IMMEDIATE');try{const v=fn();db.exec('COMMIT');return v}catch(e){db.exec('ROLLBACK');throw e}}
+function openAtalaia(path){
+  const db=connect(path);
+  db.exec("CREATE TABLE IF NOT EXISTS bars (instrument TEXT NOT NULL, source TEXT NOT NULL, open_at TEXT NOT NULL, known_at TEXT NOT NULL, collected_at TEXT NOT NULL, body TEXT NOT NULL, PRIMARY KEY(instrument,source,open_at,known_at,collected_at));");
+  const peers=db.prepare('SELECT body FROM bars WHERE instrument=? AND source=? AND open_at=?');
+  const insert=db.prepare('INSERT INTO bars VALUES (?,?,?,?,?,?)');
+  const history=db.prepare('SELECT body FROM bars WHERE instrument=? AND source=? AND known_at<=? AND collected_at<=?');
+  const parse=rows=>rows.map(r=>makeBar(JSON.parse(r.body)));
+  return {put(raw){const b=makeBar(raw);return tx(db,()=>{const old=parse(peers.all(b.instrument,b.source,b.open_at));const next=ingest(old,b);if(next===old)return false;insert.run(b.instrument,b.source,b.open_at,b.known_at,b.collected_at,JSON.stringify(b));return true})},
+    query(q){asOf([],q);return asOf(parse(history.all(q.instrument,q.source,q.at,q.at)),q)},close(){db.close()}};
+}
+function openSentinela(path){
+  const db=connect(path);
+  db.exec("CREATE TABLE IF NOT EXISTS journal (seq INTEGER PRIMARY KEY, body TEXT NOT NULL); CREATE TRIGGER IF NOT EXISTS journal_no_update BEFORE UPDATE ON journal BEGIN SELECT RAISE(ABORT,'append only'); END; CREATE TRIGGER IF NOT EXISTS journal_no_delete BEFORE DELETE ON journal BEGIN SELECT RAISE(ABORT,'append only'); END;");
+  const select=db.prepare('SELECT seq,body FROM journal ORDER BY seq');
+  const read=()=>select.all().map(x=>{const row=JSON.parse(x.body);if(x.seq!==row.seq)throw Error('sequência divergente');return row});
+  const insert=db.prepare('INSERT INTO journal VALUES (?,?)');
+  const journal=makeJournal(s=>createHash('sha256').update(s,'utf8').digest('hex'));
+  return {append({kind,payload}){return tx(db,()=>{const row=journal.append(read(),{kind,payload,recorded_at:new Date().toISOString()});insert.run(row.seq,JSON.stringify(row));return row})},verify(checkpoint){try{return journal.verify(read(),checkpoint)}catch(e){return {ok:false,error:e.message}}},read,close(){db.close()}};
+}
+module.exports={openAtalaia,openSentinela};

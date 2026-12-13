@@ -31,3 +31,10 @@ Resultado nesta rodada:
 ```
 
 Execução via JavaScript V8 das funções e do harness publicados; Node CLI, navegador, cinco processos, persistência, performance e multiplataforma NÃO TESTADOS. Próximos gates: inventário interno/licenças dos ZIPs, SQLite, integração Pesquisador e contrato de disponibilidade histórica, Sentinela independente, diário com hash, holdout e custos tributários versionados, UI real e instaladores. Preservar arquitetura original e protótipo.
+
+## Evolução 2 — persistência e correção temporal (13/12/2026)
+
+- Corrigido defeito: a versão revisada no fim do backtest podia mudar retroativamente preços de execução e patrimônio. Agora a série sintética exige versão contemporânea ao fechamento; rejeita lacunas. Não representa cotação observada na abertura real; execução continua em replay sintético, sem tributo ou slippage. Custos exigidos apenas quando há operação fictícia; proteção de faixa numérica.
+- Atalaia: adaptador SQLite com chave composta, transações, idempotência, consulta temporal. Sentinela: diário append-only via API, transações, SHA-256 e checkpoint verificável, triggers contra UPDATE/DELETE. Usar arquivos de banco separados. Não é imutabilidade contra administrador do banco; checkpoint deve ser guardado fora do banco. Relógio regressivo recusa append. Verificação completa por append tem custo linear; ainda sem escala homologada.
+- Node 22.13+ com node:sqlite é requisito de desenvolvimento do adaptador; ainda sem runtime empacotado. Teste de integração em disco criado, NÃO executado nesta rodada. Sem cinco serviços independentes, integração externa ou extração dos ZIPs.
+- Resultados efetivos: regressão anterior 300023 verificações; nova bateria 100000 ciclos e 200009 verificações; zero falhas. Novo teste exercita cadeia com hash de teste NÃO criptográfico, não prova SHA-256 nem persistência. Reproduzir: node testes/core.test.cjs; node testes/journal.test.cjs; node testes/storage.test.cjs (este último ainda pendente de execução).
