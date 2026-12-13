@@ -19,7 +19,7 @@
     '.tour-capa{position:fixed;inset:0;z-index:9000;background:transparent}',
     '.tour-foco{position:fixed;z-index:9001;border-radius:12px;pointer-events:none;box-shadow:0 0 0 9999px rgba(10,8,24,.60),0 0 0 3px var(--tour-acc,#e8c872);transition:all .25s ease}',
     '.tour-foco.sem{box-shadow:0 0 0 9999px rgba(10,8,24,.60);border-radius:0}',
-    ".tour-bal{position:fixed;z-index:9002;width:340px;max-width:calc(100vw - 24px);padding:14px 16px 12px;border-radius:14px;background:var(--tour-bg,#f4ead2);color:var(--tour-fg,#2b2135);box-shadow:0 10px 30px rgba(0,0,0,.5);font:15px/1.45 'Segoe UI',system-ui,sans-serif}",
+    ".tour-bal{position:fixed;z-index:9002;width:340px;max-width:calc(100vw - 24px);max-height:calc(100vh - 24px);box-sizing:border-box;overflow:auto;overscroll-behavior:contain;padding:14px 16px 12px;border-radius:14px;background:var(--tour-bg,#f4ead2);color:var(--tour-fg,#2b2135);box-shadow:0 10px 30px rgba(0,0,0,.5);font:15px/1.45 'Segoe UI',system-ui,sans-serif}",
     ".tour-bal h3{margin:0 0 6px;font:600 17px/1.3 'Segoe UI',system-ui,sans-serif;color:var(--tour-fg,#2b2135)}",
     '.tour-bal p{margin:0 0 10px}',
     '.tour-bal .tour-meta{font-size:12.5px;opacity:.75;margin-bottom:6px}',
@@ -27,7 +27,7 @@
     '.tour-bal .tour-dicas{margin:0 0 10px;padding:0;list-style:none}',
     '.tour-bal .tour-dicas li{display:inline-block;margin:0 6px 6px 0;padding:3px 11px;border-radius:999px;background:rgba(43,33,53,.10);font-size:14px}',
     '.tour-bal .tour-rot{font-size:13px;opacity:.75;margin:0 0 4px}',
-    '.tour-bal .tour-bts{display:flex;gap:8px;justify-content:space-between;align-items:center}',
+    '.tour-bal .tour-bts{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center}',
     '.tour-bal button{font:inherit;font-size:14px;padding:7px 14px;border-radius:9px;border:1px solid rgba(43,33,53,.35);background:rgba(43,33,53,.06);color:inherit;cursor:pointer}',
     '.tour-bal button.principal{background:var(--tour-fg,#2b2135);color:var(--tour-bg,#f4ead2);border-color:transparent}',
     '.tour-bal button:hover{filter:brightness(1.08)}',
@@ -58,7 +58,7 @@
     else if (lado === 'cima') { x = rect.left + rect.width / 2 - bw / 2; y = rect.top - bh - 16; }
     else if (lado === 'direita') { x = rect.right + 16; y = rect.top + rect.height / 2 - bh / 2; }
     else { x = rect.left - bw - 16; y = rect.top + rect.height / 2 - bh / 2; }
-    x = Math.min(Math.max(m, x), W - bw - m); y = Math.min(Math.max(m, y), H - bh - m);
+    x = Math.max(m, Math.min(Math.max(m, x), W - bw - m)); y = Math.max(m, Math.min(Math.max(m, y), H - bh - m));
     bal.style.left = x + 'px'; bal.style.top = y + 'px';
     // seta: aponta para o centro do alvo, presa à borda do balão
     const cx = Math.min(Math.max(x + 22, rect.left + rect.width / 2), x + bw - 22), cy = Math.min(Math.max(y + 22, rect.top + rect.height / 2), y + bh - 22);
@@ -71,12 +71,12 @@
 
   async function mostrar(i) {
     const T = ativo; if (!T) return;
-    const def = registro[T.nome], p = def.passos[i];
+    const def = registro[T.nome], p = def.passos[i]; if (!p) return;
     T.i = i;
     const sessao = T.sessao = (T.sessao || 0) + 1;
     if (p.antes) { try { await p.antes(); } catch (e) { /* segue mesmo assim */ } }
     let el = (p.alvo === null || p.alvo === undefined) ? null : await esperarAlvo(p.alvo, p.antes ? 3000 : 1500);     // 01/12: passo sem alvo (balão no centro) não espera
-    if (!ativo || ativo.sessao !== sessao) return;            // o usuário andou ou saiu enquanto esperava
+    if (ativo !== T || T.sessao !== sessao) return;            // o usuário andou ou saiu enquanto esperava
     let r = null;
     if (el) {
       el.scrollIntoView({ block: 'center', inline: 'nearest' });
@@ -87,7 +87,7 @@
         const novo = achar(p.alvo);
         if (visivel(novo)) { el = novo; const q = novo.getBoundingClientRect(); const marca = [q.left, q.top, q.width, q.height].map(Math.round).join(','); if (marca === ant) break; ant = marca; }
       }
-      if (!ativo || ativo.sessao !== sessao) return;
+      if (ativo !== T || T.sessao !== sessao) return;
       r = visivel(el) ? el.getBoundingClientRect() : null;
     }
     const pad = 6;
@@ -130,6 +130,8 @@
     balao() { return ativo ? ativo.el.bal : null; },
     async iniciar(nome, desde) {
       if (!registro[nome]) throw new Error('tour desconhecido: ' + nome);
+      const total = registro[nome].passos.length;
+      if (!total || (desde !== undefined && (!Number.isInteger(desde) || desde < 0 || desde >= total))) throw new RangeError('passo inválido');
       Tour.sair();
       injetarCss();
       const capa = document.createElement('div'); capa.className = 'tour-capa'; capa.setAttribute('role', 'dialog'); capa.setAttribute('aria-label', 'Passo a passo');
@@ -156,13 +158,22 @@
       for (let i = 0; i < def.passos.length; i++) {
         const p = def.passos[i];
         if (p.antes) { try { await p.antes(); } catch (e) { faltam.push({ i: i + 1, titulo: p.titulo, erro: 'antes falhou: ' + e.message }); continue; } }
+        if (p.alvo === null || p.alvo === undefined) continue;
         const el = await esperarAlvo(p.alvo, 3000);
         if (!el) faltam.push({ i: i + 1, titulo: p.titulo, alvo: String(p.alvo), semAlvo: !!p.semAlvo });
       }
       return faltam;
     },
   };
-  function reposicionar() { if (ativo) mostrar(ativo.i); }
+  function reposicionar() {
+    if (!ativo) return;
+    const p = registro[ativo.nome].passos[ativo.i], el = achar(p.alvo);
+    const r = visivel(el) ? el.getBoundingClientRect() : null;
+    const {bal,seta,foco} = ativo.el;
+    if (r) { foco.className = 'tour-foco'; foco.style.cssText = 'left:'+(r.left-6)+'px;top:'+(r.top-6)+'px;width:'+(r.width+12)+'px;height:'+(r.height+12)+'px'; }
+    else { foco.className = 'tour-foco sem'; foco.style.cssText = 'left:0;top:0;width:0;height:0'; }
+    posicionar(bal,seta,r);
+  }
   function teclas(ev) {
     if (!ativo) return;
     const def = registro[ativo.nome];
