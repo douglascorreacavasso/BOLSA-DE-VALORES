@@ -1,0 +1,51 @@
+'use strict';
+// Contrato HTTP v1: cinco donos de domínio. Somente estudo sintético.
+const PORTS=Object.freeze({plenario:47950,atalaia:47951,lente:47952,provador:47953,sentinela:47954});
+const VERSION=1;
+class ApiError extends Error{constructor(status,message){super(message);this.status=status}}
+function assert(ok,msg){if(!ok)throw new ApiError(400,msg)}
+function obj(x){assert(x&&typeof x==='object'&&!Array.isArray(x),'objeto JSON obrigatório');return x}
+function fields(x,keys){obj(x);assert(Object.keys(x).every(k=>keys.includes(k)),'campo não permitido');return x}
+function query(x){fields(x,['instrument','source','at']);assert(typeof x.instrument==='string'&&x.instrument.length<=128&&typeof x.source==='string'&&x.source.length<=128,'identificador inválido');return x}
+function envelope(role,data){return {api_version:VERSION,service:role,data}}
+function costRule(){return {id:'fixture-bps-10-v1',kind:'illustrative',from:'2000-01-01T00:00:00.000Z',until:'2100-01-01T00:00:00.000Z',bps:10}}
+function makeRouter(role,{core,store,peer}){
+ if(!Object.hasOwn(PORTS,role))throw Error('serviço desconhecido');
+ return async(method,path,body)=>{
+   if(method==='GET'&&path==='/health')return envelope(role,{status:'online',real_money:false,scope:'experimental'});
+   if(method!=='POST')throw new ApiError(404,'rota inexistente');
+   let result;
+   if(role==='atalaia'&&path==='/v1/bars/put'){
+     const b=core.makeBar(body);assert(b.synthetic===true,'somente dados sintéticos');result={inserted:store.put(b)};
+   }else if(role==='atalaia'&&['/v1/bars/query','/v1/bars/revisions'].includes(path)){
+     const rows=path.endsWith('revisions')?store.revisions(query(body)):store.query(query(body));
+     assert(rows.length<=2000,'consulta excede limite de 2000 registros');result={rows};
+   }else if(role==='sentinela'&&path==='/v1/costs'){
+     fields(body,[]);result={rules:[costRule()],taxes_included:false};
+   }else if(role==='sentinela'&&path==='/v1/verdict'){
+     fields(body,[]);result=core.verdict({kind:'simulacao_sintetica'});
+   }else if(role==='sentinela'&&path==='/v1/journal/append'){
+     fields(body,['kind','payload']);result=store.append(body);
+   }else if(role==='sentinela'&&path==='/v1/journal/verify'){
+     fields(body,['checkpoint']);result=store.verify(body.checkpoint);
+   }else if(role==='lente'&&path==='/v1/evidence'){
+     fields(body,['document_id','source','license','text','page','confidence']);
+     assert(typeof body.text==='string'&&body.text.length<=65536,'texto excede limite ou inválido');
+     result=core.evidence(body);
+   }else if(role==='provador'&&path==='/v1/simulate'){
+     const cfg=fields(body,['instrument','source','as_of','initial_cash','period']);
+     const [dataset,costs]=await Promise.all([peer('atalaia','/v1/bars/revisions',query({instrument:cfg.instrument,source:cfg.source,at:cfg.as_of})),peer('sentinela','/v1/costs',{})]);
+     assert(Array.isArray(dataset.rows)&&dataset.rows.length<=2000,'histórico inválido ou excessivo');
+     result=core.simulate(dataset.rows,cfg,costs.rules);
+     const veto=await peer('sentinela','/v1/verdict',{});
+     if(veto.approved!==false||veto.status!=='NAO_HOMOLOGADO')throw new ApiError(503,'veto independente inválido');
+     result={...result,verdict:veto};
+   }else if(role==='plenario'&&path==='/v1/study'){
+     const cfg=fields(body,['instrument','source','as_of','initial_cash','period']);
+     const proof=await peer('provador','/v1/simulate',cfg);
+     result={...core.assemble({proof}),proof,approved:false,real_money:false};
+   }else throw new ApiError(404,'rota inexistente');
+   return envelope(role,result);
+ };
+}
+module.exports={PORTS,VERSION,ApiError,makeRouter};

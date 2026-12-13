@@ -19,6 +19,7 @@ function openAtalaia(path){
   const history=db.prepare('SELECT body FROM bars WHERE instrument=? AND source=? AND known_at<=? AND collected_at<=?');
   const parse=rows=>rows.map(r=>makeBar(JSON.parse(r.body)));
   return {put(raw){const b=makeBar(raw);return tx(db,()=>{const old=parse(peers.all(b.instrument,b.source,b.open_at));const next=ingest(old,b);if(next===old)return false;insert.run(b.instrument,b.source,b.open_at,b.known_at,b.collected_at,JSON.stringify(b));return true})},
+    revisions(q){asOf([],q);return parse(history.all(q.instrument,q.source,q.at,q.at))},
     query(q){asOf([],q);return asOf(parse(history.all(q.instrument,q.source,q.at,q.at)),q)},close(){db.close()}};
 }
 function openSentinela(path){

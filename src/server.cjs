@@ -1,0 +1,66 @@
+'use strict';
+const http=require('node:http'),crypto=require('node:crypto'),path=require('node:path'),fs=require('node:fs');
+const {PORTS,VERSION,ApiError,makeRouter}=require('./routes.cjs');
+const core=require('./pregao-core.cjs');
+const MAX=256*1024, RESPONSE_MAX=4*1024*1024;
+function validToken(token){return typeof token==='string'&&/^[a-f0-9]{64}$/.test(token)}
+function authorized(header,token){if(typeof header!=='string'||header.length!==71)return false;return crypto.timingSafeEqual(Buffer.from(header),Buffer.from('Bearer '+token))}
+function readBody(req,limit){
+ return new Promise((resolve,reject)=>{
+   let size=0,chunks=[],done=false;
+   req.on('data',chunk=>{if(done)return;size+=chunk.length;if(size>limit){done=true;chunks=[];reject(new ApiError(413,'corpo muito grande'));req.resume()}else chunks.push(chunk)});
+   req.on('end',()=>{if(!done){done=true;resolve(Buffer.concat(chunks).toString('utf8'))}});
+   req.on('error',()=>{if(!done){done=true;reject(new ApiError(400,'leitura interrompida'))}});
+   req.on('aborted',()=>{if(!done){done=true;reject(new ApiError(400,'requisição interrompida'))}});
+ });
+}
+function makePeer(token,ports=PORTS){
+ return async(role,route,data)=>{
+   if(!Object.hasOwn(ports,role)||!route.startsWith('/v1/'))throw new ApiError(503,'destino inválido');
+   try{
+     const r=await fetch('http://127.0.0.1:'+ports[role]+route,{method:'POST',headers:{authorization:'Bearer '+token,'content-type':'application/json'},body:JSON.stringify(data),signal:AbortSignal.timeout(4000),redirect:'error'});
+     if(!r.ok||!r.body)throw Error('resposta inválida');
+     let size=0;const chunks=[];for await(const chunk of r.body){size+=chunk.byteLength;if(size>RESPONSE_MAX)throw Error('resposta excessiva');chunks.push(Buffer.from(chunk))}
+     const v=JSON.parse(Buffer.concat(chunks).toString('utf8'));
+     if(v.api_version!==VERSION||v.service!==role||!Object.hasOwn(v,'data'))throw Error('contrato incompatível');
+     return v.data;
+   }catch(e){throw new ApiError(503,'serviço dependente indisponível: '+role)}
+ };
+}
+function createServer(role,{token,store,peer,port=PORTS[role]}){
+ if(!validToken(token))throw Error('PREGAO_TOKEN deve conter 64 caracteres hexadecimais');
+ const dispatch=makeRouter(role,{core,store,peer:peer||makePeer(token)});
+ const server=http.createServer({requestTimeout:8000,headersTimeout:5000,maxHeaderSize:8192},async(req,res)=>{
+   const send=(status,data)=>{if(res.destroyed||res.writableEnded)return;const json=JSON.stringify(data);res.writeHead(status,{'content-type':'application/json; charset=utf-8','cache-control':'no-store','x-content-type-options':'nosniff'});res.end(json)};
+   try{
+     if(req.headers.host!=='127.0.0.1:'+server.address().port)throw new ApiError(403,'host não permitido');
+     if(req.headers.origin)throw new ApiError(403,'origem de navegador não permitida');
+     if(!authorized(req.headers.authorization,token))throw new ApiError(401,'não autorizado');
+     let data={};
+     if(req.method==='POST'){
+       if((req.headers['content-type']||'').split(';')[0].trim().toLowerCase()!=='application/json')throw new ApiError(415,'JSON obrigatório');
+       try{data=JSON.parse(await readBody(req,MAX))}catch(e){if(e instanceof ApiError)throw e;throw new ApiError(400,'JSON inválido')}
+     }
+     const result=await dispatch(req.method,req.url,data);
+     send(200,result);
+   }catch(e){const status=e instanceof ApiError?e.status:e instanceof TypeError?400:500;send(status,{api_version:VERSION,service:role,error:status===500?'falha interna':e.message})}
+ });
+ server.maxConnections=32;
+ server.setTimeout(10000,s=>s.destroy());
+ return {server,listen:()=>new Promise((resolve,reject)=>{server.once('error',reject);server.listen(port,'127.0.0.1',()=>{server.removeListener('error',reject);resolve(server.address().port)})}),close:()=>new Promise((resolve,reject)=>server.close(e=>e?reject(e):resolve()))};
+}
+if(require.main===module){
+ const role=process.argv[2],token=process.env.PREGAO_TOKEN;
+ if(!Object.hasOwn(PORTS,role)||!validToken(token)){console.error('Informe serviço válido e PREGAO_TOKEN');process.exit(2)}
+ let store;
+ if(['atalaia','sentinela'].includes(role)){
+   const dir=process.env.PREGAO_DATA_DIR;if(!dir){console.error('PREGAO_DATA_DIR obrigatório');process.exit(2)}
+   fs.mkdirSync(dir,{recursive:true,mode:0o700});
+   const storage=require('./storage.cjs');store=(role==='atalaia'?storage.openAtalaia:storage.openSentinela)(path.join(dir,role+'.sqlite'));
+ }
+ const app=createServer(role,{token,store});
+ app.listen().then(p=>console.log(role+' em 127.0.0.1:'+p)).catch(e=>{console.error(e.message);store?.close();process.exitCode=1});
+ let stopping=false;const stop=async()=>{if(stopping)return;stopping=true;try{await app.close()}finally{store?.close()}};
+ process.on('SIGINT',stop);process.on('SIGTERM',stop);
+}
+module.exports={createServer,makePeer};
