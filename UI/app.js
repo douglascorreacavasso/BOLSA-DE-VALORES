@@ -1,0 +1,26 @@
+'use strict';
+const $=id=>document.getElementById(id),token=location.hash.slice(1);
+history.replaceState(null,'',location.pathname);
+const money=n=>new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(n);
+const pct=n=>new Intl.NumberFormat('pt-BR',{style:'percent',maximumFractionDigits:2}).format(n);
+const valid=/^[a-f0-9]{64}$/.test(token);
+$('run').disabled=!valid;
+$('status').textContent=valid?'Sessão pronta. Execute um estudo fictício.':'Abra o link privado exibido pelo iniciador. A sessão não é armazenada.';
+function render(result){
+ const p=result.study.proof;
+ $('equity').textContent=money(p.final_equity);$('return').textContent=pct(p.return_fraction);$('risk').textContent=pct(p.max_drawdown);$('fees').textContent=money(p.fees);
+ $('verdict').textContent=p.verdict.status+' — nenhuma aprovação operacional';
+ $('missing').replaceChildren(...p.verdict.missing.map(m=>{const li=document.createElement('li');li.textContent=m;return li}));
+ const vals=p.equity,lo=Math.min(...vals),hi=Math.max(...vals),span=hi-lo||1;
+ const poly=document.createElementNS('http://www.w3.org/2000/svg','polyline');poly.setAttribute('points',vals.map((v,i)=>(20+760*i/Math.max(1,vals.length-1))+','+(200-180*(v-lo)/span)).join(' '));poly.setAttribute('stroke','#e9c575');poly.setAttribute('stroke-width','3');poly.setAttribute('fill','none');$('chart').replaceChildren(poly);
+ $('chart-summary').textContent='Mínimo '+money(lo)+' · Máximo '+money(hi)+' · '+vals.length+' pontos sintéticos.';
+ $('trades').replaceChildren(...p.trades.map(t=>{const tr=document.createElement('tr');for(const v of [t.side,t.signal_at,t.execution_at,money(t.price),money(t.fee)]){const td=document.createElement('td');td.textContent=v;tr.append(td)}return tr}));
+ $('results').hidden=false;
+}
+$('study').addEventListener('submit',async e=>{
+ e.preventDefault();if(!valid)return;$('run').disabled=true;$('results').hidden=true;$('status').textContent='Processando estudo pelos serviços locais...';
+ try{
+  const r=await fetch('/ui/demo',{method:'POST',headers:{authorization:'Bearer '+token,'content-type':'application/json'},body:JSON.stringify({period:Number($('period').value),initial_cash:Number($('capital').value)}),signal:AbortSignal.timeout(60000)});
+  const data=await r.json();if(!r.ok)throw Error(data.error||'serviço indisponível');render(data);$('status').textContent='Estudo concluído. Resultado fictício e não homologado.';
+ }catch(e){$('status').textContent='Não foi possível concluir: '+e.message}finally{$('run').disabled=false}
+});

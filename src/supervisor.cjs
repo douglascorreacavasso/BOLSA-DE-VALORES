@@ -16,7 +16,7 @@ async function startStack({dataDir,log=console.log,onFailure=()=>{}}={}){
  if(typeof dataDir!=='string'||!dataDir.trim())throw Error('diretório obrigatório');
  // Nenhuma chave gravada em arquivo, log ou argumento de linha de comando.
  fs.mkdirSync(dataDir,{recursive:true,mode:0o700});
- const token=randomBytes(32).toString('hex'),children=new Map();
+ const token=randomBytes(32).toString('hex'),uiToken=randomBytes(32).toString('hex'),children=new Map();
  let stopping=false,stopPromise=null,failure=null,timer=null,checking=false;
  function stop(){
   if(stopPromise)return stopPromise;
@@ -40,7 +40,7 @@ async function startStack({dataDir,log=console.log,onFailure=()=>{}}={}){
  try{
   for(const role of ORDER){
    if(stopping)throw failure||Error('inicialização cancelada');
-   const child=fork(path.join(__dirname,'server.cjs'),[role],{env:{...process.env,PREGAO_TOKEN:token,PREGAO_DATA_DIR:path.resolve(dataDir)},stdio:['ignore','inherit','inherit','ipc']});
+   const child=fork(path.join(__dirname,'server.cjs'),[role],{env:{...process.env,PREGAO_TOKEN:token,PREGAO_UI_TOKEN:role==='plenario'?uiToken:'',PREGAO_DATA_DIR:path.resolve(dataDir)},stdio:['ignore','inherit','inherit','ipc']});
    children.set(role,child);
    child.on('error',e=>fail(role,e.code||'falha do processo'));
    child.once('exit',(code,signal)=>fail(role,'processo encerrou ('+(signal||code)+')'));
@@ -54,7 +54,7 @@ async function startStack({dataDir,log=console.log,onFailure=()=>{}}={}){
    if(stopping||checking)return;checking=true;
    try{for(const role of ORDER){if(stopping)break;if(!await healthy(role,token)){fail(role,'health indisponível');break}}}finally{checking=false}
   },3000);
-  return {token,children,stop,get failure(){return failure}};
+  return {token,uiUrl:'http://127.0.0.1:'+PORTS.plenario+'/ui/#'+uiToken,children,stop,get failure(){return failure}};
  }catch(e){await stop();throw e}
 }
 if(require.main===module){
@@ -62,6 +62,6 @@ if(require.main===module){
  let stack,interrupted=false;
  function interrupt(){interrupted=true;if(stack)void stack.stop()}
  process.on('SIGINT',interrupt);process.on('SIGTERM',interrupt);
- startStack({dataDir:dir,onFailure:()=>{process.exitCode=1}}).then(s=>{stack=s;if(interrupted)return s.stop();console.log('PREGÃO experimental: cinco serviços iniciados. Ctrl+C encerra. Sem dinheiro real.')}).catch(e=>{console.error(e.message);process.exitCode=1});
+ startStack({dataDir:dir,onFailure:()=>{process.exitCode=1}}).then(s=>{stack=s;if(interrupted)return s.stop();console.log('PREGÃO experimental: cinco serviços iniciados. Ctrl+C encerra. Sem dinheiro real.');console.log('Painel local de desenvolvimento (link privado desta sessão): '+s.uiUrl)}).catch(e=>{console.error(e.message);process.exitCode=1});
 }
 module.exports={startStack,healthy,ORDER};

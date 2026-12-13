@@ -1,6 +1,6 @@
 {
   "name": "pregao",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "private": true,
   "description": "PREGÃO — base experimental local, somente simulação",
   "engines": {
@@ -8,7 +8,7 @@
   },
   "scripts": {
     "start": "node src/supervisor.cjs",
-    "test": "node testes/core.test.cjs && node testes/journal.test.cjs && node testes/routes.test.cjs",
+    "test": "node testes/core.test.cjs && node testes/journal.test.cjs && node testes/routes.test.cjs && node testes/demo.test.cjs",
     "test:integration": "node testes/storage.test.cjs && node testes/http.test.cjs && node testes/process.test.cjs"
   }
 }

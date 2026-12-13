@@ -27,13 +27,30 @@ function makePeer(token,ports=PORTS){
    }catch(e){throw new ApiError(503,'serviço dependente indisponível: '+role)}
  };
 }
-function createServer(role,{token,store,peer,port=PORTS[role]}){
+function createServer(role,{token,store,peer,port=PORTS[role],uiToken=null}){
  if(!validToken(token))throw Error('PREGAO_TOKEN deve conter 64 caracteres hexadecimais');
- const dispatch=makeRouter(role,{core,store,peer:peer||makePeer(token)});
+ const call=peer||makePeer(token),dispatch=makeRouter(role,{core,store,peer:call});
+ const uiEnabled=role==='plenario'&&validToken(uiToken)&&uiToken!==token;
+ const assets={'/ui/':['index.html','text/html; charset=utf-8'],'/ui/app.js':['app.js','text/javascript; charset=utf-8'],'/ui/style.css':['style.css','text/css; charset=utf-8']};
+ let demoBusy=false;
  const server=http.createServer({requestTimeout:8000,headersTimeout:5000,maxHeaderSize:8192},async(req,res)=>{
    const send=(status,data)=>{if(res.destroyed||res.writableEnded)return;const json=JSON.stringify(data);res.writeHead(status,{'content-type':'application/json; charset=utf-8','cache-control':'no-store','x-content-type-options':'nosniff'});res.end(json)};
    try{
      if(req.headers.host!=='127.0.0.1:'+server.address().port)throw new ApiError(403,'host não permitido');
+     if(uiEnabled&&req.method==='GET'&&Object.hasOwn(assets,req.url)){
+       const [file,type]=assets[req.url];const bytes=fs.readFileSync(path.join(__dirname,'..','UI',file));
+       res.writeHead(200,{'content-type':type,'cache-control':'no-store','x-content-type-options':'nosniff','referrer-policy':'no-referrer','content-security-policy':"default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'"});
+       return res.end(bytes);
+     }
+     if(uiEnabled&&req.method==='POST'&&req.url==='/ui/demo'){
+       if(req.headers.origin!=='http://127.0.0.1:'+server.address().port)throw new ApiError(403,'origem inválida');
+       if(!authorized(req.headers.authorization,uiToken))throw new ApiError(401,'sessão de interface inválida');
+       if((req.headers['content-type']||'').split(';')[0].trim().toLowerCase()!=='application/json')throw new ApiError(415,'JSON obrigatório');
+       if(Number(req.headers['content-length'])>4096)throw new ApiError(413,'corpo muito grande');
+       let data;try{data=JSON.parse(await readBody(req,4096))}catch(e){if(e instanceof ApiError)throw e;throw new ApiError(400,'JSON inválido')}
+       if(demoBusy)throw new ApiError(429,'estudo em andamento');
+       demoBusy=true;try{const result=await require('./demo.cjs').runDemo(call,data);return send(200,result)}finally{demoBusy=false}
+     }
      if(req.headers.origin)throw new ApiError(403,'origem de navegador não permitida');
      if(!authorized(req.headers.authorization,token))throw new ApiError(401,'não autorizado');
      let data={};
@@ -59,7 +76,7 @@ if(require.main===module){
    fs.mkdirSync(dir,{recursive:true,mode:0o700});
    const storage=require('./storage.cjs');store=(role==='atalaia'?storage.openAtalaia:storage.openSentinela)(path.join(dir,role+'.sqlite'));
  }
- const app=createServer(role,{token,store});
+ const app=createServer(role,{token,store,uiToken:process.env.PREGAO_UI_TOKEN||null});
  app.listen().then(p=>console.log(role+' em 127.0.0.1:'+p)).catch(e=>{console.error(e.message);store?.close();process.exitCode=1});
  let stopping=false;const stop=async()=>{if(stopping)return;stopping=true;try{await app.close()}finally{store?.close()}};
  process.on('SIGINT',stop);process.on('SIGTERM',stop);

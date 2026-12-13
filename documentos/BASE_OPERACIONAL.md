@@ -54,3 +54,13 @@ Resultados: 100000 ciclos de roteamento puro, 200005 verificações, mais 500032
 - Adicionada bancada real multiprocesso e workflow de CI Windows/Linux/macOS (Node 22.16.0) com os testes puros, SQLite, HTTP e cinco processos. A execução real depende do runner; não declarar aprovação sem evidência. O teste de autorização em V8 usa comparador simulado e testa apenas rejeição antes da comparação criptográfica.
 - Execução verificada nesta rodada: 700037 verificações de regressão (300.000 ciclos), 100000 entradas Bearer malformadas rejeitadas, 4 módulos compilados sintaticamente. Zero falhas nesses escopos. O clone local foi impedido por DNS; integração real não executada localmente. Consultar Actions no commit para resultado independente.
 - Uso de desenvolvimento: npm start (ou scripts), npm test, npm run test:integration. Diretório padrão ~/.pregao/data, pode ser alterado por PREGAO_DATA_DIR. Preservar bancos e arquivos originais. Sem ordens reais, tributação validada, instaladores ou homologação.
+
+## Evolução 5 — painel operacional local (13/12/2026)
+
+Evidência da versão anterior d891c7c: GitHub Actions run 49153640608 concluído com sucesso em Windows, Ubuntu e macOS (npm test e npm run test:integration). Logs Linux confirmam SQLite, HTTP, cinco PIDs e encerramento após perda de Sentinela. Isto homologa somente as bancadas executadas daquele commit, não o produto inteiro.
+
+Novo painel experimental em UI/ servido pelo Plenário. O iniciador exibe um link privado local com token separado da API, no fragmento; JS o retira da barra de endereço, mantém em memória e não o grava. Não compartilhar o link nem logs do terminal. O servidor aceita a rota demo somente com Origin local exato e token próprio; não libera API interna para navegador. Assets estáticos não contêm segredo; política CSP restritiva. O painel carrega 60 barras inventadas e executa estudo por Atalaia/Plenário/Provador/Sentinela, exibindo patrimônio, retorno, drawdown, custos, curva, operações e veto. A Lente continua separada. Protótipo original preservado. Sem dados reais, impostos, recomendação ou ordens.
+
+Escolha temporária: painel de desenvolvimento em navegador local, NÃO desktop final, instalador ou versão pública. O usuário pode executar npm start e abrir o link impresso. Atualizar a página exige reabrir o link original. Não expor porta na rede. Testes de UI HTTP adicionados ao multiprocesso; teste visual de navegador e integração do novo commit ainda pendentes até confirmação. Sem login persistente, sem funções de carteira real.
+
+Teste puro nesta rodada: 100.000 ciclos de configuração válida/inválida, 200002 verificações sem falhas, 5 scripts compilados sintaticamente. Fluxo demo com dependências em memória. Não equivale a teste HTTP/visual.

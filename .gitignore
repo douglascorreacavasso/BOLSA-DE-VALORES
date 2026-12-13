@@ -20,3 +20,9 @@ archives/
 Thumbs.db
 desktop.ini
 # --- fim do bloco ---
+
+# Dados locais do PREGÃO
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+.env
