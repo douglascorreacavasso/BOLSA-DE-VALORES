@@ -4,7 +4,7 @@ const {PORTS,VERSION,ApiError,makeRouter}=require('./routes.cjs');
 const core=require('./pregao-core.cjs');
 const MAX=256*1024, RESPONSE_MAX=4*1024*1024;
 function validToken(token){return typeof token==='string'&&/^[a-f0-9]{64}$/.test(token)}
-function authorized(header,token){if(typeof header!=='string'||header.length!==71)return false;return crypto.timingSafeEqual(Buffer.from(header),Buffer.from('Bearer '+token))}
+function authorized(header,token){if(typeof header!=='string'||!/^Bearer [a-f0-9]{64}$/.test(header))return false;return crypto.timingSafeEqual(Buffer.from(header),Buffer.from('Bearer '+token))}
 function readBody(req,limit){
  return new Promise((resolve,reject)=>{
    let size=0,chunks=[],done=false;
@@ -38,6 +38,7 @@ function createServer(role,{token,store,peer,port=PORTS[role]}){
      if(!authorized(req.headers.authorization,token))throw new ApiError(401,'não autorizado');
      let data={};
      if(req.method==='POST'){
+       if(Number(req.headers['content-length'])>MAX)throw new ApiError(413,'corpo muito grande');
        if((req.headers['content-type']||'').split(';')[0].trim().toLowerCase()!=='application/json')throw new ApiError(415,'JSON obrigatório');
        try{data=JSON.parse(await readBody(req,MAX))}catch(e){if(e instanceof ApiError)throw e;throw new ApiError(400,'JSON inválido')}
      }
@@ -62,5 +63,6 @@ if(require.main===module){
  app.listen().then(p=>console.log(role+' em 127.0.0.1:'+p)).catch(e=>{console.error(e.message);store?.close();process.exitCode=1});
  let stopping=false;const stop=async()=>{if(stopping)return;stopping=true;try{await app.close()}finally{store?.close()}};
  process.on('SIGINT',stop);process.on('SIGTERM',stop);
+ if(process.send){process.on('message',m=>{if(m==='shutdown')stop().finally(()=>process.disconnect?.())});process.on('disconnect',stop)}
 }
 module.exports={createServer,makePeer};

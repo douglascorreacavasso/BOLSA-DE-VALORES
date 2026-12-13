@@ -11,6 +11,7 @@
 - **Aval do doug:** página em `Downloads\Feedbacks - Bolsa de Valores PREGÃO (ajustes aplicados 07.12)` (4 itens: pedido inicial, 5 programas sem redundância, nomes novos, marcador "confiante demais"); fonte: `Feedbacks\_montar\entregasjustesolsa.json`. Aguarda o feedback dele.
 
 ### Histórico (mais novo em cima)
+- 13/12: iniciador dos cinco processos, limites de segurança, bancada multiprocesso e CI multiplataforma; 800037 verificações puras sem falhas, integração real pendente de resultado.
 - 13/12: serviços locais v1 dos cinco domínios, contratos e proteção de API; 700037 verificações puras sem falhas; integração HTTP/SQLite não executada. Ver documentação.
 - 13/12: corrigido uso retroativo de preços revisados; adaptadores SQLite e diário da Sentinela; 500032 verificações puras sem falhas. SQLite não executado nesta rodada; ver documentos/BASE_OPERACIONAL.md.
 - 13/12: base operacional incremental: funções puras dos cinco domínios em src/pregao-core.cjs; 100000 ciclos sintéticos, 300023 verificações sem falhas; escopo e limitações em documentos/BASE_OPERACIONAL.md. Sem serviços ou homologação.

@@ -1,0 +1,26 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs'),os=require('node:os'),path=require('node:path');
+const {startStack,healthy,ORDER}=require('../src/supervisor.cjs');
+const {PORTS}=require('../src/routes.cjs');
+const {makePeer}=require('../src/server.cjs');
+async function main(){
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'pregao-stack-'));
+ let stack;let resolveFailure;const failure=new Promise(r=>resolveFailure=r);
+ try{
+  stack=await startStack({dataDir:dir,onFailure:resolveFailure});
+  assert.equal(new Set([...stack.children.values()].map(c=>c.pid)).size,5);
+  for(const role of ORDER)assert.equal(await healthy(role,stack.token),true);
+  const peer=makePeer(stack.token),date=(d,h)=>new Date(Date.UTC(2026,0,d,h)).toISOString();
+  for(let d=1;d<=8;d++){const p=100+d;await peer('atalaia','/v1/bars/put',{instrument:'FICT3',source:'fixture',license:'synthetic',open_at:date(d,10),close_at:date(d,17),known_at:date(d,17),collected_at:date(d,17),open:p,high:p+2,low:p-2,close:p+1,volume:100,synthetic:true})}
+  const cfg={instrument:'FICT3',source:'fixture',as_of:date(9,0),period:3,initial_cash:10000};
+  const study=await peer('plenario','/v1/study',cfg);assert.ok(study.proof.trades.length);assert.equal(study.approved,false);
+  const malformed=await fetch('http://127.0.0.1:'+PORTS.atalaia+'/health',{headers:{authorization:'Bearer '+'é'.repeat(64)}});
+  assert.equal(malformed.status,401);
+  stack.children.get('sentinela').kill();
+  let timer;try{await Promise.race([failure,new Promise((_,reject)=>{timer=setTimeout(()=>reject(Error('falha não detectada')),15000)})])}finally{clearTimeout(timer)}
+  assert.ok(stack.failure);await stack.stop();
+  for(const role of ORDER)assert.equal(await healthy(role,stack.token),false);
+  console.log('Cinco PIDs, estudo, autenticação, perda de Sentinela e encerramento verificados');
+ }finally{if(stack)await stack.stop();fs.rmSync(dir,{recursive:true,force:true})}
+}
+main().catch(e=>{console.error(e);process.exitCode=1});

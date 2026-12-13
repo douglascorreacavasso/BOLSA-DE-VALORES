@@ -14,10 +14,10 @@ function tx(db,fn){db.exec('BEGIN IMMEDIATE');try{const v=fn();db.exec('COMMIT')
 function openAtalaia(path){
   const db=connect(path);
   db.exec("CREATE TABLE IF NOT EXISTS bars (instrument TEXT NOT NULL, source TEXT NOT NULL, open_at TEXT NOT NULL, known_at TEXT NOT NULL, collected_at TEXT NOT NULL, body TEXT NOT NULL, PRIMARY KEY(instrument,source,open_at,known_at,collected_at));");
-  const peers=db.prepare('SELECT body FROM bars WHERE instrument=? AND source=? AND open_at=?');
+  const peers=db.prepare('SELECT body FROM bars WHERE instrument=? AND source=? AND open_at=? LIMIT 2001');
   const insert=db.prepare('INSERT INTO bars VALUES (?,?,?,?,?,?)');
-  const history=db.prepare('SELECT body FROM bars WHERE instrument=? AND source=? AND known_at<=? AND collected_at<=?');
-  const parse=rows=>rows.map(r=>makeBar(JSON.parse(r.body)));
+  const history=db.prepare('SELECT body FROM bars WHERE instrument=? AND source=? AND known_at<=? AND collected_at<=? LIMIT 2001');
+  const parse=rows=>{if(rows.length>2000)throw new TypeError('consulta excede limite de 2000 registros');return rows.map(r=>makeBar(JSON.parse(r.body)))};
   return {put(raw){const b=makeBar(raw);return tx(db,()=>{const old=parse(peers.all(b.instrument,b.source,b.open_at));const next=ingest(old,b);if(next===old)return false;insert.run(b.instrument,b.source,b.open_at,b.known_at,b.collected_at,JSON.stringify(b));return true})},
     revisions(q){asOf([],q);return parse(history.all(q.instrument,q.source,q.at,q.at))},
     query(q){asOf([],q);return asOf(parse(history.all(q.instrument,q.source,q.at,q.at)),q)},close(){db.close()}};
