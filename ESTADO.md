@@ -11,6 +11,7 @@
 - **Aval do doug:** página em `Downloads\Feedbacks - Bolsa de Valores PREGÃO (ajustes aplicados 07.12)` (4 itens: pedido inicial, 5 programas sem redundância, nomes novos, marcador "confiante demais"); fonte: `Feedbacks\_montar\entregasjustesolsa.json`. Aguarda o feedback dele.
 
 ### Histórico (mais novo em cima)
+- 13/12: base operacional incremental: funções puras dos cinco domínios em src/pregao-core.cjs; 100000 ciclos sintéticos, 300023 verificações sem falhas; escopo e limitações em documentos/BASE_OPERACIONAL.md. Sem serviços ou homologação.
 - 13/12: rodada adversarial de 100.000 cenários pareados do tour, correções de interface e da bancada, inventário de origem e pesquisa de riscos. Ver homologação parcial abaixo.
 - 13/12: pesquisa cruzada complementar de plataformas, motores, dispositivos, fontes oficiais e critérios de aceitação registrada em `PESQUISA/PESQUISA_PROFUNDA.md`, seção 10 (commit fa12428). Somente documentação; nenhum motor novo implementado ou homologado.
 - 07/12: decisões do doug aplicadas: 5 programas confirmados, nomes novos (PREGÃO = Plenário 47950, Atalaia 47951, Lente 47952, Provador 47953, Sentinela 47954), fichas dos 5 (`DECISAO\FICHAS_DOS_5_PROGRAMAS.md`), quadro de redundâncias, marcador visual "confiante/confiante demais" no protótipo (32/32), seção 42 parte 2 no documento de domingo (backup `E:\BACKUPS_CLAUDE\LISTA_DOMINGO_antes_bolsa_parte2_07dez.docx`), página de Feedbacks refeita no formato novo.
