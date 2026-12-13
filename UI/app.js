@@ -18,6 +18,8 @@ function render(result){
  const b=p.baseline,m=p.metrics,ind=p.indicators,s=p.scenarios;
  $('baseline').textContent=b?'Manter posição: '+pct(b.return_fraction)+' · Diferença da estratégia: '+pct(p.return_fraction-b.return_fraction)+' (pontos percentuais).':'Referência indisponível.';
  $('indicators').textContent=ind&&m?'Média móvel final: '+money(ind.sma.at(-1))+' · IFR/RSI 14: '+(ind.rsi14.at(-1)?.toFixed(2)??'sem dado')+' · Volatilidade por barra: '+pct(m.volatility_per_bar):'Indicadores indisponíveis.';
+ const w=ind?.weekly_candles?.at(-1);
+ $('weekly-summary').textContent=w?'Última semana UTC ('+w.week+'): abertura '+money(w.open)+' · máxima '+money(w.high)+' · mínima '+money(w.low)+' · fechamento '+money(w.close)+' · volume fictício '+w.volume+' · '+w.bars+' barras (sem calendário de bolsa).':'Agregação semanal indisponível.';
  $('scenarios').textContent=s?s.paths+' cenários × '+s.horizon+' barras · P5 '+pct(s.p05)+' · mediana '+pct(s.median)+' · P95 '+pct(s.p95)+' · fração negativa simulada '+pct(s.negative_fraction):'Cenários indisponíveis.';
  const v=result.validation;
  $('validation-panel').hidden=!v;
