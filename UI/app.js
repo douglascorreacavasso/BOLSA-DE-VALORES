@@ -22,7 +22,10 @@ function render(result){
  const v=result.validation;
  $('validation-panel').hidden=!v;
  if(v){
-  $('validation-summary').textContent=v.attempt_count+' tentativas · '+v.training_attempts+' treino · '+v.test_attempts+' teste · diário '+v.journal.manifest_seq+' → '+v.journal.result_seq;
+  $('validation-summary').textContent=v.total_evaluations+' avaliações ('+v.attempt_count+' base + '+v.sensitivity_attempts+' sensibilidade) · '+v.attempt_count+' tentativas · '+v.training_attempts+' treino · '+v.test_attempts+' teste · diário '+v.journal.manifest_seq+' → '+v.journal.result_seq;
+  $('validation-identity').textContent='SHA-256 do conjunto: '+v.identity.dataset_hash;
+  $('validation-history').textContent='Execução '+v.history.dataset_run+' neste conjunto; '+v.history.series_run+' nesta série desde a v0.0.8. '+(v.history.reused_dataset?'Dados reutilizados: não é teste independente.':'Primeiro registro nesta versão; não comprova independência.')+' Avaliações previamente planejadas neste conjunto: '+v.history.previous_planned_evaluations_same_dataset+'.';
+  $('sensitivity-rows').replaceChildren(...v.sensitivity.map(f=>{const tr=document.createElement('tr');for(const x of [f.fold,pct(f.cost_factor-1),pct(f.return_fraction),pct(f.max_drawdown),money(f.fees)]){const td=document.createElement('td');td.textContent=x;tr.append(td)}return tr}));
   $('validation-rows').replaceChildren(...v.folds.map(f=>{const tr=document.createElement('tr');for(const x of [f.fold,f.selected_period,pct(f.training_return),pct(f.test_return),pct(f.baseline_return),pct(f.test_drawdown)]){const td=document.createElement('td');td.textContent=x;tr.append(td)}return tr}));
  }
  $('results').hidden=false;

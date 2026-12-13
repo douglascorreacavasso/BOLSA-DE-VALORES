@@ -24,6 +24,8 @@ function makeRouter(role,{core,store,peer}){
      fields(body,[]);result={rules:[costRule()],taxes_included:false};
    }else if(role==='sentinela'&&path==='/v1/verdict'){
      fields(body,[]);result=core.verdict({kind:'simulacao_sintetica'});
+   }else if(role==='sentinela'&&path==='/v1/journal/register-validation'){
+     fields(body,['kind','config','dataset_hash','study_hash','revision_count','candidates','folds','selection','sensitivity_factors']);result=store.registerValidation(body);
    }else if(role==='sentinela'&&path==='/v1/journal/append'){
      fields(body,['kind','payload']);result=store.append(body);
    }else if(role==='sentinela'&&path==='/v1/journal/verify'){
@@ -37,15 +39,16 @@ function makeRouter(role,{core,store,peer}){
      const v=require('./validation.cjs');
      const [dataset,costs]=await Promise.all([peer('atalaia','/v1/bars/revisions',query({instrument:cfg.instrument,source:cfg.source,at:cfg.as_of})),peer('sentinela','/v1/costs',{})]);
      assert(Array.isArray(dataset.rows)&&dataset.rows.length<=2000,'histórico inválido');
-     const manifest=await peer('sentinela','/v1/journal/append',{kind:'hipotese',payload:{kind:'walk_forward_v1',config:cfg,candidates:v.CANDIDATES,folds:3,selection:'max_training_return_then_shortest_period'}});
-     if(!Number.isInteger(manifest.seq)||!manifest.hash)throw new ApiError(503,'diário indisponível');
+     const identity=require('./provenance.cjs').identity(core,dataset.rows,cfg,costs.rules,s=>require('node:crypto').createHash('sha256').update(s,'utf8').digest('hex'));
+     const manifest=await peer('sentinela','/v1/journal/register-validation',{kind:'walk_forward_v2',config:cfg,...identity,candidates:v.CANDIDATES,folds:3,selection:'max_training_return_then_shortest_period',sensitivity_factors:[0.8,1.2]});
+     if(!Number.isInteger(manifest.seq)||!manifest.hash||manifest.payload?.dataset_hash!==identity.dataset_hash||!Number.isInteger(manifest.payload.dataset_run))throw new ApiError(503,'diário indisponível');
      try{
        result=v.evaluate(core,dataset.rows,cfg,costs.rules);
        const veto=await peer('sentinela','/v1/verdict',{});
        if(veto.approved!==false||veto.status!=='NAO_HOMOLOGADO')throw new ApiError(503,'veto independente inválido');
-       const logged=await peer('sentinela','/v1/journal/append',{kind:'resultado',payload:{kind:'walk_forward_v1',manifest_seq:manifest.seq,manifest_hash:manifest.hash,folds:result.folds,attempts:result.attempts.map(({trades,...x})=>x),approved:false}});
+       const logged=await peer('sentinela','/v1/journal/append',{kind:'resultado',payload:{kind:'walk_forward_v2',manifest_seq:manifest.seq,manifest_hash:manifest.hash,...identity,folds:result.folds,attempts:result.attempts.map(({trades,...x})=>x),sensitivity:result.sensitivity,total_evaluations:result.total_evaluations,approved:false}});
        if(!Number.isInteger(logged.seq)||!logged.hash)throw new ApiError(503,'resultado não registrado');
-       result={...result,verdict:veto,journal:{manifest_seq:manifest.seq,result_seq:logged.seq,result_hash:logged.hash}};
+       result={...result,identity,history:{dataset_run:manifest.payload.dataset_run,series_run:manifest.payload.series_run,reused_dataset:manifest.payload.reused_dataset,previous_planned_evaluations_same_dataset:manifest.payload.previous_planned_evaluations_same_dataset},verdict:veto,journal:{manifest_seq:manifest.seq,result_seq:logged.seq,result_hash:logged.hash}};
      }catch(e){
        try{await peer('sentinela','/v1/journal/append',{kind:'observacao',payload:{kind:'walk_forward_interrompido',manifest_seq:manifest.seq}})}catch{}
        throw e;

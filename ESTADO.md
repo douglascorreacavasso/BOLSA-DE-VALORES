@@ -11,6 +11,7 @@
 - **Aval do doug:** página em `Downloads\Feedbacks - Bolsa de Valores PREGÃO (ajustes aplicados 07.12)` (4 itens: pedido inicial, 5 programas sem redundância, nomes novos, marcador "confiante demais"); fonte: `Feedbacks\_montar\entregasjustesolsa.json`. Aguarda o feedback dele.
 
 ### Histórico (mais novo em cima)
+- 13/12: identidade SHA-256, contagem persistente de manifestos v2 e sensibilidade de custos; 400024 verificações puras sem falhas. CI 0.0.7 aprovada nos três SOs; integração nova pendente.
 - 13/12: walk-forward sintético, manifesto e resultados no diário, 15 tentativas por estudo; 1200054 verificações puras sem falhas. CI anterior 0.0.5/0.0.6 concluída com sucesso.
 - 13/12: indicadores, benchmark fictício e reamostragem IID; 1000045 verificações puras sem falhas; integração nova pendente.
 - 13/12: CI anterior d891c7c aprovado nos 3 SOs (run 49153640608); painel operacional experimental com estudo sintético e token de interface separado; 200002 verificações puras sem falhas. Nova integração/visual pendentes.

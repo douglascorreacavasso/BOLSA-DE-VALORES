@@ -3,6 +3,7 @@
 const {DatabaseSync}=require('node:sqlite');
 const {createHash}=require('node:crypto');
 const {makeJournal}=require('./journal.cjs');
+const {registerPayload}=require('./provenance.cjs');
 const {makeBar,ingest,asOf}=require('./pregao-core.cjs');
 function connect(path){
   if(typeof path!=='string'||!path.trim())throw Error('caminho obrigatório');
@@ -29,6 +30,6 @@ function openSentinela(path){
   const read=()=>select.all().map(x=>{const row=JSON.parse(x.body);if(x.seq!==row.seq)throw Error('sequência divergente');return row});
   const insert=db.prepare('INSERT INTO journal VALUES (?,?)');
   const journal=makeJournal(s=>createHash('sha256').update(s,'utf8').digest('hex'));
-  return {append({kind,payload}){return tx(db,()=>{const row=journal.append(read(),{kind,payload,recorded_at:new Date().toISOString()});insert.run(row.seq,JSON.stringify(row));return row})},verify(checkpoint){try{return journal.verify(read(),checkpoint)}catch(e){return {ok:false,error:e.message}}},read,close(){db.close()}};
+  return {registerValidation(raw){return tx(db,()=>{const rows=read();const payload=registerPayload(rows,raw);const row=journal.append(rows,{kind:'hipotese',payload,recorded_at:new Date().toISOString()});insert.run(row.seq,JSON.stringify(row));return row})},append({kind,payload}){return tx(db,()=>{const row=journal.append(read(),{kind,payload,recorded_at:new Date().toISOString()});insert.run(row.seq,JSON.stringify(row));return row})},verify(checkpoint){try{return journal.verify(read(),checkpoint)}catch(e){return {ok:false,error:e.message}}},read,close(){db.close()}};
 }
 module.exports={openAtalaia,openSentinela};
