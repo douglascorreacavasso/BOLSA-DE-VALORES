@@ -2,12 +2,13 @@
 """Bancada do protótipo (Claude, 06/12/2026): abre cada tela, tira print, confere balões do passo a passo, clica nos botões e procura erro no console.
 Uso: python -I bancada_prototipo.py (Python 3.14 com Playwright)"""
 import json, os, sys
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, expect
+from pathlib import Path
 AQUI = os.path.dirname(os.path.abspath(__file__))
 PROTO = os.path.abspath(os.path.join(AQUI, '..'))
 PRINTS = os.path.join(PROTO, 'prints')
 os.makedirs(PRINTS, exist_ok=True)
-URL = 'file:///' + os.path.join(PROTO, 'index.html').replace(chr(92), '/')
+URL = Path(PROTO, 'index.html').resolve().as_uri()
 TELAS = ['inicio', 'painel', 'ativo', 'mesa', 'lab', 'carteira', 'leitor', 'diario', 'ajustes', 'programas']
 res = {'ok': 0, 'falha': 0, 'falhas': []}
 def conf(nome, cond, det=''):
@@ -16,14 +17,14 @@ def conf(nome, cond, det=''):
     print(('OK    ' if cond else 'FALHA ') + nome + (f'  [{det}]' if det and not cond else ''))
 with sync_playwright() as p:
     b = p.chromium.launch()
-    for nome_vp, (w, h) in {'pc': (1440, 900), 'celular_deitado': (844, 390)}.items():
+    for nome_vp, (w, h) in {'pc': (1440, 900), 'celular_deitado': (844, 390), 'celular_vertical': (390, 844), 'compacto': (320, 568)}.items():
         pg = b.new_page(viewport={'width': w, 'height': h}, device_scale_factor=1)
         erros = []
         pg.on('console', lambda m: erros.append(m.text) if m.type == 'error' else None)
         pg.on('pageerror', lambda e: erros.append(str(e)))
         pg.goto(URL); pg.wait_for_timeout(300)
         for t in TELAS:
-            pg.evaluate(f"irTela('{t}')"); pg.wait_for_timeout(250)
+            pg.locator(f'#menu button[data-tela="{t}"]').click(); expect(pg.locator(f'#t-{t}')).to_be_visible()
             vis = pg.evaluate(f"document.getElementById('t-{t}').classList.contains('on')")
             conf(f'[{nome_vp}] tela {t} abre', vis)
             if nome_vp == 'pc':
@@ -49,19 +50,23 @@ with sync_playwright() as p:
             pg.evaluate("irTela('lab')"); pg.click('#bt-testar'); pg.wait_for_timeout(200); conf('testar mostra aviso e o veredito "não passou"', pg.is_visible('#toast') and 'NÃO passou' in pg.inner_text('#c-veredito'))
             pg.screenshot(path=os.path.join(PRINTS, '05_lab_testado.png'))
             # passo a passo
-            falt = pg.evaluate("(async()=>{const r=[];for(const p of (window.__tourPassos||[])){}; return 0})()")
             pg.reload(); pg.wait_for_timeout(300); pg.click('#bt-tutorial'); pg.wait_for_timeout(500)
             conf('passo a passo abre com balão', pg.locator('.tour-bal').count() >= 1)
             vistos = 0
-            for i in range(20):
-                if pg.locator('.tour-bal').count() == 0: break
+            total = pg.evaluate("Tour.total()")
+            for i in range(total):
+                expect(pg.locator('.tour-meta')).to_contain_text(f'passo {i+1} de {total}')
                 vistos += 1
                 if i in (1, 5, 9, 15): pg.screenshot(path=os.path.join(PRINTS, f'tour_{i:02d}.png'))
-                pg.keyboard.press('ArrowRight'); pg.wait_for_timeout(450)
-            conf('passo a passo percorre os 17 passos até o fim', vistos >= 16, vistos)
+                pg.locator('.tour-bal button.principal').click()
+            expect(pg.locator('.tour-bal')).to_have_count(0)
+            conf('passo a passo percorre todos os 17 passos e encerra', total == 17 and vistos == 17, vistos)
             pg.keyboard.press('Escape')
         conf(f'[{nome_vp}] sem erro no console', not erros, erros[:3])
         pg.close()
     b.close()
 json.dump(res, open(os.path.join(PROTO, 'testes', 'RESULTADO_BANCADA.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(f"\nRESULTADO: {res['ok']} de {res['ok']+res['falha']} conferências passaram, {res['falha']} falharam")
+
+if res['falha']:
+    sys.exit(1)
