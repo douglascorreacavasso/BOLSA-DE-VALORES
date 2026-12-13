@@ -12,12 +12,12 @@ async function main(){
   for(const role of ORDER)assert.equal(await healthy(role,stack.token),true);
   const url=new URL(stack.uiUrl),uiToken=url.hash.slice(1);url.hash='';
   const html=await fetch(url);assert.equal(html.status,200);assert.match(await html.text(),/Laboratório operacional/);
-  const demoUrl=url.origin+'/ui/demo',body=JSON.stringify({period:9,initial_cash:1000});
+  const demoUrl=url.origin+'/ui/demo',body=JSON.stringify({period:9,initial_cash:1000,walk_forward:true});
   const headers={'content-type':'application/json',origin:url.origin,authorization:'Bearer '+uiToken};
   assert.equal((await fetch(demoUrl,{method:'POST',headers:{...headers,origin:'https://example.invalid'},body})).status,403);
   assert.equal((await fetch(demoUrl,{method:'POST',headers:{...headers,authorization:'Bearer '+stack.token},body})).status,401);
   const demoResponse=await fetch(demoUrl,{method:'POST',headers,body});assert.equal(demoResponse.status,200);
-  const demo=await demoResponse.json();assert.equal(demo.synthetic,true);assert.equal(demo.study.approved,false);assert.equal(demo.series.length,60);
+  const demo=await demoResponse.json();assert.equal(demo.synthetic,true);assert.equal(demo.study.approved,false);assert.equal(demo.series.length,60);assert.equal(demo.validation.attempt_count,15);assert.ok(demo.validation.journal.result_seq>demo.validation.journal.manifest_seq);
   const peer=makePeer(stack.token),date=(d,h)=>new Date(Date.UTC(2026,0,d,h)).toISOString();
   for(let d=1;d<=8;d++){const p=100+d;await peer('atalaia','/v1/bars/put',{instrument:'FICT3',source:'fixture',license:'synthetic',open_at:date(d,10),close_at:date(d,17),known_at:date(d,17),collected_at:date(d,17),open:p,high:p+2,low:p-2,close:p+1,volume:100,synthetic:true})}
   const cfg={instrument:'FICT3',source:'fixture',as_of:date(9,0),period:3,initial_cash:10000};

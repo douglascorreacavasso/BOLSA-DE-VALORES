@@ -32,6 +32,26 @@ function makeRouter(role,{core,store,peer}){
      fields(body,['document_id','source','license','text','page','confidence']);
      assert(typeof body.text==='string'&&body.text.length<=65536,'texto excede limite ou inválido');
      result=core.evidence(body);
+    }else if(role==='provador'&&path==='/v1/validate'){
+     const cfg=fields(body,['instrument','source','as_of','initial_cash']);
+     const v=require('./validation.cjs');
+     const [dataset,costs]=await Promise.all([peer('atalaia','/v1/bars/revisions',query({instrument:cfg.instrument,source:cfg.source,at:cfg.as_of})),peer('sentinela','/v1/costs',{})]);
+     assert(Array.isArray(dataset.rows)&&dataset.rows.length<=2000,'histórico inválido');
+     const manifest=await peer('sentinela','/v1/journal/append',{kind:'hipotese',payload:{kind:'walk_forward_v1',config:cfg,candidates:v.CANDIDATES,folds:3,selection:'max_training_return_then_shortest_period'}});
+     if(!Number.isInteger(manifest.seq)||!manifest.hash)throw new ApiError(503,'diário indisponível');
+     try{
+       result=v.evaluate(core,dataset.rows,cfg,costs.rules);
+       const veto=await peer('sentinela','/v1/verdict',{});
+       if(veto.approved!==false||veto.status!=='NAO_HOMOLOGADO')throw new ApiError(503,'veto independente inválido');
+       const logged=await peer('sentinela','/v1/journal/append',{kind:'resultado',payload:{kind:'walk_forward_v1',manifest_seq:manifest.seq,manifest_hash:manifest.hash,folds:result.folds,attempts:result.attempts.map(({trades,...x})=>x),approved:false}});
+       if(!Number.isInteger(logged.seq)||!logged.hash)throw new ApiError(503,'resultado não registrado');
+       result={...result,verdict:veto,journal:{manifest_seq:manifest.seq,result_seq:logged.seq,result_hash:logged.hash}};
+     }catch(e){
+       try{await peer('sentinela','/v1/journal/append',{kind:'observacao',payload:{kind:'walk_forward_interrompido',manifest_seq:manifest.seq}})}catch{}
+       throw e;
+     }
+   }else if(role==='plenario'&&path==='/v1/validate'){
+     result=await peer('provador','/v1/validate',fields(body,['instrument','source','as_of','initial_cash']));
    }else if(role==='provador'&&path==='/v1/simulate'){
      const cfg=fields(body,['instrument','source','as_of','initial_cash','period']);
      const [dataset,costs]=await Promise.all([peer('atalaia','/v1/bars/revisions',query({instrument:cfg.instrument,source:cfg.source,at:cfg.as_of})),peer('sentinela','/v1/costs',{})]);

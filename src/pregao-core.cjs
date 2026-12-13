@@ -54,7 +54,7 @@ function verdict(evidence={}){
 // PROVADOR: regra declarativa de média móvel, posição fictícia fracionária.
 // Sinal no fechamento; só execução simulada na abertura posterior, nunca na barra do sinal.
 function simulate(records,config,rules){
-  const {instrument,source,as_of,initial_cash,period}=config;
+  const {instrument,source,as_of,initial_cash,period,evaluation_start_at}=config;
   check(positive(initial_cash)&&Number.isInteger(period)&&period>=2&&period<=250,'parâmetros inválidos');
   const snapshot=asOf(records,{instrument,source,at:as_of});
   // Não usar revisões futuras como preços históricos de execução ou marcação.
@@ -66,10 +66,12 @@ function simulate(records,config,rules){
   check(bars.length>=period+2,'histórico insuficiente');
   for(let i=1;i<bars.length;i++)check(bars[i-1].close_at<bars[i].open_at,'barras sobrepostas');
   check(bars.every(b=>b.synthetic),'somente dados sintéticos nesta versão');
+  const start=evaluation_start_at===undefined?period:bars.findIndex(b=>b.open_at===evaluation_start_at);
+  check(Number.isInteger(start)&&start>=period&&start<bars.length,'início de avaliação inválido');
   let cash=initial_cash,qty=0,pending=null,fees=0;const trades=[],equity=[cash];
   for(let i=0;i<bars.length;i++){
     const b=bars[i];
-    if(pending&&pending.at<b.open_at){
+    if(i>=start&&pending&&pending.at<b.open_at){
       const changing=(pending.long&&qty===0)||(!pending.long&&qty>0);
       const rate=changing?costAt(rules,b.open_at).bps/10000:0;
       if(pending.long&&qty===0){
@@ -93,8 +95,8 @@ function simulate(records,config,rules){
   }
   const final=equity[equity.length-1];check(Number.isFinite(final/initial_cash)&&nonnegative(fees),'retorno fora da faixa numérica');
   const analysis=require('./analytics.cjs');
-  const baseline=analysis.benchmark(bars,initial_cash,period,costAt,rules);
-  const metrics=analysis.metrics(equity);
+  const baseline=analysis.benchmark(bars,initial_cash,start,costAt,rules);
+  const metrics=analysis.metrics(equity.slice(start));
   const indicators={sma:analysis.sma(bars.map(b=>b.close),period),rsi14:analysis.rsi(bars.map(b=>b.close),14)};
   return {baseline,metrics,indicators,kind:'simulacao_sintetica',price_basis:'versao_contemporanea_ao_fechamento_sintetico',initial_cash,final_equity:final,return_fraction:final/initial_cash-1,fees,position_units:qty,mark_to_market:true,taxes_included:false,trades,equity,max_drawdown:drawdown(equity),verdict:verdict({kind:'simulacao_sintetica'})};
 }

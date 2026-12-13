@@ -30,7 +30,7 @@ function metrics(equity){
  return {observations:returns.length,mean_per_bar:mean,volatility_per_bar:Math.sqrt(variance)};
 }
 function benchmark(bars,initial,period,costAt,rules){
- check(Array.isArray(bars)&&bars.length>=period+2&&pos(initial)&&Number.isInteger(period)&&period>=2,'benchmark inválido');
+ check(Array.isArray(bars)&&bars.length>period&&pos(initial)&&Number.isInteger(period)&&period>=2,'benchmark inválido');
  const start=bars[period],rate=costAt(rules,start.open_at).bps/10000,qty=(initial/start.open)/(1+rate);
  check(pos(qty),'quantidade inválida');
  const equity=[initial,...bars.map((b,i)=>i<period?initial:qty*b.close)];
