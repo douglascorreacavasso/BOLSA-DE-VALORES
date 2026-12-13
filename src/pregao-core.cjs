@@ -97,8 +97,8 @@ function simulate(records,config,rules){
   const analysis=require('./analytics.cjs');
   const baseline=analysis.benchmark(bars,initial_cash,start,costAt,rules);
   const metrics=analysis.metrics(equity.slice(start));
-  const weekly_candles=require('./candles.cjs').weekly(bars);
-  const indicators={weekly_candles,sma:analysis.sma(bars.map(b=>b.close),period),rsi14:analysis.rsi(bars.map(b=>b.close),14)};
+  const chart=require('./candles.cjs').chartData(bars);
+  const indicators={chart,weekly_candles:chart.weekly.map(({date,...w})=>w),sma:analysis.sma(bars.map(b=>b.close),period),rsi14:analysis.rsi(bars.map(b=>b.close),14)};
   return {baseline,metrics,indicators,kind:'simulacao_sintetica',price_basis:'versao_contemporanea_ao_fechamento_sintetico',initial_cash,final_equity:final,return_fraction:final/initial_cash-1,fees,position_units:qty,mark_to_market:true,taxes_included:false,trades,equity,max_drawdown:drawdown(equity),verdict:verdict({kind:'simulacao_sintetica'})};
 }
 // LENTE: contrato de evidência; não substitui Ocrota nem executa OCR.

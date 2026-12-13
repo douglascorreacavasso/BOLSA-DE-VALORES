@@ -6,6 +6,26 @@ const pct=n=>new Intl.NumberFormat('pt-BR',{style:'percent',maximumFractionDigit
 const valid=/^[a-f0-9]{64}$/.test(token);
 $('run').disabled=!valid;
 $('status').textContent=valid?'Sessão pronta. Execute um estudo fictício.':'Abra o link privado exibido pelo iniciador. A sessão não é armazenada.';
+let chartData=null;
+function inspectBar(){
+ if(!chartData)return;
+ const mode=$('chart-period').value,rows=chartData[mode],i=Number($('chart-bar').value),b=rows[i];
+ if(!b)return;
+ $('candle-detail').textContent=b.date+' · abertura '+money(b.open)+' · máxima '+money(b.high)+' · mínima '+money(b.low)+' · fechamento '+money(b.close)+' · volume '+b.volume;
+ const p=mode==='daily'?chartData.pivots[i]:null;
+ $('pivot-detail').textContent=p?'Níveis da barra anterior ('+p.source_at+'): P '+money(p.pivot)+' · S1 '+money(p.s1)+' · S2 '+money(p.s2)+' · R1 '+money(p.r1)+' · R2 '+money(p.r2):'Pivôs disponíveis apenas a partir da segunda barra original.';
+ const a=mode==='daily'?chartData.atr14[i]:null;
+ $('atr-detail').textContent=a===null||a===undefined?'ATR 14: sem amostra suficiente ou agregação semanal.':'ATR 14: '+money(a)+' por barra.';
+}
+function renderFinancialChart(){
+ if(!chartData)return;
+ const rows=chartData[$('chart-period').value];
+ $('chart-bar').replaceChildren(...rows.map((b,i)=>{const o=document.createElement('option');o.value=String(i);o.textContent=b.date.slice(0,10);return o}));
+ $('chart-bar').value=String(rows.length-1);
+ PregaoChart.render($('financial-chart'),rows);inspectBar();
+}
+$('chart-period').addEventListener('change',renderFinancialChart);
+$('chart-bar').addEventListener('change',inspectBar);
 function render(result){
  const p=result.study.proof;
  $('equity').textContent=money(p.final_equity);$('return').textContent=pct(p.return_fraction);$('risk').textContent=pct(p.max_drawdown);$('fees').textContent=money(p.fees);
@@ -18,6 +38,7 @@ function render(result){
  const b=p.baseline,m=p.metrics,ind=p.indicators,s=p.scenarios;
  $('baseline').textContent=b?'Manter posição: '+pct(b.return_fraction)+' · Diferença da estratégia: '+pct(p.return_fraction-b.return_fraction)+' (pontos percentuais).':'Referência indisponível.';
  $('indicators').textContent=ind&&m?'Média móvel final: '+money(ind.sma.at(-1))+' · IFR/RSI 14: '+(ind.rsi14.at(-1)?.toFixed(2)??'sem dado')+' · Volatilidade por barra: '+pct(m.volatility_per_bar):'Indicadores indisponíveis.';
+ chartData=ind?.chart||null;renderFinancialChart();
  const w=ind?.weekly_candles?.at(-1);
  $('weekly-summary').textContent=w?'Última semana UTC ('+w.week+'): abertura '+money(w.open)+' · máxima '+money(w.high)+' · mínima '+money(w.low)+' · fechamento '+money(w.close)+' · volume fictício '+w.volume+' · '+w.bars+' barras (sem calendário de bolsa).':'Agregação semanal indisponível.';
  $('scenarios').textContent=s?s.paths+' cenários × '+s.horizon+' barras · P5 '+pct(s.p05)+' · mediana '+pct(s.median)+' · P95 '+pct(s.p95)+' · fração negativa simulada '+pct(s.negative_fraction):'Cenários indisponíveis.';

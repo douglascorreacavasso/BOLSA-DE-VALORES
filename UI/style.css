@@ -2,3 +2,5 @@
 input[type=checkbox]{width:auto;accent-color:var(--gold)}
 
 #validation-identity{overflow-wrap:anywhere;font-family:monospace;font-size:.85rem}
+
+.chart-controls{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:12px}.chart-controls select{background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:6px;padding:9px;font:inherit;width:100%}details summary{cursor:pointer;color:var(--gold)}
