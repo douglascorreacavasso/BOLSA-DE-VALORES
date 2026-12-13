@@ -39,7 +39,7 @@ function makeRouter(role,{core,store,peer}){
      result=core.simulate(dataset.rows,cfg,costs.rules);
      const veto=await peer('sentinela','/v1/verdict',{});
      if(veto.approved!==false||veto.status!=='NAO_HOMOLOGADO')throw new ApiError(503,'veto independente inválido');
-     result={...result,verdict:veto};
+     result={...result,scenarios:require('./analytics.cjs').bootstrap(result.equity),verdict:veto};
    }else if(role==='plenario'&&path==='/v1/study'){
      const cfg=fields(body,['instrument','source','as_of','initial_cash','period']);
      const proof=await peer('provador','/v1/simulate',cfg);

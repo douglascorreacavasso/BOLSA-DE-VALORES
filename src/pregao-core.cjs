@@ -92,7 +92,11 @@ function simulate(records,config,rules){
     }
   }
   const final=equity[equity.length-1];check(Number.isFinite(final/initial_cash)&&nonnegative(fees),'retorno fora da faixa numérica');
-  return {kind:'simulacao_sintetica',price_basis:'versao_contemporanea_ao_fechamento_sintetico',initial_cash,final_equity:final,return_fraction:final/initial_cash-1,fees,position_units:qty,mark_to_market:true,taxes_included:false,trades,equity,max_drawdown:drawdown(equity),verdict:verdict({kind:'simulacao_sintetica'})};
+  const analysis=require('./analytics.cjs');
+  const baseline=analysis.benchmark(bars,initial_cash,period,costAt,rules);
+  const metrics=analysis.metrics(equity);
+  const indicators={sma:analysis.sma(bars.map(b=>b.close),period),rsi14:analysis.rsi(bars.map(b=>b.close),14)};
+  return {baseline,metrics,indicators,kind:'simulacao_sintetica',price_basis:'versao_contemporanea_ao_fechamento_sintetico',initial_cash,final_equity:final,return_fraction:final/initial_cash-1,fees,position_units:qty,mark_to_market:true,taxes_included:false,trades,equity,max_drawdown:drawdown(equity),verdict:verdict({kind:'simulacao_sintetica'})};
 }
 // LENTE: contrato de evidência; não substitui Ocrota nem executa OCR.
 function evidence(raw){

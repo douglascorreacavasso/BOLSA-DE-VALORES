@@ -15,6 +15,10 @@ function render(result){
  const poly=document.createElementNS('http://www.w3.org/2000/svg','polyline');poly.setAttribute('points',vals.map((v,i)=>(20+760*i/Math.max(1,vals.length-1))+','+(200-180*(v-lo)/span)).join(' '));poly.setAttribute('stroke','#e9c575');poly.setAttribute('stroke-width','3');poly.setAttribute('fill','none');$('chart').replaceChildren(poly);
  $('chart-summary').textContent='Mínimo '+money(lo)+' · Máximo '+money(hi)+' · '+vals.length+' pontos sintéticos.';
  $('trades').replaceChildren(...p.trades.map(t=>{const tr=document.createElement('tr');for(const v of [t.side,t.signal_at,t.execution_at,money(t.price),money(t.fee)]){const td=document.createElement('td');td.textContent=v;tr.append(td)}return tr}));
+ const b=p.baseline,m=p.metrics,ind=p.indicators,s=p.scenarios;
+ $('baseline').textContent=b?'Manter posição: '+pct(b.return_fraction)+' · Diferença da estratégia: '+pct(p.return_fraction-b.return_fraction)+' (pontos percentuais).':'Referência indisponível.';
+ $('indicators').textContent=ind&&m?'Média móvel final: '+money(ind.sma.at(-1))+' · IFR/RSI 14: '+(ind.rsi14.at(-1)?.toFixed(2)??'sem dado')+' · Volatilidade por barra: '+pct(m.volatility_per_bar):'Indicadores indisponíveis.';
+ $('scenarios').textContent=s?s.paths+' cenários × '+s.horizon+' barras · P5 '+pct(s.p05)+' · mediana '+pct(s.median)+' · P95 '+pct(s.p95)+' · fração negativa simulada '+pct(s.negative_fraction):'Cenários indisponíveis.';
  $('results').hidden=false;
 }
 $('study').addEventListener('submit',async e=>{
