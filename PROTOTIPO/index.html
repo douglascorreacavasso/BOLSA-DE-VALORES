@@ -70,6 +70,28 @@ textarea.regra{width:100%;min-height:96px;background:var(--bg);border:1px solid 
 .sel .bt.on{background:#3a3220;border-color:#6d5a2a;color:var(--ac)}
 .cadeado{opacity:.85}
 @media(prefers-reduced-motion:no-preference){.tela.on{animation:ap .18s ease-out}@keyframes ap{from{opacity:.4}to{opacity:1}}}
+
+/* Reflow do protótipo: mantém todas as abas acessíveis sem comprimir o conteúdo. */
+#app{grid-template-columns:230px minmax(0,1fr);grid-template-rows:auto auto minmax(0,1fr)}
+#topo{flex-wrap:wrap} #busca{min-width:0}
+main,.grade,.card{min-width:0}
+.card{overflow-wrap:anywhere}
+.card table{display:block;max-width:100%;overflow-x:auto}
+#dica{max-width:min(300px,calc(100vw - 16px));overflow-wrap:anywhere}
+#toast{max-width:min(560px,calc(100vw - 24px));width:max-content}
+#chip-fonte{cursor:pointer}
+@media(max-width:760px){
+  #app{display:flex;flex-direction:column;height:auto;min-height:100%}
+  #faixa,#topo{padding:8px 12px;gap:8px}
+  #topo .logo{flex-basis:100%}
+  #busca{flex-basis:100%;max-width:none}
+  nav{display:flex;gap:6px;overflow-x:auto;flex:none;padding:6px 8px;border-right:0;border-bottom:1px solid var(--bd)}
+  nav button{width:auto;white-space:nowrap;flex:none;padding:8px 10px}
+  nav h4,nav .prog{display:none}
+  main{padding:12px;overflow:visible}
+  .g2,.g3,.g4{grid-template-columns:minmax(0,1fr)}
+  .card{padding:12px}
+}
 </style>
 </head>
 <body>
@@ -79,7 +101,7 @@ textarea.regra{width:100%;min-height:96px;background:var(--bg);border:1px solid 
     <div class="logo">PREGÃO <span>· mesa de estudo</span></div>
     <input id="busca" placeholder="Buscar ativo, empresa ou setor… (ex.: ABCD3)" data-dica="Busca|Digite o código ou o nome do ativo. Ações, FIIs, ETFs, BDRs, índices, câmbio e juros.">
     <span class="chip ok cadeado" id="chip-papel" data-dica="Carteira de papel|Tudo é simulação. Não existe ordem de corretora, chave de corretora nem dinheiro real neste programa. Este cadeado não se desliga.">🔒 sem dinheiro real</span>
-    <span class="chip av" id="chip-fonte" data-dica="Qualidade dos dados|Mostra se alguma fonte está atrasada ou fora do ar. Clique para ver de onde vem cada número.">● 1 fonte atrasada</span>
+    <button type="button" class="chip av" id="chip-fonte" data-dica="Qualidade dos dados|Mostra se alguma fonte está atrasada ou fora do ar. Clique para ver de onde vem cada número.">● 1 fonte atrasada</button>
     <button class="bt" id="bt-tutorial" data-dica="Passo a passo|Balões que apontam cada parte da tela, na ordem de uso. Esc sai; setas andam.">❔ Passo a passo</button>
     <button class="bt" id="bt-aula" data-dica="Modo aula|Aulas curtas estilo jogo para aprender balanço, gráfico, risco e imposto, com dados fictícios. Nada real é gravado.">🎓 Modo aula</button>
   </header>
@@ -400,17 +422,22 @@ textarea.regra{width:100%;min-height:96px;background:var(--bg);border:1px solid 
 'use strict';
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 function toast(t){const e=$('#toast');e.textContent=t;e.style.display='block';clearTimeout(toast._t);toast._t=setTimeout(()=>e.style.display='none',4200);}
-function ir(nome){ $$('section.tela').forEach(s=>s.classList.toggle('on',s.id==='t-'+nome)); $$('#menu button').forEach(b=>b.classList.toggle('on',b.dataset.tela===nome)); $('main').scrollTop=0; if(window.__apos) window.__apos(nome); }
+function ir(nome){ if(!document.getElementById('t-'+nome))return; $('section.tela').forEach(s=>s.classList.toggle('on',s.id==='t-'+nome)); $$('#menu button').forEach(b=>b.classList.toggle('on',b.dataset.tela===nome)); $('main').scrollTop=0; if(innerWidth<=760)window.scrollTo(0,0); if(window.__apos) window.__apos(nome); }
 window.irTela = ir;
 $$('#menu button').forEach(b=>b.onclick=()=>ir(b.dataset.tela));
 $$('[data-ir]').forEach(a=>a.onclick=e=>{e.preventDefault();ir(a.dataset.ir)});
 
 // balão ao passar o mouse (nome + descrição), como no CIS
 const dica=$('#dica');
-document.addEventListener('mouseover',e=>{const el=e.target.closest('[data-dica]');if(!el){dica.style.display='none';return;}
-  const [n,d]=el.dataset.dica.split('|');dica.innerHTML='<b>'+n+'</b>'+(d||'');dica.style.display='block';
-  const r=el.getBoundingClientRect();let x=Math.min(r.left,innerWidth-dica.offsetWidth-10),y=r.bottom+8;if(y+dica.offsetHeight>innerHeight)y=r.top-dica.offsetHeight-8;dica.style.left=Math.max(8,x)+'px';dica.style.top=y+'px';});
-document.addEventListener('mouseout',e=>{if(!e.relatedTarget||!e.relatedTarget.closest||!e.relatedTarget.closest('[data-dica]'))dica.style.display='none';});
+function mostrarDica(el){
+  if(!el){dica.style.display='none';return;}
+  const [n,d]=el.dataset.dica.split('|'), titulo=document.createElement('b');titulo.textContent=n;dica.replaceChildren(titulo,document.createTextNode(d||''));dica.style.display='block';
+  const r=el.getBoundingClientRect();let x=Math.min(r.left,innerWidth-dica.offsetWidth-8),y=r.bottom+8;if(y+dica.offsetHeight>innerHeight)y=r.top-dica.offsetHeight-8;dica.style.left=Math.max(8,x)+'px';dica.style.top=Math.max(8,Math.min(y,innerHeight-dica.offsetHeight-8))+'px';
+}
+document.addEventListener('mouseover',e=>mostrarDica(e.target.closest?.('[data-dica]')));
+document.addEventListener('focusin',e=>mostrarDica(e.target.closest?.('[data-dica]')));
+document.addEventListener('focusout',()=>dica.style.display='none');
+document.addEventListener('mouseout',e=>{if(!e.relatedTarget?.closest?.('[data-dica]'))dica.style.display='none';});
 
 // números de exemplo sempre iguais (semente fixa)
 function rnd(seed){let s=seed;return()=>{s=(s*1664525+1013904223)%4294967296;return s/4294967296;};}
