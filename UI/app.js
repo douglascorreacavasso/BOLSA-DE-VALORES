@@ -97,7 +97,7 @@ let pdfResult=null,pdfController=null,pdfReview=null;
 $('pdf-run').disabled=!valid;
 function confirmDiscard(){return !pdfReview||pdfReview.snapshot().reviewed_cells===0||window.confirm('Há decisões nesta sessão. Continuar pode descartá-las. Salve a revisão antes, se necessário. Continuar?')}
 function clearPdf(){
- pdfResult=null;pdfReview=null;$('review-import-file').value='';clearReviewExport();$('review-cell').replaceChildren();$('review-status').textContent='';$('pdf-results').hidden=true;$('pdf-info').textContent='';$('pdf-text').textContent='';$('pdf-page-status').textContent='';$('pdf-page').replaceChildren();$('pdf-table-rows').replaceChildren();$('pdf-table-status').textContent='';
+ pdfResult=null;pdfReview=null;updateLibraryButtons();$('review-import-file').value='';clearReviewExport();$('review-cell').replaceChildren();$('review-status').textContent='';$('pdf-results').hidden=true;$('pdf-info').textContent='';$('pdf-text').textContent='';$('pdf-page-status').textContent='';$('pdf-page').replaceChildren();$('pdf-table-rows').replaceChildren();$('pdf-table-status').textContent='';
 }
 function showPdfPage(){
  const page=pdfResult?.pages[Number($('pdf-page').value)];
@@ -140,7 +140,7 @@ $('pdf-form').addEventListener('submit',async e=>{
 function clearReviewExport(){$('review-output').value='';$('review-output-label').hidden=true}
 function reviewProgress(){
  if(!pdfReview)return;
- const s=pdfReview.snapshot();$('review-progress').textContent=s.reviewed_cells+' de '+s.total_cells+' células revisadas · '+s.pending_cells+' pendentes. '+(s.truncated?'Extração limitada. ':'')+'Sem homologação.';
+ updateLibraryButtons();const s=pdfReview.snapshot();$('review-progress').textContent=s.reviewed_cells+' de '+s.total_cells+' células revisadas · '+s.pending_cells+' pendentes. '+(s.truncated?'Extração limitada. ':'')+'Sem homologação.';
 }
 function loadReviewCell(){
  const id=$('review-cell').value,e=pdfReview?.entries().find(x=>x.id===id),d=pdfReview?.get(id);
@@ -196,3 +196,51 @@ $('review-import').addEventListener('click',async()=>{
  }catch(err){if(pdfReview===stateAtStart)$('review-status').textContent='Recuperação recusada: '+err.message}
  finally{$('review-import').disabled=false}
 });
+
+const reviewLibrary=PregaoReviewLibrary.library();
+let libraryRecords=[],libraryBusy=false;
+function librarySelection(){return libraryRecords.find(r=>String(r.id)===$('library-list').value)}
+function updateLibraryButtons(){
+ const selected=librarySelection(),enabled=valid&&!libraryBusy;
+ $('library-save').disabled=!enabled||!pdfReview||!pdfReview.snapshot().reviewed_cells;
+ $('library-refresh').disabled=!enabled;
+ $('library-delete').disabled=!enabled||!selected;
+ $('library-restore').disabled=!enabled||!selected||!pdfResult||selected.document_sha256!==pdfResult.sha256;
+}
+async function refreshLibrary(selectedId){
+ libraryRecords=await reviewLibrary.list();
+ $('library-list').replaceChildren(...libraryRecords.map(r=>{
+  const o=document.createElement('option');o.value=String(r.id);o.textContent='#'+r.id+' · '+r.title+' · '+r.saved_at+' · '+r.reviewed_cells+'/'+r.total_cells+' · '+r.document_sha256.slice(0,12);return o;
+ }));
+ if(selectedId)$('library-list').value=String(selectedId);
+ $('library-status').textContent=libraryRecords.length+' versões locais. Abra o PDF correspondente para recuperar.';
+}
+async function libraryAction(fn){
+ if(!valid||libraryBusy)return;
+ libraryBusy=true;updateLibraryButtons();
+ try{await fn()}catch(e){$('library-status').textContent='Falha: '+e.message}
+ finally{libraryBusy=false;updateLibraryButtons()}
+}
+$('library-list').addEventListener('change',updateLibraryButtons);
+$('library-refresh').addEventListener('click',()=>libraryAction(()=>refreshLibrary()));
+$('library-save').addEventListener('click',()=>{
+ if(!pdfReview||!window.confirm('Salvar uma cópia não criptografada das evidências e decisões neste perfil local?'))return;
+ const snapshot=pdfReview.snapshot(),title=$('library-title').value;
+ libraryAction(async()=>{const r=await reviewLibrary.save(snapshot,title);await refreshLibrary(r.id);$('library-status').textContent='Versão #'+r.id+' salva nesta biblioteca local.'});
+});
+$('library-restore').addEventListener('click',()=>{
+ const selected=librarySelection(),doc=pdfResult,active=pdfReview;
+ if(!selected||!doc||selected.document_sha256!==doc.sha256)return;
+ libraryAction(async()=>{
+  const saved=await reviewLibrary.get(selected.id),restored=PregaoPdfReview.restore(doc,saved.snapshot);
+  if(pdfResult!==doc||pdfReview!==active)return;
+  if(!confirmDiscard())return;
+  pdfReview=restored;clearReviewExport();renderReviewPage(pdfResult.pages[Number($('pdf-page').value)].page);
+  $('library-status').textContent='Versão #'+selected.id+' recuperada; revisão ainda não homologada.';
+ });
+});
+$('library-delete').addEventListener('click',()=>{
+ const selected=librarySelection();if(!selected||!window.confirm('Excluir somente a versão local #'+selected.id+'? Esta ação não apaga o PDF nem as cópias JSON.'))return;
+ libraryAction(async()=>{await reviewLibrary.remove(selected.id);await refreshLibrary();$('library-status').textContent='Versão excluída da biblioteca local.'});
+});
+updateLibraryButtons();

@@ -24,6 +24,8 @@ jobs:
       - run: npm test
       - run: npm run test:integration
       - if: runner.os == 'Linux'
+        run: npm run test:review-browser
+      - if: runner.os == 'Linux'
         run: sudo apt-get update && sudo apt-get install -y poppler-utils
       - if: runner.os == 'Linux'
         run: npm run test:pdf

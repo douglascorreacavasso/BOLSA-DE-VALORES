@@ -11,6 +11,7 @@
 - **Aval do doug:** página em `Downloads\Feedbacks - Bolsa de Valores PREGÃO (ajustes aplicados 07.12)` (4 itens: pedido inicial, 5 programas sem redundância, nomes novos, marcador "confiante demais"); fonte: `Feedbacks\_montar\entregasjustesolsa.json`. Aguarda o feedback dele.
 
 ### Histórico (mais novo em cima)
+- 14/12: v0.0.20, biblioteca IndexedDB de revisões com versões, recuperação e exclusão explícita; CI 0.0.19 aprovada, teste Chromium novo pendente.
 - 14/12: v0.0.19, arquivo local de revisão, recuperação validada e proteção de decisões; 400023 verificações puras sem falhas; CI 0.0.18 aprovada, nova CI pendente.
 - 14/12: v0.0.18, revisão manual de células PDF com contexto, desfazer e JSON local; 200012 verificações puras sem falhas; CI 0.0.17 aprovada; nova CI pendente.
 - 14/12: v0.0.17, candidatos tabulares de PDF com alternativas numéricas e rastreabilidade; 200012 verificações puras sem falhas; CI 0.0.16 aprovada; nova CI pendente.
