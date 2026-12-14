@@ -24,6 +24,10 @@ jobs:
       - run: npm test
       - run: npm run test:integration
       - if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - if: runner.os == 'Linux'
+        run: npm run test:pdf
+      - if: runner.os == 'Linux'
         run: node src/archive-inventory.cjs > inventory-origins.json
       - if: runner.os == 'Linux'
         uses: actions/upload-artifact@v4
