@@ -43,6 +43,17 @@ async function runDemo(peer,raw){
  }
  const fundamentals=raw.fundamentals===true?await peer('plenario','/v1/fundamental/compare',{documents:require('./fundamentals.cjs').fixtures(),as_of:cfg.as_of}):null;
  if(fundamentals&&(fundamentals.approved!==false||fundamentals.verdict?.approved!==false))throw Error('análise incompatível');
- return {study:proof,validation,portfolio,fundamentals,series:bars.map(b=>({date:b.close_at,close:b.close})),synthetic:true};
+ let fundamental_history=null;
+ if(fundamentals){
+  const old=require('./fundamental-history.cjs').fixtures();
+  for(const raw of old){
+   const evidence=await peer('lente','/v1/fundamental/parse',raw);
+   if(!evidence.synthetic||!evidence.requires_review)throw Error('evidência incompatível');
+   await peer('atalaia','/v1/fundamental/put',raw);
+  }
+  fundamental_history=await Promise.all(old.map(x=>peer('plenario','/v1/fundamental/history',{instrument:x.instrument,source:x.source,as_of:cfg.as_of})));
+  if(fundamental_history.some(x=>x.approved!==false||x.verdict?.approved!==false))throw Error('histórico incompatível');
+ }
+ return {study:proof,validation,portfolio,fundamentals,fundamental_history,series:bars.map(b=>({date:b.close_at,close:b.close})),synthetic:true};
 }
 module.exports={fixture,config,runDemo};

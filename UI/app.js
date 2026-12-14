@@ -81,6 +81,8 @@ function render(result){
   $('validation-rows').replaceChildren(...v.folds.map(f=>{const tr=document.createElement('tr');for(const x of [f.fold,f.selected_period,pct(f.training_return),pct(f.test_return),pct(f.baseline_return),pct(f.test_drawdown)]){const td=document.createElement('td');td.textContent=x;tr.append(td)}return tr}));
  }
  renderPortfolio(result.portfolio);renderFundamentals(result.fundamentals);
+ const vMoney=x=>x===null?'N/D':money(x),vPct=x=>x==null?'N/D':pct(x);
+ $('fundamental-history').replaceChildren(...(result.fundamental_history||[]).flatMap(h=>h.rows.map(r=>{const tr=tableRow([h.instrument,r.year,vMoney(r.values.revenue),vMoney(r.values.net_income),vPct(r.change?.revenue_growth),vPct(r.change?.income_growth),r.change?.margin_change==null?'N/D':(r.change.margin_change*100).toFixed(2),r.revision_count]);tr.title=r.document_id+' | '+r.published_at+' | SHA-256 '+r.content_hash;return tr})));
  $('results').hidden=false;
 }
 $('study').addEventListener('submit',async e=>{

@@ -4,6 +4,7 @@ const {DatabaseSync}=require('node:sqlite');
 const {createHash}=require('node:crypto');
 const {makeJournal,canonical}=require('./journal.cjs');
 const fundamental=require('./fundamentals.cjs');
+const fundamentalHistory=require('./fundamental-history.cjs');
 const {registerPayload}=require('./provenance.cjs');
 const {makeBar,ingest,asOf}=require('./pregao-core.cjs');
 function connect(path){
@@ -19,12 +20,13 @@ function openAtalaia(path){
   db.exec("CREATE TABLE IF NOT EXISTS fundamentals (content_hash TEXT PRIMARY KEY, document_id TEXT NOT NULL, body TEXT NOT NULL);");
   const fGet=db.prepare('SELECT body FROM fundamentals WHERE content_hash=?');
   const fPut=db.prepare('INSERT INTO fundamentals VALUES (?,?,?)');
+  const fHistory=db.prepare("SELECT content_hash,body FROM fundamentals WHERE json_extract(body,'$.instrument')=? AND json_extract(body,'$.source')=? AND json_extract(body,'$.collected_at')<=? LIMIT 2001");
   function hash(raw){return createHash('sha256').update(canonical(raw),'utf8').digest('hex')}
   const peers=db.prepare('SELECT body FROM bars WHERE instrument=? AND source=? AND open_at=? LIMIT 2001');
   const insert=db.prepare('INSERT INTO bars VALUES (?,?,?,?,?,?)');
   const history=db.prepare('SELECT body FROM bars WHERE instrument=? AND source=? AND known_at<=? AND collected_at<=? LIMIT 2001');
   const parse=rows=>{if(rows.length>2000)throw new TypeError('consulta excede limite de 2000 registros');return rows.map(r=>makeBar(JSON.parse(r.body)))};
-  return {putFundamental(raw){const parsed=fundamental.parse(raw),content_hash=hash(raw);return tx(db,()=>{if(!fGet.get(content_hash))fPut.run(content_hash,parsed.document_id,canonical(raw));return {content_hash}})},getFundamental(content_hash){if(typeof content_hash!=='string'||!/^[a-f0-9]{64}$/.test(content_hash))throw new TypeError('hash inválido');const row=fGet.get(content_hash);if(!row)throw new TypeError('documento ausente');const raw=JSON.parse(row.body);if(hash(raw)!==content_hash)throw Error('hash divergente');fundamental.parse(raw);return {raw,content_hash}},put(raw){const b=makeBar(raw);return tx(db,()=>{const old=parse(peers.all(b.instrument,b.source,b.open_at));const next=ingest(old,b);if(next===old)return false;insert.run(b.instrument,b.source,b.open_at,b.known_at,b.collected_at,JSON.stringify(b));return true})},
+  return {fundamentalHistory(q){fundamentalHistory.query(q);const rows=fHistory.all(q.instrument,q.source,q.as_of);if(rows.length>2000)throw new TypeError('histórico excede limite');return rows.map(r=>{const raw=JSON.parse(r.body);if(hash(raw)!==r.content_hash)throw Error('hash divergente');return {raw,content_hash:r.content_hash}})},putFundamental(raw){const parsed=fundamental.parse(raw),content_hash=hash(raw);return tx(db,()=>{if(!fGet.get(content_hash))fPut.run(content_hash,parsed.document_id,canonical(raw));return {content_hash}})},getFundamental(content_hash){if(typeof content_hash!=='string'||!/^[a-f0-9]{64}$/.test(content_hash))throw new TypeError('hash inválido');const row=fGet.get(content_hash);if(!row)throw new TypeError('documento ausente');const raw=JSON.parse(row.body);if(hash(raw)!==content_hash)throw Error('hash divergente');fundamental.parse(raw);return {raw,content_hash}},put(raw){const b=makeBar(raw);return tx(db,()=>{const old=parse(peers.all(b.instrument,b.source,b.open_at));const next=ingest(old,b);if(next===old)return false;insert.run(b.instrument,b.source,b.open_at,b.known_at,b.collected_at,JSON.stringify(b));return true})},
     revisions(q){asOf([],q);return parse(history.all(q.instrument,q.source,q.at,q.at))},
     query(q){asOf([],q);return asOf(parse(history.all(q.instrument,q.source,q.at,q.at)),q)},close(){db.close()}};
 }

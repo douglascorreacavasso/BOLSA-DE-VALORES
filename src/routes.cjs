@@ -44,6 +44,15 @@ function makeRouter(role,{core,store,peer}){
      result=store.putFundamental(body);
    }else if(role==='atalaia'&&path==='/v1/fundamental/get'){
      fields(body,['content_hash']);result=store.getFundamental(body.content_hash);
+    }else if(role==='atalaia'&&path==='/v1/fundamental/history'){
+     result={rows:store.fundamentalHistory(body)};
+   }else if(role==='plenario'&&path==='/v1/fundamental/history'){
+     const h=require('./fundamental-history.cjs'),q=h.query(body);
+     const dataset=await peer('atalaia','/v1/fundamental/history',q);
+     result=h.evaluate(dataset.rows,q);
+     const veto=await peer('sentinela','/v1/verdict',{});
+     if(veto.approved!==false||veto.status!=='NAO_HOMOLOGADO')throw new ApiError(503,'veto independente inválido');
+     result={...result,verdict:veto};
    }else if(role==='plenario'&&path==='/v1/fundamental/compare'){
      fields(body,['documents','as_of']);assert(Array.isArray(body.documents)&&body.documents.length>=2&&body.documents.length<=5,'documentos inválidos');
      const rows=[];
