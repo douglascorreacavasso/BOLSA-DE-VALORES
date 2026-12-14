@@ -10,8 +10,12 @@ function fixture(){
  return bars;
 }
 function config(raw){
- if(!raw||typeof raw!=='object'||Array.isArray(raw)||Object.keys(raw).some(k=>!['period','initial_cash','walk_forward'].includes(k)))throw new TypeError('configuração inválida');
+ if(!raw||typeof raw!=='object'||Array.isArray(raw)||Object.keys(raw).some(k=>!['period','initial_cash','walk_forward','portfolio'].includes(k)))throw new TypeError('configuração inválida');
  const {period,initial_cash}=raw;
+ if(raw.portfolio!==undefined){
+  const p=raw.portfolio;
+  if(!Array.isArray(p)||p.length!==3||p.some(w=>typeof w!=='number'||!Number.isFinite(w)||w<0||w>100)||Math.abs(p.reduce((s,w)=>s+w,0)-100)>1e-9)throw new TypeError('pesos da carteira devem totalizar 100%');
+ }
  if(raw.walk_forward!==undefined&&typeof raw.walk_forward!=='boolean')throw new TypeError('walk_forward inválido');
  if(!Number.isInteger(period)||period<2||period>40||typeof initial_cash!=='number'||!Number.isFinite(initial_cash)||initial_cash<100||initial_cash>10000000)throw new TypeError('período 2–40; patrimônio fictício 100–10000000');
  return {instrument:'FICT3',source:'pregao-demo-v1',as_of:'2026-04-01T00:00:00.000Z',period,initial_cash};
@@ -23,6 +27,18 @@ async function runDemo(peer,raw){
  if(proof.approved!==false||proof.real_money!==false||proof.proof?.verdict?.approved!==false)throw Error('resultado incompatível com modo de estudo');
  const validation=raw.walk_forward===true?await peer('plenario','/v1/validate',{instrument:cfg.instrument,source:cfg.source,as_of:cfg.as_of,initial_cash:cfg.initial_cash}):null;
  if(validation&&validation.approved!==false)throw Error('validação incompatível');
- return {study:proof,validation,series:bars.map(b=>({date:b.close_at,close:b.close})),synthetic:true};
+ let portfolio=null;
+ if(raw.portfolio!==undefined){
+  const symbols=['FICT3','MODE4','EXMP11'];
+  for(let j=1;j<symbols.length;j++){
+   for(let i=0;i<bars.length;i++){
+    const b=bars[i],factor=j===1?0.7+0.05*Math.cos(i/5):1.3+0.08*Math.sin(i/7);
+    await peer('atalaia','/v1/bars/put',{...b,instrument:symbols[j],open:b.open*factor,high:b.high*factor,low:b.low*factor,close:b.close*factor});
+   }
+  }
+  portfolio=await peer('plenario','/v1/portfolio',{positions:symbols.map((instrument,i)=>({instrument,weight:raw.portfolio[i]/100})),source:cfg.source,as_of:cfg.as_of,initial_cash:cfg.initial_cash});
+  if(portfolio.approved!==false||portfolio.real_money!==false||portfolio.verdict?.approved!==false)throw Error('carteira incompatível');
+ }
+ return {study:proof,validation,portfolio,series:bars.map(b=>({date:b.close_at,close:b.close})),synthetic:true};
 }
 module.exports={fixture,config,runDemo};
