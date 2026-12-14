@@ -57,6 +57,7 @@ function evaluate(core,series,config,rules){
  const hhi=assets.reduce((sum,a)=>sum+a.final_weight**2,0);
  const stress=[-.10,-.20,-.30].map(shock=>({shock,loss:final*shock,stressed_equity:final*(1+shock)}));
  const isolated=assets.map(a=>({instrument:a.instrument,shock:-.20,loss:-.20*a.value,stressed_equity:final-.20*a.value}));
- return {kind:'carteira_estatica_sintetica',approved:false,real_money:false,initial_cash:initial,final_equity:final,return_fraction:final/initial-1,max_drawdown:core.drawdown(equity),fees:assets.reduce((s,a)=>s+a.fee,0),assets,correlation:{instruments:assets.map(a=>a.instrument),observations:reference.length-1,matrix},concentration:{hhi,effective_positions:1/hhi,max_weight:Math.max(...assets.map(a=>a.final_weight))},stress,isolated,equity,mark_to_market:true,taxes_included:false};
+ const comparison=config.rebalance_every===undefined?null:require('./rebalance.cjs').compare(core,holdings,reference,initial,rules,config.rebalance_every);
+ return {comparison,kind:'carteira_estatica_sintetica',approved:false,real_money:false,initial_cash:initial,final_equity:final,return_fraction:final/initial-1,max_drawdown:core.drawdown(equity),fees:assets.reduce((s,a)=>s+a.fee,0),assets,correlation:{instruments:assets.map(a=>a.instrument),observations:reference.length-1,matrix},concentration:{hhi,effective_positions:1/hhi,max_weight:Math.max(...assets.map(a=>a.final_weight))},stress,isolated,equity,mark_to_market:true,taxes_included:false};
 }
 module.exports={allocation,correlation,evaluate};

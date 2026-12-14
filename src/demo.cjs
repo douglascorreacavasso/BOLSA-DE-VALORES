@@ -10,8 +10,9 @@ function fixture(){
  return bars;
 }
 function config(raw){
- if(!raw||typeof raw!=='object'||Array.isArray(raw)||Object.keys(raw).some(k=>!['period','initial_cash','walk_forward','portfolio'].includes(k)))throw new TypeError('configuração inválida');
+ if(!raw||typeof raw!=='object'||Array.isArray(raw)||Object.keys(raw).some(k=>!['period','initial_cash','walk_forward','portfolio','rebalance_every'].includes(k)))throw new TypeError('configuração inválida');
  const {period,initial_cash}=raw;
+ if(raw.rebalance_every!==undefined&&(!raw.portfolio||![5,10,20].includes(raw.rebalance_every)))throw new TypeError('rebalanceamento exige carteira e intervalo 5, 10 ou 20');
  if(raw.portfolio!==undefined){
   const p=raw.portfolio;
   if(!Array.isArray(p)||p.length!==3||p.some(w=>typeof w!=='number'||!Number.isFinite(w)||w<0||w>100)||Math.abs(p.reduce((s,w)=>s+w,0)-100)>1e-9)throw new TypeError('pesos da carteira devem totalizar 100%');
@@ -36,7 +37,7 @@ async function runDemo(peer,raw){
     await peer('atalaia','/v1/bars/put',{...b,instrument:symbols[j],open:b.open*factor,high:b.high*factor,low:b.low*factor,close:b.close*factor});
    }
   }
-  portfolio=await peer('plenario','/v1/portfolio',{positions:symbols.map((instrument,i)=>({instrument,weight:raw.portfolio[i]/100})),source:cfg.source,as_of:cfg.as_of,initial_cash:cfg.initial_cash});
+  portfolio=await peer('plenario','/v1/portfolio',{positions:symbols.map((instrument,i)=>({instrument,weight:raw.portfolio[i]/100})),source:cfg.source,as_of:cfg.as_of,initial_cash:cfg.initial_cash,...(raw.rebalance_every===undefined?{}:{rebalance_every:raw.rebalance_every})});
   if(portfolio.approved!==false||portfolio.real_money!==false||portfolio.verdict?.approved!==false)throw Error('carteira incompatível');
  }
  return {study:proof,validation,portfolio,series:bars.map(b=>({date:b.close_at,close:b.close})),synthetic:true};

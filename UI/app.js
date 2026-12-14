@@ -32,7 +32,20 @@ function renderPortfolio(p){
  $('portfolio-panel').hidden=!p;if(!p)return;
  $('portfolio-summary').textContent='Patrimônio '+money(p.final_equity)+' · retorno '+pct(p.return_fraction)+' · drawdown '+pct(p.max_drawdown)+' · custos '+money(p.fees)+' · maior peso '+pct(p.concentration.max_weight)+' · HHI '+p.concentration.hhi.toFixed(3)+' · posições efetivas '+p.concentration.effective_positions.toFixed(2);
  $('portfolio-assets').replaceChildren(...p.assets.map(a=>tableRow([a.instrument,pct(a.initial_weight),pct(a.final_weight),money(a.value)])));
- $('portfolio-correlation').replaceChildren(tableRow(['Ativo',...p.correlation.instruments],true),...p.correlation.matrix.map((r,i)=>tableRow([p.correlation.instruments[i],...r.map(v=>v===null?'indefinida':v.toFixed(3))])));
+ $('portfolio-correlation').replaceChildren(tableRow(['Ativo',...p.correlation.instruments],true),...p.correlation.matrix.map((r,i)=>{
+  const tr=tableRow([p.correlation.instruments[i],...r.map(v=>v===null?'indefinida':v.toFixed(3))]);
+  r.forEach((v,j)=>tr.children[j+1].className=v===null?'corr-na':v>=.7?'corr-pos-strong':v>=.2?'corr-pos':v<=-.7?'corr-neg-strong':v<=-.2?'corr-neg':'corr-neutral');
+  return tr;
+ }));
+ const c=p.comparison;
+ $('rebalance-panel').hidden=!c;
+ if(c){
+  $('rebalance-summary').textContent=c.events.length+' rebalanceamentos · retorno '+pct(c.return_fraction)+' (estática '+pct(p.return_fraction)+') · drawdown '+pct(c.max_drawdown)+' · custos '+money(c.fees)+' · movimentação '+money(c.traded_value);
+  $('rebalance-events').replaceChildren(...c.events.map(e=>tableRow([e.at,money(e.traded),money(e.fees)])));
+  const all=[...p.equity,...c.equity],lo=Math.min(...all),hi=Math.max(...all),span=hi-lo||1;
+  const line=(vals,color)=>{const el=document.createElementNS('http://www.w3.org/2000/svg','polyline');el.setAttribute('points',vals.map((v,i)=>(20+760*i/Math.max(1,vals.length-1))+','+(200-180*(v-lo)/span)).join(' '));el.setAttribute('fill','none');el.setAttribute('stroke',color);el.setAttribute('stroke-width','2.5');return el};
+  $('rebalance-chart').replaceChildren(line(p.equity,'#e9c575'),line(c.equity,'#8cd3ff'));
+ }
  $('portfolio-stress').replaceChildren(...p.stress.map(s=>tableRow(['Todos '+pct(s.shock),money(s.loss),money(s.stressed_equity)])),...p.isolated.map(s=>tableRow([s.instrument+' '+pct(s.shock),money(s.loss),money(s.stressed_equity)])));
 }
 function render(result){
@@ -66,7 +79,7 @@ function render(result){
 $('study').addEventListener('submit',async e=>{
  e.preventDefault();if(!valid)return;$('run').disabled=true;$('results').hidden=true;$('status').textContent='Processando estudo pelos serviços locais...';
  try{
-  const r=await fetch('/ui/demo',{method:'POST',headers:{authorization:'Bearer '+token,'content-type':'application/json'},body:JSON.stringify({period:Number($('period').value),initial_cash:Number($('capital').value),walk_forward:$('walk-forward').checked,...($('portfolio-enabled').checked?{portfolio:['weight-a','weight-b','weight-c'].map(id=>Number($(id).value))}:{})}),signal:AbortSignal.timeout(60000)});
+  const r=await fetch('/ui/demo',{method:'POST',headers:{authorization:'Bearer '+token,'content-type':'application/json'},body:JSON.stringify({period:Number($('period').value),initial_cash:Number($('capital').value),walk_forward:$('walk-forward').checked,...($('portfolio-enabled').checked?{portfolio:['weight-a','weight-b','weight-c'].map(id=>Number($(id).value)),...(Number($('rebalance-every').value)?{rebalance_every:Number($('rebalance-every').value)}:{})}:{})}),signal:AbortSignal.timeout(60000)});
   const data=await r.json();if(!r.ok)throw Error(data.error||'serviço indisponível');render(data);$('status').textContent='Estudo concluído. Resultado fictício e não homologado.';
  }catch(e){$('status').textContent='Não foi possível concluir: '+e.message}finally{$('run').disabled=false}
 });

@@ -21,13 +21,13 @@ function makeRouter(role,{core,store,peer}){
      const rows=path.endsWith('revisions')?store.revisions(query(body)):store.query(query(body));
      assert(rows.length<=2000,'consulta excede limite de 2000 registros');result={rows};
     }else if(role==='sentinela'&&path==='/v1/portfolio'){
-     const cfg=fields(body,['positions','source','as_of','initial_cash']);
+     const cfg=fields(body,['positions','source','as_of','initial_cash','rebalance_every']);
      const p=require('./portfolio.cjs'),positions=p.allocation(cfg.positions);
      const series=await Promise.all(positions.map(async a=>({instrument:a.instrument,rows:(await peer('atalaia','/v1/bars/revisions',query({instrument:a.instrument,source:cfg.source,at:cfg.as_of}))).rows})));
      result=p.evaluate(core,series,{...cfg,positions},[costRule()]);
      result={...result,verdict:core.verdict({kind:result.kind})};
    }else if(role==='plenario'&&path==='/v1/portfolio'){
-     result=await peer('sentinela','/v1/portfolio',fields(body,['positions','source','as_of','initial_cash']));
+     result=await peer('sentinela','/v1/portfolio',fields(body,['positions','source','as_of','initial_cash','rebalance_every']));
    }else if(role==='sentinela'&&path==='/v1/costs'){
      fields(body,[]);result={rules:[costRule()],taxes_included:false};
    }else if(role==='sentinela'&&path==='/v1/verdict'){
