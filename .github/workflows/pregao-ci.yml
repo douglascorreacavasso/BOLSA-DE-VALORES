@@ -30,6 +30,23 @@ jobs:
       - if: runner.os == 'Linux'
         run: npm run test:pdf
       - if: runner.os == 'Linux'
+        uses: actions/checkout@v4
+        with:
+          repository: douglascorreacavasso/OCROTA
+          ref: 3199d908faea114f4d661224f3417d84523038f3
+          path: .ocrota-ci
+          persist-credentials: false
+      - if: runner.os == 'Linux'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - if: runner.os == 'Linux'
+        run: sudo apt-get install -y tesseract-ocr tesseract-ocr-eng fonts-dejavu-core && python -m pip install numpy pillow
+      - if: runner.os == 'Linux'
+        env:
+          PREGAO_OCROTA_DIR: .ocrota-ci
+        run: npm run test:ocr-contract
+      - if: runner.os == 'Linux'
         run: node src/archive-inventory.cjs > inventory-origins.json
       - if: runner.os == 'Linux'
         uses: actions/upload-artifact@v4

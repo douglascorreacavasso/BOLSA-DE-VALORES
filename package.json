@@ -1,6 +1,6 @@
 {
   "name": "pregao",
-  "version": "0.0.20",
+  "version": "0.0.21",
   "private": true,
   "description": "PREGÃO — base experimental local, somente simulação",
   "engines": {
@@ -13,6 +13,7 @@
     "inventory:origins": "node src/archive-inventory.cjs",
     "lente:pdf": "node src/lente-pdf.cjs",
     "test:pdf": "node testes/lente-pdf.test.cjs && node testes/lente-http.test.cjs",
-    "test:review-browser": "node testes/review-library.browser.cjs"
+    "test:review-browser": "node testes/review-library.browser.cjs",
+    "test:ocr-contract": "python -m unittest discover -s testes -p test_lente_ocrota.py"
   }
 }
