@@ -1,6 +1,6 @@
 {
   "name": "pregao",
-  "version": "0.0.15",
+  "version": "0.0.16",
   "private": true,
   "description": "PREGÃO — base experimental local, somente simulação",
   "engines": {
@@ -12,6 +12,6 @@
     "test:integration": "node testes/storage.test.cjs && node testes/http.test.cjs && node testes/process.test.cjs",
     "inventory:origins": "node src/archive-inventory.cjs",
     "lente:pdf": "node src/lente-pdf.cjs",
-    "test:pdf": "node testes/lente-pdf.test.cjs"
+    "test:pdf": "node testes/lente-pdf.test.cjs && node testes/lente-http.test.cjs"
   }
 }

@@ -92,3 +92,36 @@ $('study').addEventListener('submit',async e=>{
   const data=await r.json();if(!r.ok)throw Error(data.error||'serviço indisponível');render(data);$('status').textContent='Estudo concluído. Resultado fictício e não homologado.';
  }catch(e){$('status').textContent='Não foi possível concluir: '+e.message}finally{$('run').disabled=false}
 });
+
+let pdfResult=null,pdfController=null;
+$('pdf-run').disabled=!valid;
+function clearPdf(){
+ pdfResult=null;$('pdf-results').hidden=true;$('pdf-info').textContent='';$('pdf-text').textContent='';$('pdf-page-status').textContent='';$('pdf-page').replaceChildren();
+}
+function showPdfPage(){
+ const page=pdfResult?.pages[Number($('pdf-page').value)];
+ if(!page)return;
+ $('pdf-page-status').textContent=page.status==='sem_texto_extraivel'?'Sem texto extraível. Pode ser uma página vazia ou digitalizada. OCR não executado.':'Texto extraído — requer revisão.';
+ $('pdf-text').textContent=page.text||'(Sem texto extraível)';
+}
+$('pdf-page').addEventListener('change',showPdfPage);
+$('pdf-clear').addEventListener('click',()=>{
+ if(pdfController){pdfController.abort();pdfController=null}
+ clearPdf();$('pdf-file').value='';$('pdf-status').textContent='Leitura limpa. Se havia processamento no servidor, ele pode continuar até finalizar.';$('pdf-run').disabled=!valid;
+});
+$('pdf-form').addEventListener('submit',async e=>{
+ e.preventDefault();if(!valid||pdfController)return;
+ clearPdf();const file=$('pdf-file').files[0];
+ if(!file||file.size<5||file.size>10*1024*1024){$('pdf-status').textContent='Selecione um PDF de até 10 MiB.';return}
+ const controller=new AbortController();pdfController=controller;$('pdf-run').disabled=true;$('pdf-status').textContent='Lendo documento localmente na Lente...';
+ const timer=setTimeout(()=>controller.abort(),50000);
+ try{
+  const r=await fetch('/ui/pdf',{method:'POST',headers:{authorization:'Bearer '+token,'content-type':'application/pdf'},body:file,signal:controller.signal});
+  const result=await r.json();if(!r.ok)throw Error(result.error||'leitura indisponível');
+  if(pdfController!==controller)return;
+  pdfResult=result;$('pdf-info').textContent=result.page_count+' páginas · SHA-256 '+result.sha256;
+  $('pdf-page').replaceChildren(...result.pages.map((p,i)=>{const o=document.createElement('option');o.value=String(i);o.textContent='Página '+p.page;return o}));
+  $('pdf-page').value='0';$('pdf-results').hidden=false;showPdfPage();$('pdf-status').textContent='Extração concluída. Revisão humana pendente.';
+ }catch(e){if(pdfController===controller)$('pdf-status').textContent=e.name==='AbortError'?'Leitura interrompida ou tempo excedido.':'Falha: '+e.message}
+ finally{clearTimeout(timer);if(pdfController===controller){pdfController=null;$('pdf-run').disabled=!valid}}
+});

@@ -8,3 +8,5 @@ input[type=checkbox]{width:auto;accent-color:var(--gold)}
 #portfolio-config:not([hidden]){display:flex;flex-wrap:wrap;gap:8px;flex-basis:100%}#portfolio-config label{flex:1 1 120px}
 
 #rebalance-every{font:inherit;color:var(--text);background:var(--bg);padding:9px;border:1px solid var(--line);border-radius:6px}.corr-pos-strong{background:#22577e;color:#fff}.corr-pos{background:#27435b;color:#fff}.corr-neg-strong{background:#85425a;color:#fff}.corr-neg{background:#543245;color:#fff}.corr-neutral{background:#303745}.corr-na{color:var(--muted)}
+
+#pdf-info{overflow-wrap:anywhere}#pdf-text{max-height:440px;overflow:auto;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:14px;white-space:pre-wrap;overflow-wrap:anywhere}#pdf-page{font:inherit;background:var(--bg);color:var(--text);padding:8px;border:1px solid var(--line);border-radius:6px}
