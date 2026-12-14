@@ -47,6 +47,10 @@ jobs:
           PREGAO_OCROTA_DIR: .ocrota-ci
         run: npm run test:ocr-contract
       - if: runner.os == 'Linux'
+        env:
+          PREGAO_OCROTA_DIR: .ocrota-ci
+        run: npm run test:ocr-http
+      - if: runner.os == 'Linux'
         run: node src/archive-inventory.cjs > inventory-origins.json
       - if: runner.os == 'Linux'
         uses: actions/upload-artifact@v4

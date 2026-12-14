@@ -42,6 +42,15 @@ function createServer(role,{token,store,peer,port=PORTS[role],uiToken=null,lente
        res.writeHead(200,{'content-type':type,'cache-control':'no-store','x-content-type-options':'nosniff','referrer-policy':'no-referrer','content-security-policy':"default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'"});
        return res.end(bytes);
      }
+     if(uiEnabled&&req.method==='POST'&&req.url==='/ui/pdf/ocr'){
+       if(req.headers.origin!=='http://127.0.0.1:'+server.address().port)throw new ApiError(403,'origem inválida');
+       if(!authorized(req.headers.authorization,uiToken))throw new ApiError(401,'sessão de interface inválida');
+       const pdf=require('./pdf-http.cjs'),ocr=require('./ocr-http.cjs');pdf.contentType(req);const opt=ocr.options(req);
+       if(pdfBusy)throw new ApiError(429,'leitura em andamento');
+       pdfBusy=true;req.setTimeout(195000);
+       try{const bytes=await readBody(req,pdf.MAX_BYTES,true);return send(200,await ocr.forward(bytes,token,lentePort,opt))}
+       finally{pdfBusy=false;req.setTimeout(10000)}
+     }
      if(uiEnabled&&req.method==='POST'&&req.url==='/ui/pdf'){
        if(req.headers.origin!=='http://127.0.0.1:'+server.address().port)throw new ApiError(403,'origem inválida');
        if(!authorized(req.headers.authorization,uiToken))throw new ApiError(401,'sessão de interface inválida');
@@ -62,6 +71,13 @@ function createServer(role,{token,store,peer,port=PORTS[role],uiToken=null,lente
      }
      if(req.headers.origin)throw new ApiError(403,'origem de navegador não permitida');
      if(!authorized(req.headers.authorization,token))throw new ApiError(401,'não autorizado');
+     if(role==='lente'&&req.method==='POST'&&req.url==='/v1/pdf/ocr'){
+       const pdf=require('./pdf-http.cjs'),ocr=require('./ocr-http.cjs');pdf.contentType(req);const opt=ocr.options(req);
+       if(pdfBusy)throw new ApiError(429,'leitura em andamento');
+       pdfBusy=true;req.setTimeout(195000);
+       try{const bytes=await readBody(req,pdf.MAX_BYTES,true);return send(200,{api_version:VERSION,service:role,data:await ocr.extract(bytes,opt)})}
+       finally{pdfBusy=false;req.setTimeout(10000)}
+     }
      if(role==='lente'&&req.method==='POST'&&req.url==='/v1/pdf/extract'){
        const pdf=require('./pdf-http.cjs');pdf.contentType(req);
        if(pdfBusy)throw new ApiError(429,'leitura em andamento');

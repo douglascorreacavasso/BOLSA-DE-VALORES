@@ -93,11 +93,13 @@ $('study').addEventListener('submit',async e=>{
  }catch(e){$('status').textContent='Não foi possível concluir: '+e.message}finally{$('run').disabled=false}
 });
 
-let pdfResult=null,pdfController=null,pdfReview=null;
+let pdfResult=null,pdfController=null,pdfReview=null,pdfOriginalFile=null,ocrController=null;
+const ocrPages=new Map();
 $('pdf-run').disabled=!valid;
 function confirmDiscard(){return !pdfReview||pdfReview.snapshot().reviewed_cells===0||window.confirm('Há decisões nesta sessão. Continuar pode descartá-las. Salve a revisão antes, se necessário. Continuar?')}
 function clearPdf(){
- pdfResult=null;pdfReview=null;updateLibraryButtons();$('review-import-file').value='';clearReviewExport();$('review-cell').replaceChildren();$('review-status').textContent='';$('pdf-results').hidden=true;$('pdf-info').textContent='';$('pdf-text').textContent='';$('pdf-page-status').textContent='';$('pdf-page').replaceChildren();$('pdf-table-rows').replaceChildren();$('pdf-table-status').textContent='';
+ if(ocrController){ocrController.abort();ocrController=null}
+ ocrPages.clear();pdfOriginalFile=null;pdfResult=null;pdfReview=null;renderOcr();updateLibraryButtons();$('review-import-file').value='';clearReviewExport();$('review-cell').replaceChildren();$('review-status').textContent='';$('pdf-results').hidden=true;$('pdf-info').textContent='';$('pdf-text').textContent='';$('pdf-page-status').textContent='';$('pdf-page').replaceChildren();$('pdf-table-rows').replaceChildren();$('pdf-table-status').textContent='';
 }
 function showPdfPage(){
  const page=pdfResult?.pages[Number($('pdf-page').value)];
@@ -111,7 +113,7 @@ function showPdfPage(){
   const tr=tableRow([row.line,row.label,c.raw+' ('+c.column+')',c.pt===null?'N/D':c.pt+suffix,c.en===null?'N/D':c.en+suffix,c.kind==='missing'?'Ausente':c.ambiguous?'Ambíguo: confira o original':'Não validado']);
   if(c.ambiguous)tr.className='pdf-ambiguous';tr.title=row.raw_line;return tr;
  })));
- renderReviewPage(page.page);
+ renderReviewPage(page.page);renderOcr();
 }
 $('pdf-page').addEventListener('change',showPdfPage);
 $('pdf-clear').addEventListener('click',()=>{
@@ -130,7 +132,7 @@ $('pdf-form').addEventListener('submit',async e=>{
   const r=await fetch('/ui/pdf',{method:'POST',headers:{authorization:'Bearer '+token,'content-type':'application/pdf'},body:file,signal:controller.signal});
   const result=await r.json();if(!r.ok)throw Error(result.error||'leitura indisponível');
   if(pdfController!==controller)return;
-  pdfResult=result;pdfReview=PregaoPdfReview.create(result);$('pdf-info').textContent=result.page_count+' páginas · SHA-256 '+result.sha256;
+  pdfResult=result;pdfOriginalFile=file;pdfReview=PregaoPdfReview.create(result);$('pdf-info').textContent=result.page_count+' páginas · SHA-256 '+result.sha256;
   $('pdf-page').replaceChildren(...result.pages.map((p,i)=>{const o=document.createElement('option');o.value=String(i);o.textContent='Página '+p.page;return o}));
   $('pdf-page').value='0';$('pdf-results').hidden=false;showPdfPage();$('pdf-status').textContent='Extração concluída. Revisão humana pendente.';
  }catch(e){if(pdfController===controller)$('pdf-status').textContent=e.name==='AbortError'?'Leitura interrompida ou tempo excedido.':'Falha: '+e.message}
@@ -244,3 +246,30 @@ $('library-delete').addEventListener('click',()=>{
  libraryAction(async()=>{await reviewLibrary.remove(selected.id);await refreshLibrary();$('library-status').textContent='Versão excluída da biblioteca local.'});
 });
 updateLibraryButtons();
+
+function ocrSelected(){return pdfResult?.pages[Number($('pdf-page').value)]?.page}
+function renderOcr(){
+ const page=ocrSelected(),r=ocrPages.get(page);
+ $('ocr-run').disabled=!valid||!pdfOriginalFile||!page||!!ocrController;
+ $('ocr-cancel').disabled=!ocrController;
+ $('ocr-results').hidden=!r;
+ $('ocr-summary').textContent=r?'Página '+r.page+' · '+r.words.length+' palavras · '+r.raster_size_px.join(' × ')+' px · '+r.language+' · não revisado.':'';
+ $('ocr-words').replaceChildren(...(r?.words||[]).map(w=>tableRow([w.text,w.confidence.toFixed(1),w.box_px.join(', ')])));
+ $('ocr-status').textContent=ocrController?'OCR local em andamento.':r?'Resultado disponível para conferência.':'Nenhum OCR desta página nesta sessão.';
+}
+$('ocr-run').addEventListener('click',async()=>{
+ const doc=pdfResult,file=pdfOriginalFile,page=ocrSelected(),lang=$('ocr-language').value;
+ if(!valid||!doc||!file||!page||ocrController)return;
+ const controller=new AbortController();ocrController=controller;renderOcr();
+ const timer=setTimeout(()=>controller.abort(),200000);
+ try{
+  const r=await fetch('/ui/pdf/ocr',{method:'POST',headers:{authorization:'Bearer '+token,'content-type':'application/pdf','x-pregao-page':String(page),'x-pregao-language':lang},body:file,signal:controller.signal});
+  const result=await r.json();if(!r.ok)throw Error(result.error||'OCR indisponível');
+  if(ocrController!==controller||pdfResult!==doc)return;
+  if(result.document_sha256!==doc.sha256||result.page!==page||result.language!==lang)throw Error('Documento ou página divergente.');
+  ocrPages.set(page,result);ocrController=null;renderOcr();
+ }catch(e){if(ocrController===controller){ocrController=null;renderOcr();$('ocr-status').textContent=e.name==='AbortError'?'Espera interrompida; o serviço pode continuar até terminar.':'Falha: '+e.message}}
+ finally{clearTimeout(timer);if(ocrController===controller){ocrController=null;renderOcr()}}
+});
+$('ocr-cancel').addEventListener('click',()=>{if(ocrController){ocrController.abort();ocrController=null;renderOcr();$('ocr-status').textContent='Espera interrompida; o serviço pode continuar até terminar.'}});
+renderOcr();
