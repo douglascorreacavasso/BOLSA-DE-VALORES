@@ -48,6 +48,13 @@ function renderPortfolio(p){
  }
  $('portfolio-stress').replaceChildren(...p.stress.map(s=>tableRow(['Todos '+pct(s.shock),money(s.loss),money(s.stressed_equity)])),...p.isolated.map(s=>tableRow([s.instrument+' '+pct(s.shock),money(s.loss),money(s.stressed_equity)])));
 }
+function renderFundamentals(f){
+ $('fundamentals-panel').hidden=!f;if(!f)return;
+ const pc=x=>x===null?'N/D':pct(x),num=x=>x===null?'N/D':x.toFixed(2);
+ $('fundamentals-note').textContent=f.notes;
+ $('fundamentals-rows').replaceChildren(...f.companies.map(c=>{const r=c.ratios;return tableRow([c.instrument,pc(r.net_margin),pc(r.roe),num(r.current_ratio),num(r.debt_to_equity),num(r.net_debt_ebitda),pc(r.liabilities_to_assets)])}));
+ $('fundamentals-evidence').replaceChildren(...f.companies.map(c=>{const section=document.createElement('section'),title=document.createElement('h3'),p=document.createElement('p'),list=document.createElement('ul');title.textContent=c.document_id;p.textContent=c.period_start+' — '+c.period_end+' | publicado '+c.published_at+' | SHA-256 '+c.content_hash;for(const [k,e] of Object.entries(c.evidence)){const li=document.createElement('li');li.textContent=k+' · linha '+e.line+' · '+e.raw;list.append(li)}section.append(title,p,list);return section}));
+}
 function render(result){
  const p=result.study.proof;
  $('equity').textContent=money(p.final_equity);$('return').textContent=pct(p.return_fraction);$('risk').textContent=pct(p.max_drawdown);$('fees').textContent=money(p.fees);
@@ -73,13 +80,13 @@ function render(result){
   $('sensitivity-rows').replaceChildren(...v.sensitivity.map(f=>{const tr=document.createElement('tr');for(const x of [f.fold,pct(f.cost_factor-1),pct(f.return_fraction),pct(f.max_drawdown),money(f.fees)]){const td=document.createElement('td');td.textContent=x;tr.append(td)}return tr}));
   $('validation-rows').replaceChildren(...v.folds.map(f=>{const tr=document.createElement('tr');for(const x of [f.fold,f.selected_period,pct(f.training_return),pct(f.test_return),pct(f.baseline_return),pct(f.test_drawdown)]){const td=document.createElement('td');td.textContent=x;tr.append(td)}return tr}));
  }
- renderPortfolio(result.portfolio);
+ renderPortfolio(result.portfolio);renderFundamentals(result.fundamentals);
  $('results').hidden=false;
 }
 $('study').addEventListener('submit',async e=>{
  e.preventDefault();if(!valid)return;$('run').disabled=true;$('results').hidden=true;$('status').textContent='Processando estudo pelos serviços locais...';
  try{
-  const r=await fetch('/ui/demo',{method:'POST',headers:{authorization:'Bearer '+token,'content-type':'application/json'},body:JSON.stringify({period:Number($('period').value),initial_cash:Number($('capital').value),walk_forward:$('walk-forward').checked,...($('portfolio-enabled').checked?{portfolio:['weight-a','weight-b','weight-c'].map(id=>Number($(id).value)),...(Number($('rebalance-every').value)?{rebalance_every:Number($('rebalance-every').value)}:{})}:{})}),signal:AbortSignal.timeout(60000)});
+  const r=await fetch('/ui/demo',{method:'POST',headers:{authorization:'Bearer '+token,'content-type':'application/json'},body:JSON.stringify({period:Number($('period').value),initial_cash:Number($('capital').value),walk_forward:$('walk-forward').checked,fundamentals:$('fundamentals-enabled').checked,...($('portfolio-enabled').checked?{portfolio:['weight-a','weight-b','weight-c'].map(id=>Number($(id).value)),...(Number($('rebalance-every').value)?{rebalance_every:Number($('rebalance-every').value)}:{})}:{})}),signal:AbortSignal.timeout(60000)});
   const data=await r.json();if(!r.ok)throw Error(data.error||'serviço indisponível');render(data);$('status').textContent='Estudo concluído. Resultado fictício e não homologado.';
  }catch(e){$('status').textContent='Não foi possível concluir: '+e.message}finally{$('run').disabled=false}
 });

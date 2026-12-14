@@ -11,6 +11,7 @@
 - **Aval do doug:** página em `Downloads\Feedbacks - Bolsa de Valores PREGÃO (ajustes aplicados 07.12)` (4 itens: pedido inicial, 5 programas sem redundância, nomes novos, marcador "confiante demais"); fonte: `Feedbacks\_montar\entregasjustesolsa.json`. Aguarda o feedback dele.
 
 ### Histórico (mais novo em cima)
+- 14/12: v0.0.13, análise fundamentalista sintética, Lente/Atalaia e origem por linha/hash; 200010 verificações puras sem falhas. CI 0.0.12 aprovada; nova CI pendente.
 - 14/12: v0.0.12, rebalanceamento comparativo e mapa de correlação; 500017 verificações puras sem falhas; CI 0.0.11 aprovada, nova CI pendente.
 - 13/12: v0.0.11 carteira fictícia, correlação, concentração e choques; 700039 verificações puras sem falhas; CI anterior aprovada, nova CI pendente.
 - 13/12: v0.0.10, candles visuais, volume, pivôs anteriores e ATR; 500030 verificações puras sem falhas. CI 0.0.9 aprovada; relatório completo de metadados ZIP lido; CI atual pendente.

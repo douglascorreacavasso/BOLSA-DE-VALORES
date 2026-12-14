@@ -38,6 +38,25 @@ function makeRouter(role,{core,store,peer}){
      fields(body,['kind','payload']);result=store.append(body);
    }else if(role==='sentinela'&&path==='/v1/journal/verify'){
      fields(body,['checkpoint']);result=store.verify(body.checkpoint);
+    }else if(role==='lente'&&path==='/v1/fundamental/parse'){
+     result=require('./fundamentals.cjs').parse(body);
+   }else if(role==='atalaia'&&path==='/v1/fundamental/put'){
+     result=store.putFundamental(body);
+   }else if(role==='atalaia'&&path==='/v1/fundamental/get'){
+     fields(body,['content_hash']);result=store.getFundamental(body.content_hash);
+   }else if(role==='plenario'&&path==='/v1/fundamental/compare'){
+     fields(body,['documents','as_of']);assert(Array.isArray(body.documents)&&body.documents.length>=2&&body.documents.length<=5,'documentos inválidos');
+     const rows=[];
+     for(const raw of body.documents){
+       const extracted=await peer('lente','/v1/fundamental/parse',raw);
+       assert(extracted.requires_review===true&&extracted.synthetic===true,'evidência inválida');
+       const saved=await peer('atalaia','/v1/fundamental/put',raw);
+       rows.push(await peer('atalaia','/v1/fundamental/get',saved));
+     }
+     result=require('./fundamentals.cjs').compare(rows,body.as_of);
+     const veto=await peer('sentinela','/v1/verdict',{});
+     if(veto.approved!==false||veto.status!=='NAO_HOMOLOGADO')throw new ApiError(503,'veto independente inválido');
+     result={...result,verdict:veto};
    }else if(role==='lente'&&path==='/v1/evidence'){
      fields(body,['document_id','source','license','text','page','confidence']);
      assert(typeof body.text==='string'&&body.text.length<=65536,'texto excede limite ou inválido');
