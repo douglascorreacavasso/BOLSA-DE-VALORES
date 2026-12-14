@@ -41,11 +41,36 @@
    decisions.set(id,decision);return decision;
   }
   function snapshot(){
-   const cells=[...entries.values()].map(e=>({...e,decision:decisions.get(e.id)||null}));
+   const cells=[...entries.values()].map(e=>({...e,decision:decisions.has(e.id)?JSON.parse(JSON.stringify(decisions.get(e.id))):null}));
    return {schema:'pregao-pdf-review-v1',document_sha256:document.sha256,source_type:'pdf_local_nao_verificado',truncated:document.tables.truncated===true,total_cells:cells.length,reviewed_cells:decisions.size,pending_cells:cells.length-decisions.size,cells,requires_review:true,approved:false,real_money:false};
   }
   return {entries:()=>[...entries.values()].map(e=>({...e})),get:id=>decisions.has(id)?JSON.parse(JSON.stringify(decisions.get(id))):null,set:(id,input)=>JSON.parse(JSON.stringify(set(id,input))),reset:id=>decisions.delete(id),snapshot};
  }
- const api={create,key,decimal};
+ // Restore into a fresh state; never modify the active review on failure.
+ function restore(document,saved){
+  const state=create(document),base=state.snapshot();
+  check(saved&&saved.schema===base.schema&&saved.document_sha256===base.document_sha256,'Arquivo de revisão pertence a outro PDF ou formato.');
+  check(saved.source_type===base.source_type&&saved.requires_review===true&&saved.approved===false&&saved.real_money===false&&saved.truncated===base.truncated,'Metadados incompatíveis.');
+  check(Array.isArray(saved.cells)&&saved.cells.length===base.cells.length&&saved.total_cells===base.total_cells,'Conjunto de células incompatível.');
+  // Compare exact evidence, independent of JSON property order.
+  const fields=['id','page','line','column','label','raw_line','raw','kind','pt','en','ambiguous'];
+  const same=(a,b,keys)=>a&&b&&keys.every(k=>Object.hasOwn(a,k)&&a[k]===b[k]);
+  const originals=new Map(base.cells.map(c=>[c.id,c])),seen=new Set();
+  for(const c of saved.cells){
+   const original=originals.get(c?.id);
+   check(original&&!seen.has(c.id)&&same(c,original,fields),'Evidência original divergente ou duplicada.');
+   seen.add(c.id);
+   if(c.decision===null)continue;
+   const d=c.decision;
+   check(d&&typeof d==='object'&&d.status==='revisado_pelo_usuario'&&d.requires_review===true,'Decisão incompatível.');
+   const applied=state.set(c.id,{mode:d.mode,value:d.value,note:d.note,...(d.context||{})});
+   check(same(d,applied,['mode','value','note','status','requires_review']),'Valor da revisão incompatível.');
+   check(applied.context===null?d.context===null:same(d.context,applied.context,['account','period','unit','currency','scale']),'Contexto divergente.');
+  }
+  const result=state.snapshot();
+  check(saved.reviewed_cells===result.reviewed_cells&&saved.pending_cells===result.pending_cells,'Contagem de revisão divergente.');
+  return state;
+ }
+ const api={create,restore,key,decimal};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.PregaoPdfReview=api;
 })(typeof globalThis!=='undefined'?globalThis:this);

@@ -95,8 +95,9 @@ $('study').addEventListener('submit',async e=>{
 
 let pdfResult=null,pdfController=null,pdfReview=null;
 $('pdf-run').disabled=!valid;
+function confirmDiscard(){return !pdfReview||pdfReview.snapshot().reviewed_cells===0||window.confirm('Há decisões nesta sessão. Continuar pode descartá-las. Salve a revisão antes, se necessário. Continuar?')}
 function clearPdf(){
- pdfResult=null;pdfReview=null;clearReviewExport();$('review-cell').replaceChildren();$('review-status').textContent='';$('pdf-results').hidden=true;$('pdf-info').textContent='';$('pdf-text').textContent='';$('pdf-page-status').textContent='';$('pdf-page').replaceChildren();$('pdf-table-rows').replaceChildren();$('pdf-table-status').textContent='';
+ pdfResult=null;pdfReview=null;$('review-import-file').value='';clearReviewExport();$('review-cell').replaceChildren();$('review-status').textContent='';$('pdf-results').hidden=true;$('pdf-info').textContent='';$('pdf-text').textContent='';$('pdf-page-status').textContent='';$('pdf-page').replaceChildren();$('pdf-table-rows').replaceChildren();$('pdf-table-status').textContent='';
 }
 function showPdfPage(){
  const page=pdfResult?.pages[Number($('pdf-page').value)];
@@ -114,14 +115,16 @@ function showPdfPage(){
 }
 $('pdf-page').addEventListener('change',showPdfPage);
 $('pdf-clear').addEventListener('click',()=>{
+ if(!confirmDiscard())return;
  if(pdfController){pdfController.abort();pdfController=null}
  clearPdf();$('pdf-file').value='';$('pdf-status').textContent='Leitura limpa. Se havia processamento no servidor, ele pode continuar até finalizar.';$('pdf-run').disabled=!valid;
 });
 $('pdf-form').addEventListener('submit',async e=>{
  e.preventDefault();if(!valid||pdfController)return;
- clearPdf();const file=$('pdf-file').files[0];
+ const file=$('pdf-file').files[0];
  if(!file||file.size<5||file.size>10*1024*1024){$('pdf-status').textContent='Selecione um PDF de até 10 MiB.';return}
- const controller=new AbortController();pdfController=controller;$('pdf-run').disabled=true;$('pdf-status').textContent='Lendo documento localmente na Lente...';
+ if(!confirmDiscard())return;
+ clearPdf();const controller=new AbortController();pdfController=controller;$('pdf-run').disabled=true;$('pdf-status').textContent='Lendo documento localmente na Lente...';
  const timer=setTimeout(()=>controller.abort(),50000);
  try{
   const r=await fetch('/ui/pdf',{method:'POST',headers:{authorization:'Bearer '+token,'content-type':'application/pdf'},body:file,signal:controller.signal});
@@ -169,4 +172,27 @@ $('review-reset').addEventListener('click',()=>{
 $('review-export').addEventListener('click',()=>{
  if(!pdfReview)return;
  $('review-output').value=JSON.stringify(pdfReview.snapshot(),null,2);$('review-output-label').hidden=false;$('review-output').focus();$('review-output').select();
+});
+
+$('review-download').addEventListener('click',()=>{
+ if(!pdfReview)return;
+ const snapshot=pdfReview.snapshot(),blob=new Blob([JSON.stringify(snapshot,null,2)+'\n'],{type:'application/json'});
+ const url=URL.createObjectURL(blob),a=document.createElement('a');
+ a.href=url;a.download='pregao-revisao-'+snapshot.document_sha256.slice(0,16)+'.json';
+ document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+ $('review-status').textContent='Arquivo de revisão solicitado ao navegador. Confira o local de gravação.';
+});
+$('review-import').addEventListener('click',async()=>{
+ const documentAtStart=pdfResult,stateAtStart=pdfReview,file=$('review-import-file').files[0];
+ if(!documentAtStart||!stateAtStart)return;
+ if(!file||file.size>12*1024*1024){$('review-status').textContent='Selecione um JSON de revisão de até 12 MiB.';return}
+ $('review-import').disabled=true;
+ try{
+  const restored=PregaoPdfReview.restore(documentAtStart,JSON.parse(await file.text()));
+  if(pdfResult!==documentAtStart||pdfReview!==stateAtStart)return;
+  if(!confirmDiscard())return;
+  pdfReview=restored;clearReviewExport();renderReviewPage(pdfResult.pages[Number($('pdf-page').value)].page);
+  $('review-status').textContent='Revisão recuperada; confira as decisões. Nenhum dado foi homologado.';
+ }catch(err){if(pdfReview===stateAtStart)$('review-status').textContent='Recuperação recusada: '+err.message}
+ finally{$('review-import').disabled=false}
 });
