@@ -12,3 +12,5 @@ input[type=checkbox]{width:auto;accent-color:var(--gold)}
 #pdf-info{overflow-wrap:anywhere}#pdf-text{max-height:440px;overflow:auto;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:14px;white-space:pre-wrap;overflow-wrap:anywhere}#pdf-page{font:inherit;background:var(--bg);color:var(--text);padding:8px;border:1px solid var(--line);border-radius:6px}
 
 .pdf-ambiguous{background:#544329;color:#fff}#pdf-text{white-space:pre;overflow:auto}
+
+#review-original{overflow-wrap:anywhere}#review-form{margin:12px 0}#review-form select,#review-cell,#review-output{background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:6px;padding:8px;font:inherit;width:100%;min-width:0}#review-output{font-family:monospace;resize:vertical}#review-output-label:not([hidden]){margin-top:12px}#review-output-label[hidden]{display:none}
