@@ -96,13 +96,20 @@ $('study').addEventListener('submit',async e=>{
 let pdfResult=null,pdfController=null;
 $('pdf-run').disabled=!valid;
 function clearPdf(){
- pdfResult=null;$('pdf-results').hidden=true;$('pdf-info').textContent='';$('pdf-text').textContent='';$('pdf-page-status').textContent='';$('pdf-page').replaceChildren();
+ pdfResult=null;$('pdf-results').hidden=true;$('pdf-info').textContent='';$('pdf-text').textContent='';$('pdf-page-status').textContent='';$('pdf-page').replaceChildren();$('pdf-table-rows').replaceChildren();$('pdf-table-status').textContent='';
 }
 function showPdfPage(){
  const page=pdfResult?.pages[Number($('pdf-page').value)];
  if(!page)return;
  $('pdf-page-status').textContent=page.status==='sem_texto_extraivel'?'Sem texto extraível. Pode ser uma página vazia ou digitalizada. OCR não executado.':'Texto extraído — requer revisão.';
  $('pdf-text').textContent=page.text||'(Sem texto extraível)';
+ const rows=pdfResult.tables.rows.filter(r=>r.page===page.page);
+ $('pdf-table-status').textContent=rows.length+' linhas candidatas nesta página. '+(pdfResult.tables.truncated?'Limite de análise atingido; podem existir outras linhas. ':'')+'Todas requerem revisão.';
+ $('pdf-table-rows').replaceChildren(...rows.flatMap(row=>row.cells.map(c=>{
+  const suffix=c.kind==='percent'?'%':'';
+  const tr=tableRow([row.line,row.label,c.raw+' ('+c.column+')',c.pt===null?'N/D':c.pt+suffix,c.en===null?'N/D':c.en+suffix,c.kind==='missing'?'Ausente':c.ambiguous?'Ambíguo: confira o original':'Não validado']);
+  if(c.ambiguous)tr.className='pdf-ambiguous';tr.title=row.raw_line;return tr;
+ })));
 }
 $('pdf-page').addEventListener('change',showPdfPage);
 $('pdf-clear').addEventListener('click',()=>{

@@ -36,7 +36,8 @@ function format(text,count,sha256){
   if(parts.length===count+1&&parts.at(-1).trim()==='')parts.pop();
   if(parts.length!==count)throw Error('Separação de páginas inconsistente');
   const pages=parts.map((text,i)=>({page:i+1,text:text.trim(),status:text.trim()?'texto_extraido':'sem_texto_extraivel',requires_review:true}));
-  return {schema:'pregao-lente-pdf-v1',document_id:'sha256:'+sha256,sha256,page_count:count,pages,source_type:'pdf_local_nao_verificado',requires_review:true,approved:false,real_money:false,ocr_performed:false};
+  const tables=require('./pdf-tables.cjs').candidates(pages);
+  return {tables,schema:'pregao-lente-pdf-v1',document_id:'sha256:'+sha256,sha256,page_count:count,pages,source_type:'pdf_local_nao_verificado',requires_review:true,approved:false,real_money:false,ocr_performed:false};
 }
 async function extractBytes(bytes){
  validate(bytes);

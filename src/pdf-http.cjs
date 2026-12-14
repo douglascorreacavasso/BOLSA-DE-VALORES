@@ -3,8 +3,11 @@
 const {ApiError,VERSION}=require('./routes.cjs');
 const {MAX_BYTES}=require('./lente-pdf.cjs');
 const MAX_RESPONSE=8*1024*1024;
+const {createHash}=require('node:crypto');
 function validateResult(data){
  if(!data||data.schema!=='pregao-lente-pdf-v1'||!(/^[a-f0-9]{64}$/.test(data.sha256))||data.document_id!=='sha256:'+data.sha256||data.requires_review!==true||data.approved!==false||data.real_money!==false||data.ocr_performed!==false||!Array.isArray(data.pages)||data.page_count!==data.pages.length||data.pages.length<1||data.pages.length>30||!data.pages.every((p,i)=>p.page===i+1&&typeof p.text==='string'&&p.requires_review===true&&p.status===(p.text.trim()?'texto_extraido':'sem_texto_extraivel')))throw new ApiError(503,'resposta documental incompatível');
+ const expected=require('./pdf-tables.cjs').candidates(data.pages);
+ if(JSON.stringify(expected)!==JSON.stringify(data.tables))throw new ApiError(503,'candidatos tabulares incompatíveis');
  return data;
 }
 async function forward(bytes,token,port){
@@ -15,7 +18,9 @@ async function forward(bytes,token,port){
   const v=JSON.parse(Buffer.concat(chunks).toString('utf8'));
   if(v.api_version!==VERSION||v.service!=='lente')throw Error('contrato incompatível');
   if(!r.ok)throw new ApiError([400,413,415,422,429,503].includes(r.status)?r.status:503,typeof v.error==='string'?v.error.slice(0,250):'Lente indisponível');
-  return validateResult(v.data);
+  const result=validateResult(v.data);
+  if(result.sha256!==createHash('sha256').update(bytes).digest('hex'))throw new ApiError(503,'hash do PDF divergente');
+  return result;
  }catch(e){if(e instanceof ApiError)throw e;throw new ApiError(503,'Lente indisponível ou tempo de leitura excedido')}
 }
 function contentType(req){
